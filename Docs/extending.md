@@ -100,9 +100,9 @@ If the model is available via Ollama:
 try:
     new_model = OllamaInterface("model-name")
     models.append(("Model-Name", new_model))
-    print("  ✓ Model-Name ready")
+    print("  [ok] Model-Name ready")
 except Exception as e:
-    print(f"  ⚠ Model-Name failed: {e}")
+    print(f"  [warn] Model-Name failed: {e}")
 ```
 
 **Setup**:
@@ -121,9 +121,9 @@ from model_interface import HuggingFaceInterface
 try:
     new_model = HuggingFaceInterface("org/model-name")
     models.append(("Model-Name", new_model))
-    print("  ✓ Model-Name ready")
+    print("  [ok] Model-Name ready")
 except Exception as e:
-    print(f"  ⚠ Model-Name failed: {e}")
+    print(f"  [warn] Model-Name failed: {e}")
 ```
 
 ### Option 3: Custom Model Interface

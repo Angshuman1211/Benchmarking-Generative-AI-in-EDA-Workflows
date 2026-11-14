@@ -295,7 +295,7 @@ This will:
 
 The dataset is finalized at 50 tasks. Expansion beyond this count is intentionally paused.
 
-### Current Distribution (50 tasks) ✅
+### Current Distribution (50 tasks)
 - 23 combinational
 - 14 sequential
 - 8 FSM
@@ -308,26 +308,26 @@ The dataset is finalized at 50 tasks. Expansion beyond this count is intentional
 ### Reference Implementation Quality
 
 All reference implementations are:
-- ✅ Synthesizable (Verilator validation)
-- ✅ Functionally correct (testbench validation)
-- ✅ Well-documented (clear code structure)
-- ✅ Standard compliant (Verilog-2001)
+- Synthesizable (Verilator validation)
+- Functionally correct (testbench validation)
+- Well-documented (clear code structure)
+- Standard compliant (Verilog-2001)
 
 ### Testbench Quality
 
 All testbenches are:
-- ✅ Self-checking (automatic pass/fail)
-- ✅ Comprehensive (relevant test cases)
-- ✅ Clear output (readable results)
-- ✅ Properly terminated (`$finish`)
+- Self-checking (automatic pass/fail)
+- Comprehensive (relevant test cases)
+- Clear output (readable results)
+- Properly terminated (`$finish`)
 
 ### Specification Quality
 
 All specifications are:
-- ✅ Clear and unambiguous
-- ✅ Complete (all I/O specified)
-- ✅ Natural language
-- ✅ Consistent format
+- Clear and unambiguous
+- Complete (all I/O specified)
+- Natural language
+- Consistent format
 
 ## Usage Guidelines
 
