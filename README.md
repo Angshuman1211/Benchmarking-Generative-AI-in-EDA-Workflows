@@ -2,15 +2,26 @@
 
 A comprehensive benchmarking framework for evaluating open-source generative AI models on automated Verilog HDL and testbench generation tasks.
 
+> ### 📄 Paper
+> **[Benchmarking LLMs for Verilog Design Flows](https://arxiv.org/abs/2607.22759)**  
+> Angshuman Chakravertty, Rahul Koshti, Buddhi Prakash Sharma, Vinay Chamola  
+> Preprint: **[arXiv:2607.22759](https://arxiv.org/abs/2607.22759)** [cs.AR], 23 July 2026 · [DOI: 10.48550/arXiv.2607.22759](https://doi.org/10.48550/arXiv.2607.22759)  
+> Manuscript prepared for submission to *IEEE Design & Test*.
+>
+> This repository is the artifact behind that paper: the benchmarking platform, the 50-task dataset, the per-benchmark analysis reports, and the generated figures.
+
 ## 📋 Overview
 
-This project establishes the first structured, reproducible benchmark for AI-assisted hardware design at the RTL (Register Transfer Level). It evaluates models across:
+This project provides a structured, reproducible benchmark for AI-assisted hardware design at the RTL (Register Transfer Level). Generated code is validated end-to-end with the real open-source toolchain — Verilator lint, Icarus Verilog simulation against self-checking testbenches, and Yosys synthesis — rather than with `pass@k` text metrics alone.
 
-- **Final dataset scope**: 50 curated Verilog design and verification tasks spanning 23 combinational, 14 sequential, 8 FSM, and 5 mixed/complex designs.
+**Scope**: 50 curated Verilog design and verification tasks (23 combinational, 14 sequential, 8 FSM, 5 mixed/complex), evaluated over 12 successive benchmark generations totalling 1,610 runs across 3 models.
+
+It evaluates models across:
 
 - **Circuit (HDL) generation** from textual specifications
 - **Testbench generation** for functional verification
 - **Quantitative benchmarking** against reference implementations
+- **Synthesizability** of the generated RTL via Yosys generic synthesis
 
 ## 🎯 Models Evaluated
 
@@ -38,13 +49,52 @@ This project establishes the first structured, reproducible benchmark for AI-ass
 - **Formal Equivalence Status**: Result of formal equivalence check (when enabled)
 - **Semantic Repair Applied**: List of repair operations applied during iterative refinement
 
+### Synthesis Metrics (Benchmark 12, post-hoc Yosys pass)
+Measured by a separate pass over the final iteration of every Benchmark 12 run, **not** by the live pipeline:
+- **Synthesizable (yes/no)**: Yosys generic synthesis completes without synthesis-blocking constructs
+- **Cell Count**: Post-synthesis cell count (area proxy)
+- **Wire Count**: Interconnect proxy
+- **Logic Levels**: Depth proxy reported after `abc -fast`
+
+Produced by `run_yosys_synthesis.py` → `results/Benchmark_12_Synthesis/synthesis_metrics.json`, and summarised into per-model / per-category tables by `aggregate_synthesis_results.py`. Note that the in-pipeline `gate_count` / `cell_count` fields in `individual_runs.json` are still `None` — the `SynthesisTool` class is never invoked during a run, so synthesis data lives only in the separate metrics file above.
+
 ### Metrics Defined but NOT Computed
 The following were originally planned but have **not been implemented** in any benchmark run:
-- **Synthesis Quality (SQ)**: Gate count / area via Yosys — `SynthesisTool` class exists in code but is never invoked; all results have `gate_count=None`, `cell_count=None`
 - **Testbench Detection Rate (TDR)**: Fault injection coverage — no fault injector built; `fault_detection_ratio` is always `None`
 - **Prompt Sensitivity (PS)**: Variance across prompt templates A/B/C — each phase uses a single fixed prompt style; cross-template comparison not run
 - **Hallucination Index (HI)**: Undeclared signal count — no code exists to detect these
-- **Usability Score (US)**: Composite formula `0.4*FC + 0.3*SV + 0.2*(1−area) + 0.1*TDR` — never evaluated (depends on SQ and TDR)
+- **Usability Score (US)**: Composite formula `0.4*FC + 0.3*SV + 0.2*(1−area) + 0.1*TDR` — never evaluated (depends on TDR, and on a normalized area term that the raw cell counts do not yet provide)
+- **Post-synthesis PPA** (timing, power, technology-mapped area): out of scope; the Yosys pass is a synthesizability gate, not a PPA evaluation
+
+## 🏆 Key Results (Benchmark 12 — final configuration)
+
+Full 50-task dataset, 3 repetitions per model (150 runs per model, 450 total). Mean ± σ is taken across the 3 repetitions at temperature 0.0, so σ measures **pipeline reproducibility**, not sampling diversity.
+
+| Model | Syntax Validity | Simulation Pass | Synthesizable | Avg Cells | Avg Gen Time |
+|-------|-----------------|-----------------|---------------|-----------|--------------|
+| TinyLlama-1.1B | **80.0% ± 3.46%** | **60.7% ± 5.03%** | **75.3%** | 5.6 | 3.72 s |
+| Llama-3-8B | 72.0% ± 2.00% | 59.3% ± 1.15% | 70.0% | 3.5 | 4.71 s |
+| StarCoder2-7B | 59.3% ± 1.15% | 35.3% ± 3.06% | 54.7% | 12.1 | 1.95 s |
+
+Averaged across the three models: **70.43% syntax validity**, **51.8% simulation pass**, **66.7% synthesizable** (300 of 450 runs). In this constrained, repair-assisted workflow the 1.1B model is competitive with the 8B model, which suggests workflow design matters as much as model scale for small RTL tasks. StarCoder2's synthesizable outputs carry the highest average cell count (12.1 vs. 5.6 and 3.5), i.e. structurally verbose RTL rather than compact logic.
+
+Synthesis-pass rate by design category (averaged across the 3 models):
+
+| Category | Synthesizable | Rate |
+|----------|---------------|------|
+| Sequential | 108 / 126 | 85.7% |
+| Combinational | 139 / 207 | 67.1% |
+| Mixed | 22 / 45 | 48.9% |
+| FSM | 31 / 72 | 43.1% |
+
+FSM and mixed designs remain the open problem: state-encoding errors and missing `default` cases create synthesis-blocking holes that testbench stimulus alone never reaches.
+
+Regenerate both tables from the raw results (these read `results/`, which is not part of the public clone — see [Project Structure](#-project-structure)):
+```bash
+cd Quantitative
+python compute_table3_stddev.py          # per-model mean ± σ
+python aggregate_synthesis_results.py    # synthesis tables + LaTeX snippet
+```
 
 ## 🚀 Quick Start
 
@@ -115,6 +165,14 @@ python statistical_analysis.py ../results/mini_benchmark/benchmark_results.json
 python visualizations.py ../results/mini_benchmark/benchmark_results.json ../figures/
 ```
 
+5. **(Optional) Run the Yosys synthesis pass over existing results:**
+```bash
+python run_yosys_synthesis.py          # → results/Benchmark_12_Synthesis/synthesis_metrics.json
+python aggregate_synthesis_results.py  # per-model + per-category synthesis tables
+```
+
+> **Heads-up:** `run_yosys_synthesis.py`, `aggregate_synthesis_results.py` and `compute_table3_stddev.py` hardcode an absolute `ROOT` path (`/Users/.../Desktop/Actual Projects/EDA`). Edit `ROOT` at the top of each script before running them on another machine.
+
 ## 🐳 Docker Setup
 
 > **Note on reproducibility**: All 12 benchmarks (1,610 runs) were conducted locally on macOS (Apple Silicon) using Icarus Verilog 12.0, Verilator 5.038, and Yosys 0.58 installed via Homebrew. The Docker setup is provided to allow others to run the pipeline on any platform without manual tool installation. It has been validated by successfully running the mini benchmark (5 tasks × 3 models × 3 repetitions) end-to-end inside the container.
@@ -176,8 +234,10 @@ python -c "from model_interface import OllamaInterface; OllamaInterface('llama3'
 
 ## 📁 Project Structure
 
+> **Note:** `results/` and `Research_Paper/` are listed below for completeness but are **excluded from version control** (see `.gitignore`) — a fresh clone will not contain them. Headline numbers for every benchmark are preserved in the tracked `Quantitative/Research_Data/*.md` reports and `figures/`. Ask via an issue if you need the raw `individual_runs.json` files.
+
 ```
-Paper/
+Benchmarking-Generative-AI-in-EDA-Workflows/
 ├── DATASET_LICENSE                                  # Dataset license (CC BY-NC 4.0)
 ├── Docs/                                            # Extended documentation set
 │   ├── architecture.md
@@ -191,6 +251,11 @@ Paper/
 │   ├── dataset_loader.py         # Task loading utilities
 │   ├── statistical_analysis.py   # Statistical analysis module
 │   ├── visualizations.py         # Plotting and visualization
+│   ├── dataset_visualizations.py # Dataset composition figures
+│   ├── generate_taxonomy_fig.py  # Failure-taxonomy figure for the paper
+│   ├── run_yosys_synthesis.py    # Post-hoc Yosys synthesis pass (Benchmark 12)
+│   ├── aggregate_synthesis_results.py  # Synthesis tables + LaTeX snippet
+│   ├── compute_table3_stddev.py  # Per-model mean ± σ across repetitions
 │   ├── confidence_tracker.py     # Entropy-based confidence modeling
 │   ├── feedback_generator.py     # Error feedback for refinement loops
 │   ├── iterative_evaluator.py    # Iterative evaluation driver
@@ -217,10 +282,11 @@ Paper/
 │       ├── sequential/           # Sequential circuits (14 tasks)
 │       ├── fsm/                  # Finite state machines (8 tasks)
 │       └── mixed/                # Mixed designs (5 tasks)
-├── Research_Paper/                                   # Reference papers + citations
+├── Research_Paper/                                   # Manuscript + related work (local only, gitignored)
 │   ├── CITATION.md
-│   └── *.pdf
-├── results/                                          # Generated benchmark outputs
+│   ├── My Paper/                                     # Manuscript source, figures, figure scripts
+│   └── *.pdf                                         # Related-work PDFs
+├── results/                                          # Generated benchmark outputs (local only, gitignored)
 │   ├── Benchmark_1&2_Results/
 │   ├── Benchmark_3&4_Results/
 │   ├── Benchmark_5_Results/
@@ -231,6 +297,7 @@ Paper/
 │   ├── Benchmark_10_Results/
 │   ├── Benchmark_11_Results/
 │   ├── Benchmark_12_Results/
+│   ├── Benchmark_12_Synthesis/                       # Yosys synthesis metrics for Benchmark 12
 │   └── mini_benchmark/                               # Docker-validated mini benchmark results
 ├── figures/                                          # Visualization exports by benchmark
 │   ├── 1st_Benchmark_figures/
@@ -257,6 +324,8 @@ This section documents all 12 benchmark tests, which files were used, and their 
 ### Analysis Tools (Post-Processing)
 - **`statistical_analysis.py`** - Standalone statistical analysis tool
 - **`visualizations.py`** - Standalone visualization generation tool
+- **`compute_table3_stddev.py`** - Per-model mean ± σ across repetitions
+- **`run_yosys_synthesis.py`** / **`aggregate_synthesis_results.py`** - Synthesizability pass and its summary tables
 
 ---
 
@@ -459,9 +528,23 @@ This section documents all 12 benchmark tests, which files were used, and their 
 - Strict mode (no entropy skips), waveform analysis, formal verification for FSM/complex tasks
 - Higher iteration caps (up to 6) with lower improvement threshold for refinement
 - Confidence tracking, semantic repair, and AST repair kept enabled
+- **Final reported configuration**: 70.43% syntax validity / 51.8% simulation pass averaged across the 3 models
 
 **Results**: `results/Benchmark_12_Results/`  
 **Analysis**: `Quantitative/Research_Data/12th_Benchmark_Results.md`
+
+---
+
+### Benchmark 12 — Synthesis Pass (post-hoc)
+**Runner**: `run_yosys_synthesis.py` → `aggregate_synthesis_results.py`  
+**Methodology**: Yosys generic synthesis (`hierarchy -auto-top`, `proc`/`fsm`/`memory`/`techmap`, `abc -fast`, `stat`) on the final iteration of every Benchmark 12 run, 30 s timeout per invocation  
+**Scope**: 450 Benchmark 12 runs (3 models × 50 tasks × 3 repetitions)  
+**Key Features**:
+- Technology-independent synthesizability gate — no liberty file required
+- Extracts synthesizable yes/no, cell count, wire count, and logic levels
+- Result: 300/450 runs (66.7%) synthesizable; sequential designs strongest (85.7%), FSM weakest (43.1%)
+
+**Results**: `results/Benchmark_12_Synthesis/synthesis_metrics.json`
 
 ---
 
@@ -489,6 +572,11 @@ This section documents all 12 benchmark tests, which files were used, and their 
 | `phase5_config.py` | 12 | Phase 5 configuration |
 | `phase5_feedback.py` | 12 | Category-aware feedback templates for Phase 5 |
 | `phase5_repair.py` | 12 | Phase 5 micro-repair engine |
+| `run_yosys_synthesis.py` | 12 (post-hoc) | Yosys generic synthesis over final-iteration outputs |
+| `aggregate_synthesis_results.py` | 12 (post-hoc) | Per-model / per-category synthesis tables + LaTeX snippet |
+| `compute_table3_stddev.py` | 12 (post-hoc) | Per-model mean ± σ across the 3 repetitions |
+| `dataset_visualizations.py` | — | Dataset composition and difficulty figures |
+| `generate_taxonomy_fig.py` | — | Failure-taxonomy figure for the manuscript |
 
 ---
 
@@ -513,6 +601,10 @@ This section documents all 12 benchmark tests, which files were used, and their 
 - Standard constrained prompts → Enhanced FSM/mixed-specific prompts with reference templates
 - Standard post-processing → Micro-repair engine runs before standard post-processing
 - Generic feedback → Category-aware feedback targeting FSM and mixed design failure modes
+
+**Post-Benchmark 12 (analysis only)**:
+- Compile + simulate validation → third gate added: Yosys generic synthesis over every final-iteration output
+- Point estimates → mean ± σ across the 3 repetitions, quantifying pipeline reproducibility
 
 ## 📖 Usage Examples
 
@@ -627,8 +719,35 @@ model = HuggingFaceInterface("org/model-name")
 ### Phase 4: Full Benchmark & Publication ✅
 - [x] Run complete experiments on final 50-task dataset (Benchmarks 10, 11, 12 — 1,610 total runs)
 - [x] Generate publication-ready results
-- [x] Write research paper (submitted for journal publication)
+- [x] Add Yosys synthesizability gate and per-model σ to the reported results
+- [x] Write research paper — preprint posted as [arXiv:2607.22759](https://arxiv.org/abs/2607.22759) (23 July 2026); prepared for submission to *IEEE Design & Test*
 
+### Next Steps (open)
+- [ ] Technology-mapped netlists and static timing analysis (PPA beyond the synthesizability gate)
+- [ ] Fault-injection testbench quality metric (TDR)
+- [ ] Prompt-template sensitivity study (PS)
+- [ ] FSM-specific repair: precise state-encoding feedback that the current loop cannot yet produce
+
+
+## 📝 Citation
+
+If you use this benchmark, dataset, or pipeline, please cite the paper:
+
+> A. Chakravertty, R. Koshti, B. P. Sharma, and V. Chamola, "Benchmarking LLMs for Verilog Design Flows," arXiv:2607.22759 [cs.AR], Jul. 2026. [Online]. Available: https://arxiv.org/abs/2607.22759
+
+```bibtex
+@misc{chakravertty2026benchmarking,
+  title         = {Benchmarking LLMs for Verilog Design Flows},
+  author        = {Chakravertty, Angshuman and Koshti, Rahul and Sharma, Buddhi Prakash and Chamola, Vinay},
+  year          = {2026},
+  month         = jul,
+  eprint        = {2607.22759},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AR},
+  doi           = {10.48550/arXiv.2607.22759},
+  url           = {https://arxiv.org/abs/2607.22759}
+}
+```
 
 ## 🤝 Contributing
 
@@ -656,4 +775,4 @@ See: [DATASET_LICENSE](DATASET_LICENSE)
 
 ---
 
-**Status**: Research complete, paper under journal review | **Last Updated**: March 2026
+**Status**: Research complete · preprint available at [arXiv:2607.22759](https://arxiv.org/abs/2607.22759) · manuscript prepared for *IEEE Design & Test* | **Last Updated**: November 2026
