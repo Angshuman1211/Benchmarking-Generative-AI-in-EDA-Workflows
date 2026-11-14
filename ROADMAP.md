@@ -2,7 +2,7 @@
 
 This document outlines the development roadmap for the Benchmarking Generative AI in EDA Workflows project.
 
-## Phase 1: Core Implementation ✅
+## Phase 1: Core Implementation
 
 **Status**: Completed
 
@@ -19,7 +19,7 @@ This document outlines the development roadmap for the Benchmarking Generative A
 
 ---
 
-## Phase 2: Enhanced Prompting & Post-Processing ✅
+## Phase 2: Enhanced Prompting & Post-Processing
 
 **Status**: Completed
 
@@ -43,17 +43,17 @@ This document outlines the development roadmap for the Benchmarking Generative A
 
 ---
 
-## Phase 3: Dataset Expansion ✅ (Concluded)
+## Phase 3: Dataset Expansion (Concluded)
 
 **Status**: Completed – scope intentionally capped at 50 curated tasks
 
-- [x] Expand to 50 tasks (Benchmark 10) ✅
+- [x] Expand to 50 tasks (Benchmark 10)
 - [ ] Additional expansion (de-scoped by design)
 
 **Current Progress**:
-- ✅ 50 tasks completed (23 combinational, 14 sequential, 8 FSM, 5 mixed)
-- ✅ Phase 4 pipeline validated on 50-task dataset (450 total generations)
-- 🛑 Expansion beyond 50 tasks paused to focus on depth, analysis quality, and publication prep
+- 50 tasks completed (23 combinational, 14 sequential, 8 FSM, 5 mixed)
+- Phase 4 pipeline validated on 50-task dataset (450 total generations)
+- Expansion beyond 50 tasks paused to focus on depth, analysis quality, and publication prep
 
 **Next Steps**:
 - Package and document the final 50-task dataset for release
@@ -67,11 +67,11 @@ This document outlines the development roadmap for the Benchmarking Generative A
 
 ---
 
-## Phase 4: Advanced Features 📋
+## Phase 4: Advanced Features
 
-**Status**: Partially Completed (Semantic-Aware Iterative Refinement ✅)
+**Status**: Partially completed (semantic-aware iterative refinement delivered)
 
-### Completed ✅
+### Completed
 - [x] Semantic-aware iterative refinement (Benchmarks 9–10)
 - [x] Waveform analysis
 - [x] Formal verification (optional, enabled for FSM in Phase 5)
@@ -81,7 +81,7 @@ This document outlines the development roadmap for the Benchmarking Generative A
 - [x] Task tiering for efficiency
 - [x] Phase 5: Enhanced FSM/mixed prompts with reference templates + micro-repair (Benchmark 12)
 
-### Planned 📋
+### Planned
 - [ ] Fault injection for testbench evaluation (not yet implemented; `fault_detection_ratio` always `None`)
 - [ ] Prompt template variation study (templates A/B/C defined but cross-template comparison not run)
 - [ ] Coverage analysis
@@ -100,7 +100,7 @@ This document outlines the development roadmap for the Benchmarking Generative A
 
 ---
 
-## Phase 5: Full Benchmark & Publication 📋
+## Phase 5: Full Benchmark & Publication
 
 **Status**: Planned
 
@@ -150,7 +150,7 @@ This document outlines the development roadmap for the Benchmarking Generative A
 ## Current Priorities (Q1 2026)
 
 ### High Priority
-1. ✅ Complete 50-task dataset validation (Done)
+1. Complete 50-task dataset validation (Done)
 2. Publish final 50-task dataset package & release notes
 3. FSM functional correctness research
 4. Error taxonomy development
@@ -171,7 +171,7 @@ This document outlines the development roadmap for the Benchmarking Generative A
 ## Success Metrics
 
 ### Dataset
-- [x] 50 tasks validated ✅ (final scope)
+- [x] 50 tasks validated (final scope)
 - [ ] Additional expansion (paused indefinitely)
 
 ### Performance
@@ -181,7 +181,7 @@ This document outlines the development roadmap for the Benchmarking Generative A
 - [ ] >70% mixed design functional correctness
 
 ### Research
-- [x] 11 benchmarks completed (Benchmarks 1–10 + 12) ✅
+- [x] 11 benchmarks completed (Benchmarks 1–10 + 12)
 - [ ] Research paper submitted
 - [ ] Open-source release
 - [ ] Community adoption
@@ -204,10 +204,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on contributing to the pro
 ## Timeline
 
 ### Q4 2025
-- ✅ Phase 4 implementation (Benchmarks 9–10)
-- ✅ 50-task dataset expansion (Benchmark 10)
-- ✅ Documentation structure
-- ✅ Phase 5 implementation: enhanced FSM/mixed prompts + micro-repair (Benchmark 12)
+- Phase 4 implementation (Benchmarks 9–10)
+- 50-task dataset expansion (Benchmark 10)
+- Documentation structure
+- Phase 5 implementation: enhanced FSM/mixed prompts + micro-repair (Benchmark 12)
 
 ### Q1 2026
 - Publish final 50-task dataset package

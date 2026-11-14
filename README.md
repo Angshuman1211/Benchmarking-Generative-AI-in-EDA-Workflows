@@ -1,8 +1,9 @@
 # Benchmarking Generative AI in EDA Workflows
 
-A comprehensive benchmarking framework for evaluating open-source generative AI models on automated Verilog HDL and testbench generation tasks.
+A reproducible benchmarking framework for evaluating open-source generative AI models on automated Verilog HDL and testbench generation tasks.
 
-> ### 📄 Paper
+> **Paper**
+>
 > **[Benchmarking LLMs for Verilog Design Flows](https://arxiv.org/abs/2607.22759)**  
 > Angshuman Chakravertty, Rahul Koshti, Buddhi Prakash Sharma, Vinay Chamola  
 > Preprint: **[arXiv:2607.22759](https://arxiv.org/abs/2607.22759)** [cs.AR], 23 July 2026 · [DOI: 10.48550/arXiv.2607.22759](https://doi.org/10.48550/arXiv.2607.22759)  
@@ -10,20 +11,20 @@ A comprehensive benchmarking framework for evaluating open-source generative AI 
 >
 > This repository is the artifact behind that paper: the benchmarking platform, the 50-task dataset, the per-benchmark analysis reports, and the generated figures.
 
-## 📋 Overview
+## Overview
 
 This project provides a structured, reproducible benchmark for AI-assisted hardware design at the RTL (Register Transfer Level). Generated code is validated end-to-end with the real open-source toolchain — Verilator lint, Icarus Verilog simulation against self-checking testbenches, and Yosys synthesis — rather than with `pass@k` text metrics alone.
 
 **Scope**: 50 curated Verilog design and verification tasks (23 combinational, 14 sequential, 8 FSM, 5 mixed/complex), evaluated over 12 successive benchmark generations totalling 1,610 runs across 3 models.
 
-It evaluates models across:
+The framework measures:
 
 - **Circuit (HDL) generation** from textual specifications
 - **Testbench generation** for functional verification
 - **Quantitative benchmarking** against reference implementations
 - **Synthesizability** of the generated RTL via Yosys generic synthesis
 
-## 🎯 Models Evaluated
+## Models Evaluated
 
 | Tier | Model | Size | Purpose |
 |------|-------|------|---------|
@@ -33,7 +34,7 @@ It evaluates models across:
 
 <img width="2830" height="1272" alt="pipeline_flow_diagram" src="https://github.com/user-attachments/assets/d0444274-b7cb-4b16-99aa-cfa5f6e74109" />
 
-## 📊 Evaluation Metrics
+## Evaluation Metrics
 
 ### Metrics Computed in Every Benchmark Run
 - **Syntax Validity (SV)**: % of files that compile without errors (Verilator + iverilog)
@@ -66,7 +67,7 @@ The following were originally planned but have **not been implemented** in any b
 - **Usability Score (US)**: Composite formula `0.4*FC + 0.3*SV + 0.2*(1−area) + 0.1*TDR` — never evaluated (depends on TDR, and on a normalized area term that the raw cell counts do not yet provide)
 - **Post-synthesis PPA** (timing, power, technology-mapped area): out of scope; the Yosys pass is a synthesizability gate, not a PPA evaluation
 
-## 🏆 Key Results (Benchmark 12 — final configuration)
+## Results (Benchmark 12, final configuration)
 
 Full 50-task dataset, 3 repetitions per model (150 runs per model, 450 total). Mean ± σ is taken across the 3 repetitions at temperature 0.0, so σ measures **pipeline reproducibility**, not sampling diversity.
 
@@ -96,7 +97,7 @@ python compute_table3_stddev.py          # per-model mean ± σ
 python aggregate_synthesis_results.py    # synthesis tables + LaTeX snippet
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -171,9 +172,9 @@ python run_yosys_synthesis.py          # → results/Benchmark_12_Synthesis/synt
 python aggregate_synthesis_results.py  # per-model + per-category synthesis tables
 ```
 
-> **Heads-up:** `run_yosys_synthesis.py`, `aggregate_synthesis_results.py` and `compute_table3_stddev.py` hardcode an absolute `ROOT` path (`/Users/.../Desktop/Actual Projects/EDA`). Edit `ROOT` at the top of each script before running them on another machine.
+> **Note:** `run_yosys_synthesis.py`, `aggregate_synthesis_results.py` and `compute_table3_stddev.py` hardcode an absolute `ROOT` path (`/Users/.../Desktop/Actual Projects/EDA`). Edit `ROOT` at the top of each script before running them on another machine.
 
-## 🐳 Docker Setup
+## Docker Setup
 
 > **Note on reproducibility**: All 12 benchmarks (1,610 runs) were conducted locally on macOS (Apple Silicon) using Icarus Verilog 12.0, Verilator 5.038, and Yosys 0.58 installed via Homebrew. The Docker setup is provided to allow others to run the pipeline on any platform without manual tool installation. It has been validated by successfully running the mini benchmark (5 tasks × 3 models × 3 repetitions) end-to-end inside the container.
 >
@@ -232,7 +233,7 @@ Ollama runs on the host machine; the container connects to it via `OLLAMA_BASE_U
 python -c "from model_interface import OllamaInterface; OllamaInterface('llama3')"
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 > **Note:** `results/` and `Research_Paper/` are listed below for completeness but are **excluded from version control** (see `.gitignore`) — a fresh clone will not contain them. Headline numbers for every benchmark are preserved in the tracked `Quantitative/Research_Data/*.md` reports and `figures/`. Ask via an issue if you need the raw `individual_runs.json` files.
 
@@ -311,7 +312,7 @@ Benchmarking-Generative-AI-in-EDA-Workflows/
 └── requirements.txt                                  # Python dependencies
 ```
 
-## 📊 Benchmark Test History
+## Benchmark Test History
 
 This section documents all 12 benchmark tests, which files were used, and their key features.
 
@@ -452,7 +453,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 - Complete examples for all task categories (combinational, sequential, FSM, mixed)
 - Enhanced post-processing with FSM/mixed template generation
 - Category-specific scaffolding to prevent truncation
-- FSM syntax validity breakthrough (StarCoder2: 0% → 66.7%)
+- FSM syntax validity recovered from 0% to 66.7% (StarCoder2)
 
 **Results**: `results/Benchmark_8_Results/`  
 **Analysis**: `Research_Data/8th_Benchmark_Results.md`
@@ -606,7 +607,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 - Compile + simulate validation → third gate added: Yosys generic synthesis over every final-iteration output
 - Point estimates → mean ± σ across the 3 repetitions, quantifying pipeline reproducibility
 
-## 📖 Usage Examples
+## Usage Examples
 
 ### Test a Single Model:
 ```python
@@ -646,7 +647,7 @@ viz.plot_overall_comparison("figures/comparison.png")
 viz.plot_pass_rate_by_category("figures/by_category.png")
 ```
 
-## 🔬 Extending the Framework
+## Extending the Framework
 
 ### Adding New Tasks
 
@@ -676,27 +677,27 @@ from model_interface import HuggingFaceInterface
 model = HuggingFaceInterface("org/model-name")
 ```
 
-## 📊 Current Dataset
+## Current Dataset
 
-- ✅ **50 benchmark tasks** (finalized scope)
+- **50 benchmark tasks** (finalized scope)
   - 23 combinational circuits (basic gates, arithmetic blocks, mux/decoder variants)
   - 14 sequential circuits (flip-flops, shift registers, counters, Johnson/PIPO variants)
   - 8 FSM designs (sequence detectors, controllers, traffic light)
   - 5 mixed/complex designs (priority encoder, ALU)
-- 🛑 **Further dataset expansion intentionally paused at 50 tasks** to focus on semantic-aware refinement, evaluation quality, and documentation.
+- **Dataset expansion is intentionally capped at 50 tasks**, prioritizing semantic-aware refinement, evaluation quality, and documentation over further breadth.
 
 <img width="4124" height="2715" alt="dataset_statistics_dashboard" src="https://github.com/user-attachments/assets/bfa912e3-6530-4e38-a0ad-4542766d3b55" />
 
-## 🛠️ Development Roadmap
+## Development Roadmap
 
-### Phase 1: Core Implementation ✅
+### Phase 1: Core Implementation — Complete
 - [x] Pipeline infrastructure
 - [x] Model integration (Ollama/HF)
 - [x] Starter dataset (5 tasks)
 - [x] Statistical analysis
 - [x] Visualization module
 
-### Phase 2: Enhanced Prompting & Post-Processing ✅
+### Phase 2: Enhanced Prompting & Post-Processing — Complete
 - [x] Constrained prompts with exact module/port specifications
 - [x] Comprehensive examples for all task types (20 tasks)
 - [x] Enhanced post-processing with FSM/mixed template generation
@@ -704,32 +705,32 @@ model = HuggingFaceInterface("org/model-name")
 - [x] Category-specific scaffolding to prevent truncation
 - [x] Full 20-task benchmark evaluation (8th benchmark)
 
-**Key Achievements:**
-- **FSM Breakthrough**: StarCoder2 achieves 66.7% syntax validity for FSM tasks (previously 0%)
-- **Mixed Design Success**: StarCoder2 achieves 66.7% functional correctness on priority encoder
-- **Sequential Expansion**: All models handle expanded sequential library (T flip-flop, shift register, PIPO register)
-- **Overall Improvement**: 70% syntax validity (Llama-3), 55% (StarCoder2), 65% (TinyLlama)
+**Outcomes at this stage:**
+- **FSM syntax validity**: StarCoder2 reached 66.7% on FSM tasks, up from 0%
+- **Mixed designs**: StarCoder2 reached 66.7% functional correctness on the priority encoder
+- **Sequential coverage**: All three models handled the expanded sequential library (T flip-flop, shift register, PIPO register)
+- **Overall syntax validity**: 70% (Llama-3), 65% (TinyLlama), 55% (StarCoder2)
 
-### Phase 3: Dataset Expansion ✅ (Concluded)
+### Phase 3: Dataset Expansion — Concluded
 - [x] Expand to 30 tasks
 - [x] Expand to 50 tasks (final scope)
 
 *Decision*: Scope is intentionally capped at 50 curated tasks to prioritize deeper analysis, semantic-aware refinement, and documentation polish over further breadth.
 
-### Phase 4: Full Benchmark & Publication ✅
+### Phase 4: Full Benchmark & Publication — Complete
 - [x] Run complete experiments on final 50-task dataset (Benchmarks 10, 11, 12 — 1,610 total runs)
 - [x] Generate publication-ready results
 - [x] Add Yosys synthesizability gate and per-model σ to the reported results
 - [x] Write research paper — preprint posted as [arXiv:2607.22759](https://arxiv.org/abs/2607.22759) (23 July 2026); prepared for submission to *IEEE Design & Test*
 
-### Next Steps (open)
+### Open Work
 - [ ] Technology-mapped netlists and static timing analysis (PPA beyond the synthesizability gate)
 - [ ] Fault-injection testbench quality metric (TDR)
 - [ ] Prompt-template sensitivity study (PS)
 - [ ] FSM-specific repair: precise state-encoding feedback that the current loop cannot yet produce
 
 
-## 📝 Citation
+## Citation
 
 If you use this benchmark, dataset, or pipeline, please cite the paper:
 
@@ -749,14 +750,11 @@ If you use this benchmark, dataset, or pipeline, please cite the paper:
 }
 ```
 
-## 🤝 Contributing
+## Contributing
 
-Contributions welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Submit a pull request
+Contributions are welcome. Please fork the repository, create a feature branch, and open a pull request describing the change and how it was validated.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - HDLBits for circuit examples
 - OpenCores for reference designs
