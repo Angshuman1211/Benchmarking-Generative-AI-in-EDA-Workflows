@@ -56,24 +56,46 @@ class FormalVerifier:
             }
         
         try:
+            # Absolute paths, quoted in the script below, so that project
+            # directories containing spaces do not break `read_verilog`.
+            ref_hdl = Path(ref_hdl).resolve()
+            gen_hdl = Path(gen_hdl).resolve()
+
             # Create Yosys script for equivalence check
+            # NOTE: `hierarchy -top -check` is invalid: -top consumes the next
+            # token as the module name, so Yosys aborts with
+            # "Module `-check' not found!" before reaching equiv_make.
+            # Correct form is `hierarchy -check -auto-top`.
+            # equiv_induct is required as well: equiv_simple alone cannot close
+            # sequential equivalence and leaves cells unproven even for two
+            # identical sequential designs.
             script = f"""
-# Read both designs
-read_verilog {ref_hdl}
-hierarchy -top -check
+# Read reference design
+read_verilog "{ref_hdl}"
+hierarchy -check -auto-top
 proc; opt; fsm; opt; memory; opt
 rename -top ref_design
+design -stash ref
 
-read_verilog {gen_hdl}
-hierarchy -top -check
+# Read generated design
+read_verilog "{gen_hdl}"
+hierarchy -check -auto-top
 proc; opt; fsm; opt; memory; opt
 rename -top gen_design
+design -stash gen
 
 # Equivalence check
+design -copy-from ref -as ref_design ref_design
+design -copy-from gen -as gen_design gen_design
 equiv_make ref_design gen_design equiv
+prep -top equiv
 equiv_simple -seq 10
+equiv_induct -seq 10
 equiv_status -assert
 """
+            ref_hdl = Path(ref_hdl).resolve()
+            gen_hdl = Path(gen_hdl).resolve()
+            script = script.replace("{ref_hdl}", str(ref_hdl)).replace("{gen_hdl}", str(gen_hdl))
             script_file = output_dir / "equiv_check.ys"
             script_file.write_text(script)
             
@@ -129,29 +151,43 @@ equiv_status -assert
             "errors": []
         }
         
-        # Check for equivalence status
-        if "Equivalence successfully proven" in output or "Proved" in output:
-            result["status"] = "proven"
+        # Yosys prints "Proved 0 previously unproven $equiv cells." even when
+        # nothing was proven, so a bare "Proved" substring is NOT a valid
+        # success test: it reported every inequivalent design as equivalent.
+        # "Trying to prove ...: failed." also appears on the successful path
+        # (equiv_simple fails, equiv_induct then succeeds), so it is not a
+        # valid failure test either. The authoritative signals are the final
+        # cell counts and the success banner.
+        counts = re.findall(
+            r'Of those cells (\d+) are proven and (\d+) are unproven',
+            output
+        )
+        if counts:
+            proven, unproven = int(counts[-1][0]), int(counts[-1][1])
+            result["cells_proven"] = proven
+            result["cells_unproven"] = unproven
+        else:
+            proven = unproven = None
+
+        if "Equivalence successfully proven" in output and (unproven in (0, None)):
+            result["status"] = "proven_equivalent"
             result["equivalent"] = True
-        elif "Found counterexample" in output or "Counterexample" in output:
-            result["status"] = "counterexample"
-            result["equivalent"] = False
-            # Extract counterexample details
-            counterexample_match = re.search(
-                r'Counterexample[:\s]+(.*?)(?:\n|$)',
-                output,
-                re.IGNORECASE | re.DOTALL
-            )
-            if counterexample_match:
-                result["counterexamples"].append(counterexample_match.group(1))
-        elif "Error" in output or "error" in stderr:
+        elif unproven is not None and unproven > 0:
+            # Yosys's equiv flow reports cells it could not close. That covers
+            # both genuine inequivalence and designs beyond the induction
+            # bound, and it does not distinguish them, so we do not claim to.
+            result["status"] = "unproven"
+            result["equivalent"] = None
+        elif 'ERROR:' in output:
+            # Yosys prefixes elaboration errors with the source location, so
+            # the marker is not anchored at the start of the line.
             result["status"] = "error"
-            # Extract error messages
-            error_lines = [line for line in stderr.split('\n') if 'error' in line.lower()]
-            result["errors"] = error_lines[:5]
+            result["errors"] = [
+                ln.strip() for ln in output.split('\n') if 'ERROR:' in ln
+            ][:5]
         else:
             result["status"] = "inconclusive"
-        
+
         return result
     
     def suggest_fixes(self, counterexample: Dict) -> List[str]:
@@ -166,9 +202,14 @@ equiv_status -assert
         """
         hints = []
         
-        if counterexample.get("status") == "counterexample":
-            hints.append("Logic equivalence check failed - design behavior differs from reference")
-            
+        if counterexample.get("status") in ("unproven", "counterexample"):
+            hints.append("Formal equivalence could not be proven against the reference design")
+            unproven = counterexample.get("cells_unproven")
+            if unproven:
+                hints.append(
+                    f"{unproven} output bit(s) could not be proven equivalent; "
+                    "check the driving logic and state update for those outputs"
+                )
             if counterexample.get("counterexamples"):
                 hints.append("Review counterexample to identify incorrect signal behavior")
         

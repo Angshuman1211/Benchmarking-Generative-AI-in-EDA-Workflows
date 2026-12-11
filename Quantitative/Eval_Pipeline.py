@@ -255,9 +255,11 @@ class SynthesisTool:
         Returns: dict with gate_count, cell_count, estimated_area
         """
         try:
-            # Create Yosys script
+            # The path is absolute and quoted so that project directories
+            # containing spaces do not break `read_verilog`.
+            hdl_abs = Path(hdl_file).resolve()
             script = f"""
-read_verilog {hdl_file}
+read_verilog "{hdl_abs}"
 hierarchy -auto-top
 proc; opt; fsm; opt; memory; opt
 techmap; opt
@@ -274,11 +276,24 @@ stat
                 timeout=60
             )
             
-            return self._parse_synthesis_stats(result.stdout)
+            stats = self._parse_synthesis_stats(result.stdout)
+            # Yosys exits non-zero on elaboration or synthesis failure; a run
+            # that produced no cell count did not synthesise.
+            stats["synthesizable"] = (
+                result.returncode == 0 and stats.get("cell_count") is not None
+            )
+            if not stats["synthesizable"]:
+                stats["synthesis_errors"] = [
+                    ln.strip() for ln in (result.stdout + "\n" + result.stderr).split("\n")
+                    if "ERROR:" in ln
+                ][:3]
+            return stats
             
         except Exception as e:
             print(f"Synthesis error: {e}")
-            return {"gate_count": None, "cell_count": None, "estimated_area": None}
+            return {"gate_count": None, "cell_count": None,
+                    "estimated_area": None, "synthesizable": False,
+                    "synthesis_errors": [str(e)]}
     
     def _parse_synthesis_stats(self, output: str) -> Dict:
         """Extract synthesis statistics"""
@@ -288,12 +303,17 @@ stat
             "estimated_area": None
         }
         
-        # Parse Yosys stat output
-        cell_match = re.search(r'Number of cells:\s+(\d+)', output)
-        if cell_match:
-            stats["cell_count"] = int(cell_match.group(1))
+        # Yosys stat block format is "        N cells" (indented), not
+        # "Number of cells: N". The latter never matched, so cell_count was
+        # always None on this path. Matches run_yosys_synthesis.py.
+        cell_matches = re.findall(r"^\s+(\d+)\s+cells\s*$", output, re.MULTILINE)
+        if cell_matches:
+            stats["cell_count"] = int(cell_matches[-1])
             stats["gate_count"] = stats["cell_count"]  # Approximate
             stats["estimated_area"] = stats["cell_count"] * 1.0  # Normalized units
+        wire_matches = re.findall(r"^\s+(\d+)\s+wires\s*$", output, re.MULTILINE)
+        if wire_matches:
+            stats["wire_count"] = int(wire_matches[-1])
         
         return stats
 

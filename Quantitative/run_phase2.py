@@ -140,445 +140,116 @@ def get_constrained_prompt(task_spec: str, module_name: str) -> str:
     example = ""
     
     # Combinational gates
-    if 'and_gate' in module_name:
-        example = """
-
-EXAMPLE - AND Gate:
-module and_gate(
-    input wire a,
-    input wire b,
-    output wire y
-);
-    assign y = a & b;
-endmodule
-"""
-    elif 'or_gate' in module_name:
-        example = """
-
-EXAMPLE - OR Gate:
-module or_gate(
-    input wire a,
-    input wire b,
-    output wire y
-);
-    assign y = a | b;
-endmodule
-"""
-    elif 'not_gate' in module_name:
-        example = """
-
-EXAMPLE - NOT Gate (Inverter):
-module not_gate(
-    input wire a,
-    output wire y
-);
-    assign y = ~a;
-endmodule
-"""
-    elif 'xor_gate' in module_name:
-        example = """
-
-EXAMPLE - XOR Gate:
-module xor_gate(
-    input wire a,
-    input wire b,
-    output wire y
-);
-    assign y = a ^ b;
-endmodule
-"""
-    # Combinational arithmetic
-    elif 'half_adder' in module_name:
-        example = """
-
-EXAMPLE - Half Adder:
-module half_adder(
-    input wire a,
-    input wire b,
-    output wire sum,
-    output wire carry
-);
-    assign sum = a ^ b;
-    assign carry = a & b;
-endmodule
-"""
-    elif 'full_adder' in module_name:
-        example = """
-
-EXAMPLE - Full Adder:
-module full_adder(
-    input wire a,
-    input wire b,
-    input wire cin,
-    output wire sum,
-    output wire cout
-);
-    assign {cout, sum} = a + b + cin;
-endmodule
-"""
-    elif 'adder_2bit' in module_name:
-        example = """
-
-EXAMPLE - 2-bit Adder:
-module adder_2bit(
-    input wire [1:0] a,
-    input wire [1:0] b,
-    output wire [1:0] sum,
-    output wire carry_out
-);
-    wire [2:0] result;
-    assign result = a + b;
-    assign sum = result[1:0];
-    assign carry_out = result[2];
-endmodule
-"""
-    # Combinational selection
-    elif 'mux' in module_name:
-        example = """
-
-EXAMPLE - 2-to-1 Multiplexer:
-module mux_2to1(
-    input wire d0,
-    input wire d1,
-    input wire sel,
-    output wire y
-);
-    assign y = sel ? d1 : d0;
-endmodule
-"""
-    elif 'decoder' in module_name:
-        example = """
-
-EXAMPLE - 2-to-4 Decoder with Enable:
-module decoder_2to4(
-    input wire en,
-    input wire [1:0] in,
-    output wire [3:0] out
-);
-    assign out = en ? (4'b0001 << in) : 4'b0000;
-endmodule
-"""
-    # Sequential basic
-    elif 'dff' in module_name or ('d_flipflop' in module_name):
-        example = """
-
-EXAMPLE - D Flip-Flop with Reset:
-module d_flipflop(
-    input wire clk,
-    input wire rst,
-    input wire d,
-    output reg q
-);
-    always @(posedge clk) begin
-        if (rst)
-            q <= 1'b0;
-        else
-            q <= d;
-    end
-endmodule
-"""
-    elif 't_flipflop' in module_name:
-        example = """
-
-EXAMPLE - T Flip-Flop with Reset:
-module t_flipflop(
-    input wire clk,
-    input wire rst,
-    input wire t,
-    output reg q
-);
-    always @(posedge clk) begin
-        if (rst)
-            q <= 1'b0;
-        else if (t)
-            q <= ~q;
-    end
-endmodule
-"""
-    # Sequential registers
-    elif 'shift_register' in module_name:
-        example = """
-
-EXAMPLE - 4-bit Shift Register:
-module shift_register_4bit(
-    input wire clk,
-    input wire rst,
-    input wire en,
-    input wire serial_in,
-    output reg [3:0] q
-);
-    always @(posedge clk) begin
-        if (rst)
-            q <= 4'b0000;
-        else if (en)
-            q <= {q[2:0], serial_in};
-    end
-endmodule
-"""
-    elif 'pipo_register' in module_name:
-        example = """
-
-EXAMPLE - 8-bit PIPO Register:
-module pipo_register_8bit(
-    input wire clk,
-    input wire rst,
-    input wire en,
-    input wire [7:0] d,
-    output reg [7:0] q
-);
-    always @(posedge clk) begin
-        if (rst)
-            q <= 8'h00;
-        else if (en)
-            q <= d;
-    end
-endmodule
-"""
-    # Sequential counters
-    elif 'counter' in module_name and 'johnson' not in module_name:
-        example = """
-
-EXAMPLE - 4-bit Counter with Reset and Enable:
-module counter_4bit(
-    input wire clk,
-    input wire rst,
-    input wire en,
-    output reg [3:0] count
-);
-    always @(posedge clk) begin
-        if (rst)
-            count <= 4'b0000;
-        else if (en)
-            count <= count + 1;
-    end
-endmodule
-"""
-    elif 'johnson_counter' in module_name:
-        example = """
-
-EXAMPLE - 4-bit Johnson Counter:
-module johnson_counter_4bit(
-    input wire clk,
-    input wire rst,
-    input wire en,
-    output reg [3:0] q
-);
-    always @(posedge clk) begin
-        if (rst)
-            q <= 4'b0000;
-        else if (en)
-            q <= {~q[0], q[3:1]};
-    end
-endmodule
-"""
-    # FSM examples
-    elif 'sequence_detector' in module_name:
-        example = """
-
-EXAMPLE - Moore FSM Sequence Detector (101 pattern):
-module sequence_detector_101(
-    input wire clk,
-    input wire rst,
-    input wire in_bit,
-    output reg detected
-);
-    localparam S0 = 2'b00;
-    localparam S1 = 2'b01;
-    localparam S2 = 2'b10;
-    
-    reg [1:0] state;
-    reg [1:0] next_state;
-    
-    always @(posedge clk) begin
-        if (rst)
-            state <= S0;
-        else
-            state <= next_state;
-    end
-    
-    always @(*) begin
-        detected = 1'b0;
-        case (state)
-            S0: next_state = in_bit ? S1 : S0;
-            S1: next_state = in_bit ? S1 : S2;
-            S2: begin
-                if (in_bit) begin
-                    detected = 1'b1;
-                    next_state = S1;
-                end else begin
-                    next_state = S0;
-                end
-            end
-            default: next_state = S0;
-        endcase
-    end
-endmodule
-"""
-    elif 'traffic_light' in module_name:
-        example = """
-
-EXAMPLE - Traffic Light Controller FSM:
-module traffic_light_controller(
-    input wire clk,
-    input wire rst,
-    output reg [2:0] ns_light,
-    output reg [2:0] ew_light
-);
-    localparam RED = 3'b100;
-    localparam YELLOW = 3'b010;
-    localparam GREEN = 3'b001;
-    localparam S_NS_GO = 2'b00;
-    localparam S_NS_WARN = 2'b01;
-    localparam S_EW_GO = 2'b10;
-    localparam S_EW_WARN = 2'b11;
-    
-    reg [1:0] state;
-    reg [1:0] next_state;
-    reg [1:0] timer;
-    
-    always @(posedge clk) begin
-        if (rst) begin
-            state <= S_NS_GO;
-            timer <= 2'b00;
-        end else begin
-            state <= next_state;
-            if (state != next_state)
-                timer <= 2'b00;
-            else
-                timer <= timer + 1'b1;
-        end
-    end
-    
-    always @(*) begin
-        next_state = state;
-        ns_light = RED;
-        ew_light = RED;
-        case (state)
-            S_NS_GO: begin
-                ns_light = GREEN;
-                if (timer == 2'd2) next_state = S_NS_WARN;
-            end
-            S_NS_WARN: begin
-                ns_light = YELLOW;
-                if (timer == 2'd1) next_state = S_EW_GO;
-            end
-            S_EW_GO: begin
-                ew_light = GREEN;
-                if (timer == 2'd2) next_state = S_EW_WARN;
-            end
-            S_EW_WARN: begin
-                ew_light = YELLOW;
-                if (timer == 2'd1) next_state = S_NS_GO;
-            end
-            default: next_state = S_NS_GO;
-        endcase
-    end
-endmodule
-"""
-    elif 'turnstile' in module_name:
-        example = """
-
-EXAMPLE - Turnstile Controller FSM:
-module turnstile_controller(
-    input wire clk,
-    input wire rst,
-    input wire coin,
-    input wire push,
-    output reg locked,
-    output reg alarm
-);
-    localparam S_LOCKED = 1'b0;
-    localparam S_UNLOCKED = 1'b1;
-    
-    reg state;
-    reg next_state;
-    
-    always @(posedge clk) begin
-        if (rst)
-            state <= S_LOCKED;
-        else
-            state <= next_state;
-    end
-    
-    always @(*) begin
-        alarm = 1'b0;
-        locked = (state == S_LOCKED);
-        next_state = state;
-        case (state)
-            S_LOCKED: begin
-                if (coin) begin
-                    next_state = S_UNLOCKED;
-                    locked = 1'b0;
-                end else if (push) begin
-                    alarm = 1'b1;
-                end
-            end
-            S_UNLOCKED: begin
-                locked = 1'b0;
-                if (push)
-                    next_state = S_LOCKED;
-            end
-            default: next_state = S_LOCKED;
-        endcase
-    end
-endmodule
-"""
-    # Mixed/Complex examples
-    elif 'priority_encoder' in module_name:
-        example = """
-
-EXAMPLE - Priority Encoder 4-to-2:
-module priority_encoder_4to2(
-    input wire [3:0] req,
-    output wire [1:0] code,
-    output wire valid
-);
-    assign valid = |req;
-    assign code = req[3] ? 2'b11 :
-                  req[2] ? 2'b10 :
-                  req[1] ? 2'b01 :
-                  req[0] ? 2'b00 : 2'b00;
-endmodule
-"""
-    elif 'alu' in module_name:
-        example = """
-
-EXAMPLE - 4-bit ALU:
-module simple_alu_4bit(
-    input wire [3:0] a,
-    input wire [3:0] b,
-    input wire [1:0] op,
-    output reg [3:0] result,
-    output reg carry_out,
-    output reg zero
-);
-    always @(*) begin
-        case (op)
-            2'b00: {carry_out, result} = a + b;
-            2'b01: {carry_out, result} = a - b;
-            2'b10: begin
-                result = a & b;
-                carry_out = 1'b0;
-            end
-            2'b11: begin
-                result = a ^ b;
-                carry_out = 1'b0;
-            end
-            default: begin
-                result = 4'h0;
-                carry_out = 1'b0;
-            end
-        endcase
-        zero = (result == 4'h0);
-    end
-endmodule
-"""
     
     # Determine category for scaffolding hints
     is_fsm = any(x in module_name for x in ['sequence_detector', 'traffic_light', 'turnstile'])
     is_mixed = any(x in module_name for x in ['priority_encoder', 'alu'])
     is_sequential = any(x in module_name for x in ['flipflop', 'counter', 'register', 'shift'])
     is_combinational = not (is_fsm or is_mixed or is_sequential)
+
+    # ---------------------------------------------------------------------
+    # Neutral few-shot example: one fixed illustrative module per category.
+    # AUDIT NOTE (2026-12-11): these are deliberately NOT any design in the
+    # benchmark. The previous implementation selected the example by matching
+    # the TARGET module name, which placed a complete, correct solution to the
+    # task inside the prompt for all 50/50 tasks. Never key an example on the
+    # target module name.
+    # ---------------------------------------------------------------------
+    if is_fsm:
+        example = """
+EXAMPLE (illustrative only - a DIFFERENT design from your task):
+module pulse_stretch_fsm(
+    input wire clk,
+    input wire rst,
+    input wire trig,
+    output reg pulse
+);
+    localparam S_IDLE = 2'b00;
+    localparam S_ONE  = 2'b01;
+    localparam S_TWO  = 2'b10;
+
+    reg [1:0] state;
+    reg [1:0] next_state;
+
+    always @(posedge clk) begin
+        if (rst)
+            state <= S_IDLE;
+        else
+            state <= next_state;
+    end
+
+    always @(*) begin
+        pulse = 1'b0;
+        next_state = state;
+        case (state)
+            S_IDLE: begin
+                if (trig) next_state = S_ONE;
+            end
+            S_ONE: begin
+                pulse = 1'b1;
+                next_state = S_TWO;
+            end
+            S_TWO: begin
+                pulse = 1'b1;
+                next_state = S_IDLE;
+            end
+            default: next_state = S_IDLE;
+        endcase
+    end
+endmodule
+"""
+    elif is_mixed:
+        example = """
+EXAMPLE (illustrative only - a DIFFERENT design from your task):
+module minmax_2bit(
+    input wire [1:0] x,
+    input wire [1:0] y,
+    input wire sel_max,
+    output reg [1:0] z
+);
+    always @(*) begin
+        case (sel_max)
+            1'b1:    z = (x > y) ? x : y;
+            default: z = (x < y) ? x : y;
+        endcase
+    end
+endmodule
+"""
+    elif is_sequential:
+        example = """
+EXAMPLE (illustrative only - a DIFFERENT design from your task):
+module jk_flipflop(
+    input wire clk,
+    input wire rst,
+    input wire j,
+    input wire k,
+    output reg q_out
+);
+    always @(posedge clk) begin
+        if (rst)
+            q_out <= 1'b0;
+        else begin
+            case ({j, k})
+                2'b00: q_out <= q_out;
+                2'b01: q_out <= 1'b0;
+                2'b10: q_out <= 1'b1;
+                2'b11: q_out <= ~q_out;
+            endcase
+        end
+    end
+endmodule
+"""
+    else:
+        example = """
+EXAMPLE (illustrative only - a DIFFERENT design from your task):
+module eq_2bit(
+    input wire [1:0] p,
+    input wire [1:0] q,
+    output wire eq
+);
+    assign eq = (p == q);
+endmodule
+"""
     
     # Add category-specific scaffolding hints
     scaffolding = ""
@@ -652,7 +323,75 @@ Generate ONLY the complete Verilog module code:
 """
 
 
-def post_process_verilog(code: str, expected_module_name: str) -> str:
+def post_process_verilog(code: str, expected_module_name: str, *, normalise_sv: bool = False) -> str:
+    """Normalise a raw model response into one Verilog-2001 module. FORMAT ONLY.
+
+    AUDIT NOTE (2026-12-11). This function performs *format* normalisation and
+    nothing else. It must never substitute, complete, infer or repair design
+    logic. The previous implementation (retained below, unused, as
+    post_process_verilog_LEGACY_DO_NOT_USE) replaced the model's output with one
+    of 21 hard-coded reference designs whenever any of several heuristics fired
+    (28.4% of all generated designs on disk), and deleted Verilog `begin`/`end`
+    via case-insensitive VHDL regexes. Both invalidated every pass-rate measured
+    with it. Do not reintroduce design-level rewriting here.
+
+    Steps, all purely syntactic:
+      1. take the fenced code block if the response has one
+      2. drop chat/special tokens and stray wrapping backticks
+      3. keep only text from the first `module` to the last `endmodule`
+      4. rename the module to the name the testbench instantiates
+      5. close the module if the response was truncated
+    `normalise_sv` additionally maps a few SystemVerilog keywords to
+    Verilog-2001; it is OFF by default, because emitting SystemVerilog is a real
+    compliance failure that the benchmark should record rather than hide.
+    """
+    if not code:
+        return ""
+
+    # 1. prefer a fenced code block
+    m = re.search(r"```(?:systemverilog|verilog|sv|v)?[ \t]*\n(.*?)```",
+                  code, re.DOTALL | re.IGNORECASE)
+    if m:
+        code = m.group(1)
+
+    # 2. chat/special tokens, and stray backticks used as inline-code markers.
+    #    Backticks before a word are left alone so `timescale / `define survive.
+    code = re.sub(r"<\|[^|>]*\|>", "", code)
+    code = re.sub(r"</?s>", "", code)
+    code = re.sub(r"`(?=\s|$)", "", code)
+    code = re.sub(r"`(?=module\b|endmodule\b)", "", code)
+
+    # 3. keep only the module text
+    i = code.lower().find("module")
+    if i > 0:
+        code = code[i:]
+    j = code.lower().rfind("endmodule")
+    if j != -1:
+        code = code[: j + len("endmodule")]
+
+    # 4. optional SystemVerilog -> Verilog-2001 (off by default)
+    if normalise_sv:
+        code = re.sub(r"\balways_ff\b\s*", "always ", code)
+        code = re.sub(r"\balways_comb\b", "always @(*)", code)
+        code = re.sub(r"\balways_latch\b", "always @(*)", code)
+        code = re.sub(r"\blogic\b", "wire", code)
+
+    # 5. module name must match what the testbench instantiates
+    # [\w$]+ not [A-Za-z_]\w* : models emit names that start with a digit
+    # ("4bit_alu", "1bit_dff"), which are illegal Verilog identifiers. The
+    # old class did not match them, so the rename silently failed and the
+    # design was scored as a syntax error caused by its own module name.
+    code = re.sub(r"\bmodule\s+[\w$]+", f"module {expected_module_name}",
+                  code, count=1)
+
+    # 6. close a truncated module
+    if "endmodule" not in code.lower():
+        code = code.rstrip() + "\nendmodule"
+
+    return code.strip() + "\n"
+
+
+def post_process_verilog_LEGACY_DO_NOT_USE(code: str, expected_module_name: str) -> str:
     """Phase 2: Enhanced post-processing with comprehensive syntax fixes"""
     port_info = get_port_spec(expected_module_name)
     # Fix case issues (MODULE -> module)

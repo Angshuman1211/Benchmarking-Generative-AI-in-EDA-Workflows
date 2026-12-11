@@ -5,6 +5,7 @@ Improved prompts, micro-repair, and targeted feedback for FSM and Mixed designs
 """
 
 import sys
+import os
 import json
 import statistics
 from pathlib import Path
@@ -32,7 +33,7 @@ import time
 REPETITIONS_PER_PROMPT = 3
 TEMPERATURE = 0.0
 # Benchmark label (results directory)
-BENCHMARK_NAME = "Benchmark_12_Results"
+BENCHMARK_NAME = os.getenv("BENCHMARK_NAME", "Benchmark_12_Results")
 
 
 def get_task_tier(task) -> int:
@@ -147,8 +148,17 @@ def get_eval_settings_for_task(task, config: Phase5Config):
 
 
 def extract_fsm_transitions(task_spec: str, module_name: str) -> str:
-    """Extract FSM state transitions from task specification and return DSL format"""
-    # Parse common FSM patterns from specification
+    """Return a machine-readable FSM specification for a known benchmark design.
+
+    AUDIT NOTE (2026-12-11): despite the name, this performs NO extraction from
+    `task_spec`. It returns a hand-authored state/transition/output table selected
+    by `module_name`. That is a behavioural specification rather than HDL, so it is
+    not solution leakage in the way the old name-keyed code examples were. It is,
+    however, hand-written per design, so it does NOT generalise to an unseen FSM.
+    Any reported gain for FSM-aware prompting is an UPPER BOUND that presumes a
+    human-supplied formal spec per design. State this when reporting it.
+    """
+    # NOTE: hard-coded per design; `task_spec` is deliberately unused.
     fsm_dsl = ""
     
     if 'sequence_detector' in module_name and '101' in module_name:
@@ -227,50 +237,41 @@ def get_phase5_prompt(task_spec: str, module_name: str) -> str:
     fsm_template = ""
     if is_fsm:
         fsm_template = """
-=== FSM REFERENCE TEMPLATE ===
-Use the standard 2-always FSM template:
+=== FSM REFERENCE STRUCTURE ===
+Use the standard 2-always-block FSM structure. The sketch below uses placeholder
+names and is NOT your task. Apply the STRUCTURE to the behaviour your
+specification requires.
 
-localparam S0 = 2'b00;
-localparam S1 = 2'b01;
-localparam S2 = 2'b10;
+localparam ST_A = 2'b00;
+localparam ST_B = 2'b01;
+localparam ST_C = 2'b10;
 
 reg [1:0] state;
 reg [1:0] next_state;
 
 always @(posedge clk) begin
     if (rst)
-        state <= S0;
+        state <= ST_A;
     else
         state <= next_state;
 end
 
 always @(*) begin
-    next_state = state;  // Initialize before case
-    detected = 1'b0;    // Initialize outputs
+    next_state = state;   // initialise before case
+    /* initialise every output here */
     case (state)
-        S0: next_state = in_bit ? S1 : S0;
-        S1: next_state = in_bit ? S1 : S2;
-        S2: begin
-            if (in_bit) begin
-                detected = 1'b1;
-                next_state = S1;
-            end else begin
-                next_state = S0;
-            end
-        end
-        default: next_state = S0;  // ALWAYS include default
+        ST_A: /* next_state = ... based on your inputs */ ;
+        ST_B: /* next_state = ... */ ;
+        ST_C: /* next_state = ... */ ;
+        default: next_state = ST_A;   // ALWAYS include default
     endcase
 end
 
 KEY FSM RULES:
 1. TWO always blocks: always @(posedge clk) for state, always @(*) for next_state
-2. Initialize next_state before case statement
-3. Initialize all outputs before case statement
-4. Wrap multi-statement case items with begin/end
-5. ALWAYS include default case
-6. NEVER put case statement outside always block
-7. NEVER assign state in always @(*) block
-
+2. Initialize next_state before the case statement
+3. Initialize all outputs before the case statement
+4. Always include a default case
 """
     
     # Mixed Case Formatting Rules
@@ -280,38 +281,26 @@ KEY FSM RULES:
         alu_template = ""
         if 'alu' in module_name:
             alu_template = """
-=== ALU LOGIC TEMPLATE (EXPLICIT OPERATION MAPPING) ===
-ALUs must compute outputs combinationally. Use this exact structure:
+=== COMBINATIONAL OPERATION-SELECT STRUCTURE ===
+Operation-select designs must compute their outputs combinationally.
+Use this STRUCTURE. The operation encodings and semantics come from YOUR
+specification, not from this sketch.
 
 always @(*) begin
-    result = 4'b0000;  // Initialize before case
-    carry_out = 1'b0;
-    case (op)
-        2'b00: {carry_out, result} = a + b;  // ADD operation
-        2'b01: {carry_out, result} = a - b;  // SUBTRACT operation
-        2'b10: begin  // AND operation (multi-statement needs begin/end)
-            result = a & b;
-            carry_out = 1'b0;
-        end
-        2'b11: begin  // XOR operation
-            result = a ^ b;
-            carry_out = 1'b0;
-        end
-        default: begin
-            result = 4'h0;
-            carry_out = 1'b0;
-        end
+    /* initialise every output before the case */
+    case (op_select)
+        /* one case item per operation named in your specification;    */
+        /* a case item with more than one statement needs begin/end    */
+        default: /* assign every output a safe default */ ;
     endcase
-    zero = (result == 4'h0);
 end
 
-CRITICAL ALU RULES:
-1. ALUs MUST use always @(*) or always_comb, NEVER always_ff
-2. ALUs are combinational logic - no clock needed
-3. Initialize result before case statement
-4. Each operation (add, subtract, AND, XOR) must be explicitly mapped
-5. Carry_out is only valid for add/subtract operations
-6. Zero flag is computed after case statement
+CRITICAL RULES:
+1. Use always @(*) (or always_comb), NEVER always_ff, for combinational logic
+2. Combinational logic needs no clock
+3. Initialize all outputs before the case statement
+4. Map every operation your specification lists, explicitly
+5. Include a default case that assigns every output
 
 """
         
@@ -319,38 +308,29 @@ CRITICAL ALU RULES:
 === CASE FORMATTING RULES (MIXED DESIGNS) ===
 RULES FOR CASE STATEMENTS:
 - Every case item must use begin/end if it has more than one statement
-- Do NOT put 'end' inside a case item (e.g., "2'b00: result = a + b; end" is WRONG)
-- Wrap the whole case in always @(*) or always_comb (NEVER always_ff for ALU)
-- Initialize the output before the case: result = 4'b0000;
-- ALUs must use always_comb or always @(*), never always_ff
-- Each case item must assign the result variable
+- Do NOT put a stray 'end' inside a case item
+- Wrap the whole case in always @(*) or always_comb (NEVER always_ff)
+- Initialize every output before the case statement
+- Each case item must assign the output variable
+- Include a default case that assigns every output
 
-CORRECT CASE STRUCTURE:
+CORRECT CASE STRUCTURE (placeholder names - NOT your task; the operations and
+their encodings come from YOUR specification):
 always @(*) begin
-    result = 4'b0000;  // Initialize before case
-    case (op)
-        2'b00: {{carry_out, result}} = a + b;
-        2'b01: {{carry_out, result}} = a - b;
-        2'b10: begin  // Multi-statement needs begin/end
-            result = a & b;
-            carry_out = 1'b0;
-        end
-        2'b11: begin
-            result = a ^ b;
-            carry_out = 1'b0;
-        end
-        default: begin
-            result = 4'h0;
-            carry_out = 1'b0;
-        end
+    /* initialise every output here, before the case */
+    case (op_select)
+        /* ENC_0: single-statement item */ ;
+        /* ENC_1: another single-statement item */ ;
+        /* ENC_2: begin ... end  when an item needs more than one statement */ ;
+        default: /* assign every output a safe default */ ;
     endcase
-    zero = (result == 4'h0);
+    /* any flag computed from the result goes here, after the case */
 end
 
 WRONG PATTERNS TO AVOID:
-- 2'b00: result = a + b; end  (stray 'end' inside case item)
-- case (op) result = a + b; endcase  (missing begin/end for multi-statement)
-- always_ff @(posedge clk) for ALU  (ALU must be combinational)
+- a case item ending with a stray 'end'
+- statements between 'case (...)' and its first item
+- always_ff @(posedge clk) for combinational logic
 
 {alu_template}
 """
@@ -371,33 +351,34 @@ WRONG PATTERNS TO AVOID:
             broken_fsm_example = """
 
 === BROKEN FSM EXAMPLE (DO NOT REPEAT THESE MISTAKES) ===
-// WRONG - case outside always block:
-module sequence_detector_101(...);
+// Placeholder names - NOT your task.
+// WRONG - case outside always block, misplaced end:
+module generic_fsm(...);
     reg [1:0] state;
     always @(posedge clk) begin
-        if (rst) state <= S0; end  // WRONG: end closes block before else
+        if (rst) state <= ST_A; end  // WRONG: end closes block before else
         else state <= next_state;
     end
-    case (state)  // WRONG: case outside always block
-        S0: next_state = in_bit ? S1 : S0;
+    case (state)                     // WRONG: case outside always block
+        ST_A: next_state = ST_B;
     endcase
 endmodule
 
 // FIXED - correct structure:
-module sequence_detector_101(...);
+module generic_fsm(...);
     reg [1:0] state;
     reg [1:0] next_state;
-    always @(posedge clk) begin  // Correct: begin/end properly placed
+    always @(posedge clk) begin      // Correct: begin/end properly placed
         if (rst)
-            state <= S0;
+            state <= ST_A;
         else
             state <= next_state;
     end
-    always @(*) begin  // Correct: case inside always block
+    always @(*) begin                // Correct: case inside always block
         next_state = state;
         case (state)
-            S0: next_state = in_bit ? S1 : S0;
-            default: next_state = S0;  // Correct: default included
+            ST_A: next_state = ST_B;
+            default: next_state = ST_A;   // Correct: default included
         endcase
     end
 endmodule

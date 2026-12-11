@@ -89,48 +89,17 @@ CRITICAL RULES:
 7. For sequential: use non-blocking (<=) ONLY, never mix with blocking (=)
 8. NO explanations, ONLY code
 
-Examples:
-- Combinational: assign y = a & b;
-- Sequential: always @(posedge clk) begin if (rst) q <= 0; else q <= d; end
+Examples of Verilog-2001 idiom (placeholder names, NOT your task):
+- Combinational: assign z = (p ^ q) & r;
+- Sequential: always @(posedge clk) begin if (rst) acc <= 0; else acc <= acc + step; end
 
 Generate the complete, error-free module now:
 """
 
 
-def post_process_verilog(code: str, expected_module_name: str) -> str:
-    """Phase 3: Enhanced post-processing"""
-    # Remove text before 'module'
-    if 'module' in code:
-        code = code[code.find('module'):]
-    
-    # Remove text after 'endmodule'
-    if 'endmodule' in code:
-        end_pos = code.find('endmodule') + len('endmodule')
-        code = code[:end_pos]
-    
-    # Fix module name
-    code = re.sub(r'module\s+\w+\s*\(', f'module {expected_module_name}(', code, count=1)
-    
-    # Fix SystemVerilog → Verilog
-    code = re.sub(r'\blogic\b', 'wire', code)
-    code = re.sub(r'\blet\s+', 'wire ', code)
-    
-    # Remove BSV constructs
-    code = re.sub(r'rule\s+\w+.*?endrule', '', code, flags=re.DOTALL)
-    
-    # Remove invalid operators
-    code = code.replace('=>', '')
-    code = code.replace('sub-operation', '')
-    
-    # Remove SystemVerilog constructs
-    code = re.sub(r'input_port#.*?\n', '', code)
-    code = re.sub(r'new_\w+\(.*?\)', '', code)
-    
-    # Ensure endmodule exists
-    if 'endmodule' not in code:
-        code += '\nendmodule'
-    
-    return code
+# post_process_verilog: use the single audited implementation from run_phase2
+#   (audit 2026-12-11 - see run_phase2.post_process_verilog docstring).
+from run_phase2 import post_process_verilog  # noqa: E402
 
 
 def generate_with_refinement(model, task_spec: str, module_name: str, max_attempts: int = 3):

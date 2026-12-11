@@ -55,7 +55,9 @@ class OllamaInterface:
         specification: str, 
         prompt_template: str = "A",
         temperature: float = 0.0,
-        max_tokens: int = 512
+        max_tokens: int = 512,
+        post_process: bool = True,
+        seed: int = 0
     ) -> Tuple[str, float]:
         """
         Generate Verilog HDL from specification
@@ -63,43 +65,84 @@ class OllamaInterface:
         Args:
             specification: Natural language description of circuit
             prompt_template: Template ID ('A', 'B', or 'C')
-            temperature: Sampling temperature (0.0 = deterministic)
+            temperature: Sampling temperature (0.0 = deterministic greedy decoding)
             max_tokens: Maximum tokens to generate
+            post_process: Apply Verilog extraction to the raw model response.
+                Set False to obtain the unmodified response, which the
+                ablation baseline requires.
+            seed: Decoding seed passed to the backend.
             
         Returns:
             Tuple of (generated_code, generation_time_seconds)
         """
         prompt = self._construct_prompt(specification, prompt_template)
-        
+
+        # --- EXPERIMENT 1: correct serving for BASE (non-instruct) models ------
+        # Ollama's starcoder2 template renders  <file_sep>{prompt}<|end_of_text|>
+        # when no FIM suffix is given, i.e. it appends the end-of-document token
+        # AFTER the prompt. The model therefore sees a document that has already
+        # terminated and emits nothing. raw=True bypasses the template; appending
+        # a code prefix puts a completion model into code mode. Off by default.
+        raw_mode = False
+        if os.environ.get("BASE_MODEL_RAW") == "1" and self._is_base_model():
+            raw_mode = True
+            prompt = prompt.rstrip() + "\n\n// Verilog implementation:\nmodule "
+
+        # --- EXPERIMENT 2: best-of-n sampling --------------------------------
+        n = int(os.environ.get("BEST_OF_N", "1"))
+        env_temp = os.environ.get("GEN_TEMPERATURE")
+        if env_temp is not None:
+            temperature = float(env_temp)
+
         start_time = time.time()
-        
+
         try:
-            response = requests.post(
-                f"{self.base_url}/api/generate",
-                json={
+            candidates = []
+            for i in range(max(1, n)):
+                body = {
                     "model": self.model_name,
                     "prompt": prompt,
-                    "temperature": temperature,
                     "stream": False,
+                    # Ollama reads sampling parameters ONLY from "options".
+                    # A top-level "temperature" key is silently ignored, which
+                    # previously left generation at the server default (0.8)
+                    # despite every caller requesting 0.0.
                     "options": {
-                        "num_predict": max_tokens
+                        "num_predict": max_tokens,
+                        "temperature": temperature,
+                        # distinct seed per sample, else n identical greedy draws
+                        "seed": seed + i
                     }
-                },
-                timeout=120  # 2 minute timeout
+                }
+                if raw_mode:
+                    body["raw"] = True
+                    body["options"]["stop"] = ["endmodule", "<file_sep>",
+                                               "<|end_of_text|>", "\nmodule "]
+                response = requests.post(
+                    f"{self.base_url}/api/generate", json=body, timeout=120
+                )
+                if response.status_code != 200:
+                    print(f"Error: API returned {response.status_code}")
+                    return self._fallback_code(), time.time() - start_time
+                text = response.json().get('response', '')
+                if raw_mode:
+                    # we primed with "module "; put it back and close the block
+                    text = "module " + text
+                    if "endmodule" not in text:
+                        text = text.rstrip() + "\nendmodule\n"
+                candidates.append(text)
+
+            generation_time = time.time() - start_time
+            raw_choice = (self._select_best_candidate(candidates)
+                          if len(candidates) > 1 else candidates[0])
+
+            # Extract just the Verilog code, unless the caller wants raw output
+            code = (
+                self._extract_verilog_code(raw_choice)
+                if post_process else raw_choice
             )
-            
-            if response.status_code == 200:
-                result = response.json()
-                generated_code = result.get('response', '')
-                generation_time = time.time() - start_time
-                
-                # Extract just the Verilog code
-                code = self._extract_verilog_code(generated_code)
-                return code, generation_time
-            else:
-                print(f"Error: API returned {response.status_code}")
-                return self._fallback_code(), time.time() - start_time
-                
+            return code, generation_time
+
         except requests.exceptions.Timeout:
             print(f"Timeout generating code for: {specification[:50]}...")
             return self._fallback_code(), 120.0
@@ -107,6 +150,34 @@ class OllamaInterface:
             print(f"Error during generation: {e}")
             return self._fallback_code(), time.time() - start_time
     
+    def _is_base_model(self) -> bool:
+        """True for completion-only (non instruction-tuned) code models."""
+        m = (self.model_name or "").lower()
+        return any(k in m for k in ("starcoder", "codegen", "santacoder",
+                                    "replit", "stable-code"))
+
+    def _select_best_candidate(self, candidates):
+        """Best-of-n: prefer a candidate that passes verilator --lint-only.
+        Falls back to the longest candidate when none lint or verilator is
+        unavailable. Selection uses the linter only - never a reference design."""
+        import subprocess, tempfile
+        best_fail = max(candidates, key=len)
+        for c in candidates:
+            code = self._extract_verilog_code(c)
+            if not code or not code.strip():
+                continue
+            try:
+                with tempfile.NamedTemporaryFile('w', suffix='.v', delete=False) as fh:
+                    fh.write(code); tmp = fh.name
+                rc = subprocess.run(["verilator", "--lint-only", "-Wno-fatal", tmp],
+                                    capture_output=True, timeout=60).returncode
+                os.unlink(tmp)
+                if rc == 0:
+                    return c
+            except Exception:
+                return best_fail
+        return best_fail
+
     def generate_with_confidence(
         self,
         specification: str,
@@ -228,15 +299,9 @@ Verilog module:"""
     
     def _fallback_code(self) -> str:
         """Return fallback code on error"""
-        return """// Error: Failed to generate code
-module error_module(
-    input wire clk,
-    output reg error
-);
-    always @(posedge clk) begin
-        error <= 1'b1;
-    end
-endmodule"""
+        # Deliberately NOT valid Verilog: a generation failure must never be
+        # counted as a syntactically valid design (it was, twice, before this).
+        return "// GENERATION FAILED - no model output\n"
 
 
 class HuggingFaceInterface:

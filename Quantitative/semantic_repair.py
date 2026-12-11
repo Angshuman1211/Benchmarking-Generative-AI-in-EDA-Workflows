@@ -102,7 +102,7 @@ class SemanticRepair:
                 hints.extend(waveform_hints)
         
         # Formal verification hints
-        if analysis["formal_status"].get("status") == "counterexample":
+        if analysis["formal_status"].get("status") in ("unproven", "counterexample"):
             if self.formal_verifier:
                 formal_hints = self.formal_verifier.suggest_fixes(analysis["formal_status"])
                 hints.extend(formal_hints)
