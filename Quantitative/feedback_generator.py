@@ -10,7 +10,10 @@ class FeedbackGenerator:
     """Generates feedback from errors and analysis for iterative refinement"""
     
     def __init__(self, max_length: int = 500):
-        self.max_length = max_length
+        # EXPERIMENT 3: the 500-char cap can drop the actual error line.
+        # FEEDBACK_CHAR_CAP overrides it; default behaviour is unchanged.
+        import os as _os
+        self.max_length = int(_os.environ.get("FEEDBACK_CHAR_CAP", max_length))
     
     def compile_feedback(self, compile_errors: List[str]) -> str:
         """

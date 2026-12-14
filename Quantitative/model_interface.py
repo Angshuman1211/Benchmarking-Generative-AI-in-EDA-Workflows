@@ -84,12 +84,27 @@ class OllamaInterface:
         # terminated and emits nothing. raw=True bypasses the template; appending
         # a code prefix puts a completion model into code mode. Off by default.
         raw_mode = False
-        if os.environ.get("BASE_MODEL_RAW") == "1" and self._is_base_model():
+        _bmr = os.environ.get("BASE_MODEL_RAW", "")
+        if _bmr == "force" or (_bmr == "1" and self._is_base_model()):
             raw_mode = True
             prompt = prompt.rstrip() + "\n\n// Verilog implementation:\nmodule "
 
         # --- EXPERIMENT 2: best-of-n sampling --------------------------------
         n = int(os.environ.get("BEST_OF_N", "1"))
+        # distinct base seed per repetition, so repeated runs at T>0 give a
+        # real standard deviation instead of three identical greedy draws
+        seed = seed + int(os.environ.get("GEN_SEED_OFFSET", "0"))
+        # GEN_MAX_TOKENS raises the generation cap for large designs. Unset, the
+        # cap stays at whatever the caller passed (512), so the 50-task
+        # benchmark runs are byte-identical to the audited configuration.
+        _max_tokens = int(os.environ.get("GEN_MAX_TOKENS", max_tokens))
+        # A hard 120 s HTTP timeout silently became a "model failure": the
+        # request was aborted, _fallback_code() wrote "GENERATION FAILED", and
+        # that was scored as a syntax error. Harmless at 512 tokens, fatal for
+        # large designs, where generation routinely runs past 120 s. Default is
+        # unchanged so the audited 50-task runs stay reproducible.
+        _req_timeout = int(os.environ.get("GEN_TIMEOUT", "120"))
+
         env_temp = os.environ.get("GEN_TEMPERATURE")
         if env_temp is not None:
             temperature = float(env_temp)
@@ -108,7 +123,7 @@ class OllamaInterface:
                     # previously left generation at the server default (0.8)
                     # despite every caller requesting 0.0.
                     "options": {
-                        "num_predict": max_tokens,
+                        "num_predict": _max_tokens,
                         "temperature": temperature,
                         # distinct seed per sample, else n identical greedy draws
                         "seed": seed + i
@@ -119,7 +134,7 @@ class OllamaInterface:
                     body["options"]["stop"] = ["endmodule", "<file_sep>",
                                                "<|end_of_text|>", "\nmodule "]
                 response = requests.post(
-                    f"{self.base_url}/api/generate", json=body, timeout=120
+                    f"{self.base_url}/api/generate", json=body, timeout=_req_timeout
                 )
                 if response.status_code != 200:
                     print(f"Error: API returned {response.status_code}")

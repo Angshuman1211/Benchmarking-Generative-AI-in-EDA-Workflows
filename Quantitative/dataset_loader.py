@@ -18,6 +18,10 @@ class BenchmarkTask:
     difficulty: str
     inputs: List[str]
     outputs: List[str]
+    # Optional, for hierarchical tasks. Defaults keep every existing task and
+    # every existing caller behaving exactly as before.
+    top_module: str = ""
+    multi_module: bool = False
 
 
 def load_tasks_from_json(json_path: str, dataset_root: str = None) -> List[BenchmarkTask]:
@@ -55,7 +59,9 @@ def load_tasks_from_json(json_path: str, dataset_root: str = None) -> List[Bench
             category=task_data['category'],
             difficulty=task_data.get('difficulty', 'medium'),
             inputs=task_data.get('inputs', []),
-            outputs=task_data.get('outputs', [])
+            outputs=task_data.get('outputs', []),
+            top_module=task_data.get('top_module', ''),
+            multi_module=bool(task_data.get('multi_module', False)),
         )
         tasks.append(task)
     

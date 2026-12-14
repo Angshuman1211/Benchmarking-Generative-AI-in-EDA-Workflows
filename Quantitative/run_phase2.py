@@ -323,7 +323,8 @@ Generate ONLY the complete Verilog module code:
 """
 
 
-def post_process_verilog(code: str, expected_module_name: str, *, normalise_sv: bool = False) -> str:
+def post_process_verilog(code: str, expected_module_name: str, *, normalise_sv: bool = False,
+                        hierarchical: bool = False) -> str:
     """Normalise a raw model response into one Verilog-2001 module. FORMAT ONLY.
 
     AUDIT NOTE (2026-12-11). This function performs *format* normalisation and
@@ -339,6 +340,8 @@ def post_process_verilog(code: str, expected_module_name: str, *, normalise_sv: 
       1. take the fenced code block if the response has one
       2. drop chat/special tokens and stray wrapping backticks
       3. keep only text from the first `module` to the last `endmodule`
+         (so a hierarchy truncated inside a trailing submodule loses that
+         submodule and fails to elaborate -- recorded, not repaired)
       4. rename the module to the name the testbench instantiates
       5. close the module if the response was truncated
     `normalise_sv` additionally maps a few SystemVerilog keywords to
@@ -381,8 +384,21 @@ def post_process_verilog(code: str, expected_module_name: str, *, normalise_sv: 
     # ("4bit_alu", "1bit_dff"), which are illegal Verilog identifiers. The
     # old class did not match them, so the rename silently failed and the
     # design was scored as a syntax error caused by its own module name.
-    code = re.sub(r"\bmodule\s+[\w$]+", f"module {expected_module_name}",
-                  code, count=1)
+    if hierarchical:
+        # A hierarchical task may legitimately contain several modules, and the
+        # top one is not necessarily first. Renaming "the first module" would
+        # then rename a submodule and break every instantiation of it, so the
+        # rename is only applied when it is unambiguous: the expected name is
+        # absent AND there is exactly one module to rename. Otherwise the output
+        # is left alone and scored as a top-module naming failure, which is a
+        # measurement rather than a repair.
+        declared = re.findall(r"\bmodule\s+([\w$]+)", code)
+        if expected_module_name not in declared and len(declared) == 1:
+            code = re.sub(r"\bmodule\s+[\w$]+", f"module {expected_module_name}",
+                          code, count=1)
+    else:
+        code = re.sub(r"\bmodule\s+[\w$]+", f"module {expected_module_name}",
+                      code, count=1)
 
     # 6. close a truncated module
     if "endmodule" not in code.lower():

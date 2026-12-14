@@ -1,0 +1,191 @@
+[
+  {
+    "task_id": "complex_fifo_sync_8x8_001",
+    "category": "complex",
+    "difficulty": "medium",
+    "specification": "Design a synchronous FIFO buffer in Verilog-2001. Module name: fifo_sync_8x8.\nCapacity is 8 entries of 8 bits each.\n\nPorts:\n  input  wire       clk, rst_n        (rst_n is active-low, synchronous)\n  input  wire       wr_en, rd_en\n  input  wire [7:0] din\n  output reg  [7:0] dout\n  output wire       full, empty\n  output reg  [3:0] count\n\nBehaviour:\n- On reset all pointers and count clear to zero and dout clears to zero.\n- A write is accepted only when wr_en is high and the FIFO is not full.\n- A read is accepted only when rd_en is high and the FIFO is not empty.\n- Reads are first-in-first-out. dout is registered: the data for an accepted\n  read appears on dout on the clock edge that accepts it.\n- full is high exactly when count == 8; empty is high exactly when count == 0.\n- count always reports the current number of stored entries.\n- A write and a read may be requested on the same cycle. Both are qualified\n  against the occupancy as it stands before that edge, and when both are\n  accepted the count is unchanged.\n- A write while full is discarded; a read while empty returns no data and must\n  not corrupt the stored contents or the pointers.",
+    "reference_hdl": "complex/fifo_sync_8x8/reference.v",
+    "reference_tb": "complex/fifo_sync_8x8/testbench.v",
+    "top_module": "fifo_sync_8x8",
+    "multi_module": false,
+    "inputs": [
+      "clk",
+      "rst_n",
+      "wr_en",
+      "rd_en",
+      "din"
+    ],
+    "outputs": [
+      "dout",
+      "full",
+      "empty",
+      "count"
+    ]
+  },
+  {
+    "task_id": "complex_uart_tx_8n1_001",
+    "category": "complex",
+    "difficulty": "medium",
+    "specification": "Design a UART transmitter in Verilog-2001 for the 8N1 frame format\n(one start bit, eight data bits, one stop bit, no parity). Module name: uart_tx_8n1.\n\nPorts:\n  input  wire       clk, rst_n        (rst_n is active-low, synchronous)\n  input  wire       baud_tick         (single-cycle pulse, one per bit period)\n  input  wire       start\n  input  wire [7:0] data\n  output reg        tx\n  output reg        busy\n\nBehaviour:\n- tx idles high. After reset tx is high and busy is low.\n- When start is asserted while not busy, the value on data is captured and busy\n  goes high. Transmission then advances one bit per baud_tick pulse.\n- The frame is: start bit (low), then the eight data bits least-significant bit\n  first, then the stop bit (high).\n- busy stays high for the whole frame and returns low once the stop bit is\n  being driven.\n- The transmitter must advance only on baud_tick, not on every clock.",
+    "reference_hdl": "complex/uart_tx_8n1/reference.v",
+    "reference_tb": "complex/uart_tx_8n1/testbench.v",
+    "top_module": "uart_tx_8n1",
+    "multi_module": false,
+    "inputs": [
+      "clk",
+      "rst_n",
+      "baud_tick",
+      "start",
+      "data"
+    ],
+    "outputs": [
+      "tx",
+      "busy"
+    ]
+  },
+  {
+    "task_id": "complex_booth_mult_8x8_001",
+    "category": "complex",
+    "difficulty": "hard",
+    "specification": "Design a sequential signed 8x8 multiplier in Verilog-2001 using Booth's\nradix-2 algorithm. Module name: booth_mult_8x8.\n\nPorts:\n  input  wire               clk, rst_n     (rst_n is active-low, synchronous)\n  input  wire               start\n  input  wire signed [7:0]  a, b\n  output reg  signed [15:0] product\n  output reg                done\n\nBehaviour:\n- Asserting start while idle captures a and b and begins the multiplication.\n- The multiplication takes one iteration per multiplier bit (eight iterations);\n  it must not be a single combinational multiply.\n- done is asserted for one cycle when the 16-bit product is valid on product.\n- The result must be correct for the full signed range of both operands,\n  including the asymmetric value -128.",
+    "reference_hdl": "complex/booth_mult_8x8/reference.v",
+    "reference_tb": "complex/booth_mult_8x8/testbench.v",
+    "top_module": "booth_mult_8x8",
+    "multi_module": false,
+    "inputs": [
+      "clk",
+      "rst_n",
+      "start",
+      "a",
+      "b"
+    ],
+    "outputs": [
+      "product",
+      "done"
+    ]
+  },
+  {
+    "task_id": "complex_alu_rv32i_001",
+    "category": "complex",
+    "difficulty": "hard",
+    "specification": "Design the arithmetic-logic unit for an RV32I processor in Verilog-2001.\nModule name: alu_rv32i. The unit is purely combinational.\n\nPorts:\n  input  wire [31:0] a, b\n  input  wire [3:0]  alu_op\n  output wire [31:0] result\n  output wire        zero\n\nOperation encoding:\n  4'b0000 ADD   result = a + b\n  4'b0001 SUB   result = a - b\n  4'b0010 SLL   logical left shift of a by b[4:0]\n  4'b0011 SLT   1 if a < b comparing both as signed, else 0\n  4'b0100 SLTU  1 if a < b comparing both as unsigned, else 0\n  4'b0101 XOR   a ^ b\n  4'b0110 SRL   logical right shift of a by b[4:0]\n  4'b0111 SRA   arithmetic right shift of a by b[4:0], replicating the sign bit\n  4'b1000 OR    a | b\n  4'b1001 AND   a & b\n  any other value of alu_op gives result = 0.\n\nzero is high exactly when result is zero.\nShift amounts use only the low five bits of b. SLT and SRA must use signed\nsemantics and SLTU and SRL unsigned semantics; the distinction must hold for\noperands such as 32'h80000000 and 32'hFFFFFFFF.",
+    "reference_hdl": "complex/alu_rv32i/reference.v",
+    "reference_tb": "complex/alu_rv32i/testbench.v",
+    "top_module": "alu_rv32i",
+    "multi_module": false,
+    "inputs": [
+      "a",
+      "b",
+      "alu_op"
+    ],
+    "outputs": [
+      "result",
+      "zero"
+    ]
+  },
+  {
+    "task_id": "complex_spi_master_mode0_001",
+    "category": "complex",
+    "difficulty": "hard",
+    "specification": "Design an SPI master in Verilog-2001 operating in mode 0 (CPOL=0, CPHA=0)\nfor 8-bit, most-significant-bit-first transfers. Module name: spi_master_mode0.\n\nPorts:\n  input  wire       clk, rst_n       (rst_n is active-low, synchronous)\n  input  wire       start\n  input  wire [7:0] data_in\n  input  wire       miso\n  output reg        sclk, mosi, cs_n\n  output reg  [7:0] data_out\n  output reg        busy, done\n\nBehaviour:\n- Idle state: sclk low, cs_n high, busy low.\n- Asserting start captures data_in, drives cs_n low, and begins the transfer.\n  busy is high for the duration.\n- sclk is derived from clk with a half-period of two clk cycles.\n- Mode 0 timing: mosi changes on the falling edge of sclk and miso is sampled\n  on the rising edge of sclk. The first bit must be presented on mosi before\n  the first rising edge.\n- Exactly eight sclk pulses are generated per transfer, most significant bit\n  first in each direction.\n- At the end of the transfer cs_n returns high, busy goes low, done is asserted\n  for one cycle, and data_out holds the eight bits received from miso.",
+    "reference_hdl": "complex/spi_master_mode0/reference.v",
+    "reference_tb": "complex/spi_master_mode0/testbench.v",
+    "top_module": "spi_master_mode0",
+    "multi_module": false,
+    "inputs": [
+      "clk",
+      "rst_n",
+      "start",
+      "data_in",
+      "miso"
+    ],
+    "outputs": [
+      "sclk",
+      "mosi",
+      "cs_n",
+      "data_out",
+      "busy",
+      "done"
+    ]
+  },
+  {
+    "task_id": "complex_cache_dm_16x4_001",
+    "category": "complex",
+    "difficulty": "hard",
+    "specification": "Design a direct-mapped cache controller in Verilog-2001. Module name:\ncache_dm_16x4. The cache has 4 lines of one byte each, is write-through and\nwrite-allocate, and sits between a CPU port and a memory port.\n\nPorts:\n  input  wire       clk, rst_n       (rst_n is active-low, synchronous)\n  input  wire       cpu_req, cpu_we\n  input  wire [7:0] cpu_addr, cpu_wdata\n  output reg  [7:0] cpu_rdata\n  output reg        cpu_ready, cpu_hit\n  output reg        mem_req, mem_we\n  output reg  [7:0] mem_addr, mem_wdata\n  input  wire [7:0] mem_rdata\n  input  wire       mem_ready\n\nAddress mapping: cpu_addr[1:0] selects the line, cpu_addr[7:2] is the tag.\n\nBehaviour:\n- Reset clears every valid bit.\n- cpu_ready is a single-cycle pulse marking completion of the current request.\n- cpu_hit reports whether the addressed line was valid with a matching tag at\n  the time the request was accepted.\n- Read hit: the stored byte is returned and the request completes on the next\n  cycle, with no memory access.\n- Read miss: assert mem_req with mem_we low and mem_addr set to the requested\n  address, wait for mem_ready, then fill the line (data, tag, valid) and return\n  the fetched byte.\n- Write: always write through to memory, asserting mem_req with mem_we high,\n  mem_addr and mem_wdata set, and complete when mem_ready arrives. The cache\n  line is also updated and allocated to that tag.\n- mem_req must be deasserted once a memory transaction completes.\n- The memory port may take an arbitrary number of cycles to assert mem_ready.",
+    "reference_hdl": "complex/cache_dm_16x4/reference.v",
+    "reference_tb": "complex/cache_dm_16x4/testbench.v",
+    "top_module": "cache_dm_16x4",
+    "multi_module": false,
+    "inputs": [
+      "clk",
+      "rst_n",
+      "cpu_req",
+      "cpu_we",
+      "cpu_addr",
+      "cpu_wdata",
+      "mem_rdata",
+      "mem_ready"
+    ],
+    "outputs": [
+      "cpu_rdata",
+      "cpu_ready",
+      "cpu_hit",
+      "mem_req",
+      "mem_we",
+      "mem_addr",
+      "mem_wdata"
+    ]
+  },
+  {
+    "task_id": "complex_regfile_alu_dp_001",
+    "category": "complex",
+    "difficulty": "hard",
+    "specification": "Design a processor datapath slice in Verilog-2001 as a module hierarchy.\nThe top module must be named regfile_alu_dp and must instantiate at least two\nsubmodules: a 32x32 register file and an arithmetic-logic unit. Put the top\nmodule first in the file, followed by the submodules. Do not write the whole\ndesign as a single flat module.\n\nTop-level ports:\n  input  wire        clk, rst_n      (rst_n is active-low, synchronous)\n  input  wire [4:0]  rs1, rs2, rd\n  input  wire        we\n  input  wire [3:0]  alu_op\n  input  wire        use_imm\n  input  wire [31:0] imm\n  output wire [31:0] result\n  output wire        zero\n  input  wire [4:0]  dbg_addr\n  output wire [31:0] dbg_data\n\nBehaviour:\n- The register file has 32 registers of 32 bits with two asynchronous read\n  ports addressed by rs1 and rs2, and one synchronous write port addressed by\n  rd and enabled by we. Register 0 always reads as zero and can never be\n  written. Reset clears all registers.\n- dbg_addr/dbg_data form a third asynchronous read port for inspection, with\n  the same register-0 behaviour.\n- The ALU computes result from the rs1 value and a second operand that is imm\n  when use_imm is high and the rs2 value otherwise, using this encoding:\n    0000 ADD, 0001 SUB, 0010 SLL, 0011 SLT (signed), 0100 SLTU (unsigned),\n    0101 XOR, 0110 SRL, 0111 SRA, 1000 OR, 1001 AND; anything else gives 0.\n  Shifts use the low five bits of the second operand. zero is high exactly\n  when result is zero.\n- result is the value written back to the register file when we is high.",
+    "reference_hdl": "complex/regfile_alu_dp/reference.v",
+    "reference_tb": "complex/regfile_alu_dp/testbench.v",
+    "top_module": "regfile_alu_dp",
+    "multi_module": true,
+    "inputs": [
+      "clk",
+      "rst_n",
+      "rs1",
+      "rs2",
+      "rd",
+      "we",
+      "alu_op",
+      "use_imm",
+      "imm",
+      "dbg_addr"
+    ],
+    "outputs": [
+      "result",
+      "zero",
+      "dbg_data"
+    ]
+  },
+  {
+    "task_id": "complex_riscv_core_rv32i_001",
+    "category": "complex",
+    "difficulty": "very_hard",
+    "specification": "Design a single-cycle RV32I processor core in Verilog-2001 as a module\nhierarchy. The top module must be named riscv_core_rv32i and must instantiate\nseparate submodules for at least the instruction decoder, the register file and\nthe ALU. Put the top module first in the file, followed by the submodules.\nDo not write the whole core as a single flat module.\n\nTop-level ports:\n  input  wire        clk, rst_n       (rst_n is active-low, synchronous)\n  output wire [31:0] imem_addr\n  input  wire [31:0] imem_data\n  output wire [31:0] dmem_addr, dmem_wdata\n  output wire        dmem_we\n  input  wire [31:0] dmem_rdata\n  input  wire [4:0]  dbg_addr\n  output wire [31:0] dbg_data\n\nMemory interfaces are combinational and word-addressed by byte address:\nimem_addr presents the PC and imem_data returns that instruction in the same\ncycle; dmem_rdata likewise returns data in the same cycle.\n\nEach instruction completes in one clock cycle. Reset sets the PC to 0.\ndbg_addr/dbg_data form an asynchronous register read port for inspection.\n\nRequired instructions, with standard RV32I encodings and semantics:\n- Register-register (opcode 0110011): ADD, SUB, AND, OR, XOR, SLT, SLTU,\n  SLL, SRL, SRA. funct3 selects the operation and funct7 bit 5 distinguishes\n  SUB from ADD and SRA from SRL.\n- Register-immediate (opcode 0010011): ADDI, ANDI, ORI, XORI, SLTI, SLTIU,\n  SLLI, SRLI, SRAI, using the sign-extended 12-bit I-immediate. Note that the\n  upper immediate bits are not a funct7 field except for the shift forms, where\n  bit 30 distinguishes SRAI from SRLI.\n- LW (opcode 0000011, funct3 010): address is rs1 plus the I-immediate.\n- SW (opcode 0100011, funct3 010): address is rs1 plus the S-immediate, data\n  is the rs2 value, signalled with dmem_we.\n- BEQ and BNE (opcode 1100011, funct3 000 and 001): PC-relative branch by the\n  B-immediate when the condition holds, otherwise PC advances by 4.\n- JAL (opcode 1101111): writes PC+4 to rd and jumps by the J-immediate.\n- LUI (opcode 0110111): writes the U-immediate.\n\nRegister 0 always reads as zero and can never be written. Every immediate must\nbe assembled from the correct instruction bits and sign-extended where the\nspecification requires it.",
+    "reference_hdl": "complex/riscv_core_rv32i/reference.v",
+    "reference_tb": "complex/riscv_core_rv32i/testbench.v",
+    "top_module": "riscv_core_rv32i",
+    "multi_module": true,
+    "inputs": [
+      "clk",
+      "rst_n",
+      "imem_data",
+      "dmem_rdata",
+      "dbg_addr"
+    ],
+    "outputs": [
+      "imem_addr",
+      "dmem_addr",
+      "dmem_wdata",
+      "dmem_we",
+      "dbg_data"
+    ]
+  }
+]
