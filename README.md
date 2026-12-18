@@ -199,12 +199,17 @@ GEN_TEMPERATURE=0.7 BEST_OF_N=1 GEN_SEED_OFFSET=1000 \
 ### Regenerating the paper figures
 
 ```bash
-python3 figures/generate_pipeline_diagram.py      # Fig. 1, the architecture diagram
 python3 figures/generate_failure_taxonomy.py      # Fig. 2, the failure taxonomy
 ```
 
 Figure 2 is derived from `results/Ablation_Results_v2_fixed/runs.jsonl` at generation time, so it
-cannot drift away from the ledger.
+cannot drift away from the ledger. Running it reprints the totals it drew
+(`n=1200  A=616  B=117  C=0  D=245  E=222`) so the figure can be checked against the
+paper without opening it.
+
+Figure 1 (`Architecture_Diagram.pdf`) is a hand-drawn asset and has no generator here.
+`figures/generate_pipeline_diagram.py` writes `figures/pipeline_flow_diagram.png`, an
+earlier draft of the same diagram that the manuscript does not use.
 
 ## Quick Start
 
@@ -369,7 +374,7 @@ Benchmarking-Generative-AI-in-EDA-Workflows/
 │   ├── statistical_analysis.py   # Statistical analysis module
 │   ├── visualizations.py         # Plotting and visualization
 │   ├── dataset_visualizations.py # Dataset composition figures
-│   ├── generate_taxonomy_fig.py  # Failure-taxonomy figure for the paper
+│   ├── generate_taxonomy_fig.py  # Superseded; v1 taxonomy figure (hardcoded)
 │   ├── run_yosys_synthesis.py    # Post-hoc Yosys synthesis pass (Benchmark 12)
 │   ├── aggregate_synthesis_results.py  # Synthesis tables + LaTeX snippet
 │   ├── verify_paper_claims.py    # Asserts every published number against the ledgers
@@ -704,7 +709,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 | `aggregate_synthesis_results.py` | 12 (post-hoc) | Per-model / per-category synthesis tables + LaTeX snippet |
 | `compute_table3_stddev.py` | 12 (post-hoc) | **Superseded.** σ across the 3 repetitions at T=0.0 |
 | `dataset_visualizations.py` | — | Dataset composition and difficulty figures |
-| `generate_taxonomy_fig.py` | — | Failure-taxonomy figure for the manuscript |
+| `generate_taxonomy_fig.py` | — | **Superseded.** v1 taxonomy figure. Its counts are hardcoded and keyed to the withdrawn BM 1-12 numbering. The current figure is built by `figures/generate_failure_taxonomy.py` from the ledger |
 
 ---
 

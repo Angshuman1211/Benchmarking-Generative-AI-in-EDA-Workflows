@@ -138,7 +138,9 @@ def main():
     by_var = tally(rows, lambda r: r["variant"])
     by_cat = tally(rows, lambda r: r["category"])
 
-    W, H = 1280, 892
+    W, H = 1280, 648
+    ROW_A, BAR_A = 34, 26          # panel (a) row pitch / bar height
+    ROW_B, BAR_B = 40, 30          # panel (b) row pitch / bar height
     X0, PW = 250, 990
     s = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
@@ -186,18 +188,18 @@ def main():
     top_a = 56
     data_a = [(v, "(n=%d)" % sum(by_var[v].values()), by_var[v], sum(by_var[v].values()))
               for v in sorted(by_var)]
-    gridlines(top_a, top_a + 44 * len(data_a) - 20)
-    end_a = bars(data_a, top_a, 44, 32, 17)
+    gridlines(top_a, top_a + ROW_A * len(data_a) - 20)
+    end_a = bars(data_a, top_a, ROW_A, BAR_A, 17)
     rule(end_a - 8)
 
     # ---- panel (b) -------------------------------------------------------
-    text(X0, end_a + 54, 21, "#111111",
+    text(X0, end_a + 40, 21, "#111111",
          "(b)  Outcome composition by task category (all variants pooled)", bold=True)
-    top_b = end_a + 76
+    top_b = end_a + 58
     data_b = [(lbl, "(n=%d)" % sum(by_cat[k].values()), by_cat[k], sum(by_cat[k].values()))
               for k, lbl in CATS]
-    gridlines(top_b, top_b + 52 * len(data_b) - 24)
-    end_b = bars(data_b, top_b, 52, 38, 18)
+    gridlines(top_b, top_b + ROW_B * len(data_b) - 24)
+    end_b = bars(data_b, top_b, ROW_B, BAR_B, 18)
 
     axis_y = end_b - 10
     rule(axis_y)
@@ -206,14 +208,14 @@ def main():
         s.append('<line x1="%g" y1="%g" x2="%g" y2="%g" stroke="#808080" '
                  'stroke-width="1.2"/>' % (gx, axis_y, gx, axis_y + 6))
         text(gx, axis_y + 27, 17, "#333333", lab, "middle")
-    text(X0 + PW / 2, axis_y + 55, 19, "#222222", "Share of runs (%)", "middle")
+    text(X0 + PW / 2, axis_y + 50, 19, "#222222", "Share of runs (%)", "middle")
 
     # ---- legend ----------------------------------------------------------
-    ly = axis_y + 92
+    ly = axis_y + 72
     col_x = [X0 + 10, X0 + 360, X0 + 700]
     for i, (k, lab) in enumerate(LEGEND):
         cx = col_x[i if i < 3 else i - 3]
-        cy = ly + (0 if i < 3 else 34)
+        cy = ly + (0 if i < 3 else 28)
         s.append('<rect x="%g" y="%g" width="34" height="16" fill="%s"/>'
                  % (cx, cy - 12, COLOR[k]))
         text(cx + 44, cy + 2, 18, "#222222", lab)
