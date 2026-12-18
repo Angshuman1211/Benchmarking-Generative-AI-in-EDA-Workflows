@@ -1,0 +1,2 @@
+model_a,model_b,metric,n_pairs,mean_a,mean_b,wilcoxon_statistic,wilcoxon_p_value,ttest_statistic,ttest_p_value,cohens_d,significant_at_0.05
+Llama-3-8B,TinyLlama-1.1B,simulation_passed,5,0.0,0.0,,,,,0,False

@@ -1,0 +1,167 @@
+{
+  "Llama-3-8B-Large_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 3.527064243952433,
+    "avg_compile_time": 0.23453831672668457,
+    "avg_simulation_time": 0.23341035842895508,
+    "generation_time_std": 3.839567731374123,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "Llama-3-8B-Large_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 4.603063265482585,
+    "avg_compile_time": 0.10793368021647136,
+    "avg_simulation_time": 0.0747826099395752,
+    "syntax_valid_std": 0.5773502691896257,
+    "generation_time_std": 1.290154212207534,
+    "avg_tests_passed": 1.3333333333333333,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "Llama-3-8B-Large_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 2.374598662058512,
+    "avg_compile_time": 0.1085660457611084,
+    "avg_simulation_time": 0.09863821665445964,
+    "generation_time_std": 1.1031432690916543,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "Llama-3-8B-Large_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 3.023077646891276,
+    "avg_compile_time": 0.09115862846374512,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 1.1451177493313687
+  },
+  "Llama-3-8B-Large_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 3.876023451487223,
+    "avg_compile_time": 0.0968177318572998,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 1.15934980547082
+  },
+  "StarCoder2-7B-Medium_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 3.2235246499379477,
+    "avg_compile_time": 0.10636162757873535,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 4.6095523491374495
+  },
+  "StarCoder2-7B-Medium_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 0.9855696360270182,
+    "avg_compile_time": 0.10566504796346028,
+    "avg_simulation_time": 0.10421792666117351,
+    "generation_time_std": 1.471238049279479,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "StarCoder2-7B-Medium_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 0.7898149490356445,
+    "avg_compile_time": 0.09433825810750325,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 1.148305192840472
+  },
+  "StarCoder2-7B-Medium_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 3.0254053274790444,
+    "avg_compile_time": 0.12682127952575684,
+    "avg_simulation_time": 0.13113228480021158,
+    "generation_time_std": 3.2861670060141357,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "StarCoder2-7B-Medium_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 7.500649293263753,
+    "avg_compile_time": 0.13047266006469727,
+    "avg_simulation_time": 0.07417702674865723,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 8.540014019376253,
+    "avg_tests_passed": 3.3333333333333335,
+    "avg_tests_total": 3.3333333333333335
+  },
+  "TinyLlama-1.1B-Small_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.3333333333333333,
+    "avg_generation_time": 6.289260943730672,
+    "avg_compile_time": 0.09551397959391277,
+    "avg_simulation_time": 0.06207871437072754,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 7.730676898470089,
+    "avg_tests_passed": 1.3333333333333333,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "TinyLlama-1.1B-Small_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 3.9066673119862876,
+    "avg_compile_time": 0.10215433438618977,
+    "avg_simulation_time": 0.06469202041625977,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 1.9271922171199027,
+    "avg_tests_passed": 2.6666666666666665,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "TinyLlama-1.1B-Small_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 3.0521867275238037,
+    "avg_compile_time": 0.0946346918741862,
+    "avg_simulation_time": 0.06289903322855632,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 2.343905755760353,
+    "avg_tests_passed": 2.6666666666666665,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "TinyLlama-1.1B-Small_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 2.654322783152262,
+    "avg_compile_time": 0.09042922655741374,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 2.7445615890306665
+  },
+  "TinyLlama-1.1B-Small_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.3333333333333333,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 4.369819720586141,
+    "avg_compile_time": 0.09204840660095215,
+    "avg_simulation_time": 0.030612627665201824,
+    "syntax_valid_std": 0.5773502691896257,
+    "generation_time_std": 1.8006864084615717,
+    "avg_tests_passed": 0,
+    "avg_tests_total": 1.6666666666666667
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "Llama-3-8B-Large_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 120.0,
+    "avg_compile_time": 1.6478896141052246,
+    "avg_simulation_time": 0.14611037572224936
+  },
+  "Llama-3-8B-Large_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 87.36221806208293,
+    "avg_compile_time": 1.7546963691711426,
+    "avg_simulation_time": 0.22318410873413086,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 56.53029656282619,
+    "avg_tests_passed": 2.6666666666666665,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "Llama-3-8B-Large_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 16.506456295649212,
+    "avg_compile_time": 0.7462995847066244,
+    "avg_simulation_time": 0.16570965449015299,
+    "generation_time_std": 6.597105113339085,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "Llama-3-8B-Large_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 15.79368527730306,
+    "avg_compile_time": 0.7410949865976969,
+    "avg_simulation_time": 0.14980904261271158,
+    "generation_time_std": 3.8217717177831934,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "Llama-3-8B-Large_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 13.091741641362509,
+    "avg_compile_time": 0.7912105719248453,
+    "avg_simulation_time": 0.14896368980407715,
+    "generation_time_std": 1.955950210463817,
+    "avg_tests_passed": 5,
+    "avg_tests_total": 5
+  },
+  "StarCoder2-7B-Medium_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 20.749735355377197,
+    "avg_compile_time": 0.8185752232869467,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 18.371709940044664
+  },
+  "StarCoder2-7B-Medium_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 11.040932575861612,
+    "avg_compile_time": 0.37326598167419434,
+    "avg_simulation_time": 0.14562503496805826,
+    "generation_time_std": 3.9186551335787727,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "StarCoder2-7B-Medium_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.3333333333333333,
+    "simulation_pass_rate": 0.3333333333333333,
+    "avg_generation_time": 3.4565135637919107,
+    "avg_compile_time": 0.10202868779500325,
+    "avg_simulation_time": 0.03963939348856608,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 3.9346060256530797,
+    "avg_tests_passed": 1.3333333333333333,
+    "avg_tests_total": 1.3333333333333333
+  },
+  "StarCoder2-7B-Medium_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 2.8141747315724692,
+    "avg_compile_time": 0.10602482159932454,
+    "avg_simulation_time": 0.10326965649922688,
+    "generation_time_std": 4.690865502151565,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "StarCoder2-7B-Medium_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 3.5163674354553223,
+    "avg_compile_time": 0.11872657140096028,
+    "avg_simulation_time": 0.09945535659790039,
+    "generation_time_std": 4.926309845909566,
+    "avg_tests_passed": 5,
+    "avg_tests_total": 5
+  },
+  "TinyLlama-1.1B-Small_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.3333333333333333,
+    "simulation_pass_rate": 0.3333333333333333,
+    "avg_generation_time": 4.8697013060251875,
+    "avg_compile_time": 0.10255869229634602,
+    "avg_simulation_time": 0.03505134582519531,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 1.660079802126903,
+    "avg_tests_passed": 1.3333333333333333,
+    "avg_tests_total": 1.3333333333333333
+  },
+  "TinyLlama-1.1B-Small_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 3.2812609672546387,
+    "avg_compile_time": 0.11121169726053874,
+    "avg_simulation_time": 0.0998369852701823,
+    "generation_time_std": 0.9380937294702592,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "TinyLlama-1.1B-Small_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 2.5762534936269126,
+    "avg_compile_time": 0.11141117413838704,
+    "avg_simulation_time": 0.09839868545532227,
+    "generation_time_std": 2.208070434876514,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "TinyLlama-1.1B-Small_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 2.3314000765482583,
+    "avg_compile_time": 0.10687621434529622,
+    "avg_simulation_time": 0.09871212641398112,
+    "generation_time_std": 1.2419112616861459,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "TinyLlama-1.1B-Small_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 5.265392065048218,
+    "avg_compile_time": 0.1026453971862793,
+    "avg_simulation_time": 0.06558593114217122,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 1.732792310755652,
+    "avg_tests_passed": 3.3333333333333335,
+    "avg_tests_total": 3.3333333333333335
+  }
+}

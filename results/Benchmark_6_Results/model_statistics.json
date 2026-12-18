@@ -1,0 +1,41 @@
+{
+  "Llama-3-8B-Large": {
+    "n_runs": 15,
+    "syntax_valid_rate": 0.9333333333333333,
+    "simulation_pass_rate": 0.7333333333333333,
+    "avg_generation_time": 50.55082025527954,
+    "avg_compile_time": 1.1362382253011067,
+    "avg_simulation_time": 0.16675537427266438,
+    "syntax_valid_std": 0.25819888974716115,
+    "simulation_pass_std": 0.45773770821706344,
+    "generation_time_std": 50.96275789948272,
+    "avg_tests_passed": 3.1333333333333333,
+    "avg_tests_total": 3.1333333333333333
+  },
+  "StarCoder2-7B-Medium": {
+    "n_runs": 15,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 8.315544732411702,
+    "avg_compile_time": 0.3037242571512858,
+    "avg_simulation_time": 0.07759788831075033,
+    "syntax_valid_std": 0.4879500364742666,
+    "simulation_pass_std": 0.4879500364742666,
+    "generation_time_std": 10.508810911370707,
+    "avg_tests_passed": 2.8666666666666667,
+    "avg_tests_total": 2.8666666666666667
+  },
+  "TinyLlama-1.1B-Small": {
+    "n_runs": 15,
+    "syntax_valid_rate": 0.8,
+    "simulation_pass_rate": 0.8,
+    "avg_generation_time": 3.664801581700643,
+    "avg_compile_time": 0.10694063504536946,
+    "avg_simulation_time": 0.07951701482137044,
+    "syntax_valid_std": 0.4140393356054125,
+    "simulation_pass_std": 0.4140393356054125,
+    "generation_time_std": 1.8416561782097034,
+    "avg_tests_passed": 3.3333333333333335,
+    "avg_tests_total": 3.3333333333333335
+  }
+}

@@ -1,0 +1,2842 @@
+[
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 11.107195138931274,
+    "compile_time": 0.8678288459777832,
+    "simulation_time": 0.17120695114135742
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 1.3949558734893799,
+    "compile_time": 0.12349891662597656,
+    "simulation_time": 0.11115288734436035
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 1.1199002265930176,
+    "compile_time": 0.1053018569946289,
+    "simulation_time": 0.10900020599365234
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 1,
+    "test_cases_total": 1,
+    "generation_time": 2.479278802871704,
+    "compile_time": 0.10953092575073242,
+    "simulation_time": 0.1088862419128418
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 1,
+    "test_cases_total": 1,
+    "generation_time": 1.161768913269043,
+    "compile_time": 0.1059563159942627,
+    "simulation_time": 0.1027228832244873
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 1,
+    "test_cases_total": 1,
+    "generation_time": 1.1351478099822998,
+    "compile_time": 0.11090207099914551,
+    "simulation_time": 0.11516809463500977
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.474061965942383,
+    "compile_time": 0.14888620376586914,
+    "simulation_time": 0.09793305397033691
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 1,
+    "test_cases_total": 1,
+    "generation_time": 0.9680447578430176,
+    "compile_time": 0.1271219253540039,
+    "simulation_time": 0.21944403648376465
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.1669089794158936,
+    "compile_time": 0.1150197982788086,
+    "simulation_time": 0.07288718223571777
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_comb_xor_gate_001/comb_xor_gate_001_rep1.v:6:18: Illegal bit or array select; type does not have a bit range, or bad dimension: data type is 'logic'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_comb_xor_gate_001/comb_xor_gate_001_rep1.v:6:28: Illegal bit or array select; type does not have a bit range, or bad dimension: data type is 'logic'",
+      "%Error: Exiting due to 2 error(s), 1 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.9964239597320557,
+    "compile_time": 0.10168600082397461,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 1,
+    "generation_time": 1.6434800624847412,
+    "compile_time": 0.1283261775970459,
+    "simulation_time": 0.11661696434020996
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.2315928936004639,
+    "compile_time": 0.11490082740783691,
+    "simulation_time": 0.07474303245544434
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.058938980102539,
+    "compile_time": 0.11559104919433594,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.9300460815429688,
+    "compile_time": 0.11590695381164551,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.8897168636322021,
+    "compile_time": 0.10861897468566895,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 3 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.291866064071655,
+    "compile_time": 0.13106775283813477,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 3 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.895918846130371,
+    "compile_time": 0.12649226188659668,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 3 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.6252801418304443,
+    "compile_time": 0.10349702835083008,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 4.822226285934448,
+    "compile_time": 0.12864398956298828,
+    "simulation_time": 0.13177895545959473
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 4,
+    "generation_time": 2.3602869510650635,
+    "compile_time": 0.1096041202545166,
+    "simulation_time": 0.11198282241821289
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 3,
+    "test_cases_total": 4,
+    "generation_time": 4.080129146575928,
+    "compile_time": 0.13775300979614258,
+    "simulation_time": 0.11214184761047363
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 3.968518018722534,
+    "compile_time": 0.11017894744873047,
+    "simulation_time": 0.10876297950744629
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 2.095463991165161,
+    "compile_time": 0.1632230281829834,
+    "simulation_time": 0.11940574645996094
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 2.0041799545288086,
+    "compile_time": 0.11847400665283203,
+    "simulation_time": 0.11993002891540527
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 1,
+    "generation_time": 6.077710866928101,
+    "compile_time": 0.38242483139038086,
+    "simulation_time": 0.16604089736938477
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.972900152206421,
+    "compile_time": 0.19926095008850098,
+    "simulation_time": 0.08246612548828125
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.097041845321655,
+    "compile_time": 0.14308500289916992,
+    "simulation_time": 0.18767213821411133
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 4.937979221343994,
+    "compile_time": 0.13106489181518555,
+    "simulation_time": 0.11113595962524414
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 2.556713819503784,
+    "compile_time": 0.11599087715148926,
+    "simulation_time": 0.11908507347106934
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 2.808339834213257,
+    "compile_time": 0.1330099105834961,
+    "simulation_time": 0.1242680549621582
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:9:9: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.976873874664307,
+    "compile_time": 0.16840291023254395,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:9:9: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.004251003265381,
+    "compile_time": 0.12631607055664062,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:9:9: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.1822292804718018,
+    "compile_time": 0.1166079044342041,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:11:10: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.878268241882324,
+    "compile_time": 0.175947904586792,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:12:6: syntax error, unexpected else",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:14:14: syntax error, unexpected int, expecting IDENTIFIER or IDENTIFIER-for-pathpulse or genvar or randomize",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.8858323097229,
+    "compile_time": 0.11442685127258301,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:12:6: syntax error, unexpected else",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:14:14: syntax error, unexpected int, expecting IDENTIFIER or IDENTIFIER-for-pathpulse or genvar or randomize",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.144890069961548,
+    "compile_time": 0.1188211441040039,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:10:9: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.460268020629883,
+    "compile_time": 0.15601086616516113,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep2.v:12:6: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.175659894943237,
+    "compile_time": 0.10667967796325684,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:13:6: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.2020509243011475,
+    "compile_time": 0.11469197273254395,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.095763921737671,
+    "compile_time": 0.11631584167480469,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.6973960399627686,
+    "compile_time": 0.1037299633026123,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.7270572185516357,
+    "compile_time": 0.2319939136505127,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 5,
+    "test_cases_total": 5,
+    "generation_time": 6.262559413909912,
+    "compile_time": 0.14851713180541992,
+    "simulation_time": 0.178236722946167
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 5,
+    "test_cases_total": 5,
+    "generation_time": 3.254049062728882,
+    "compile_time": 0.10477519035339355,
+    "simulation_time": 0.10721516609191895
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 5,
+    "test_cases_total": 5,
+    "generation_time": 3.1478898525238037,
+    "compile_time": 0.12562799453735352,
+    "simulation_time": 0.105499267578125
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:9:5: syntax error, unexpected else",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 8.9092857837677,
+    "compile_time": 0.149489164352417,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:12:5: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.576730728149414,
+    "compile_time": 0.09818601608276367,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:9:34: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.12631893157959,
+    "compile_time": 0.13576483726501465,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:16:6: syntax error, unexpected else",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 11.565515995025635,
+    "compile_time": 0.15065503120422363,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:14:5: syntax error, unexpected else",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:26:22: syntax error, unexpected <=, expecting '('",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:27:31: syntax error, unexpected ';', expecting ',' or ':' or :-then-begin or :-then-fork",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 11.571983098983765,
+    "compile_time": 0.15493202209472656,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:11:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:15:13: syntax error, unexpected ':'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:27:22: syntax error, unexpected <=, expecting '('",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 20.140369176864624,
+    "compile_time": 0.14772701263427734,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:12:15: syntax error, unexpected <=, expecting '('",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 9.34299087524414,
+    "compile_time": 0.38083815574645996,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:13:9: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.899918794631958,
+    "compile_time": 0.10621809959411621,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:16:6: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.848809003829956,
+    "compile_time": 0.16514301300048828,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:7:41: syntax error, unexpected ^~",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:11:5: syntax error, unexpected else",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 8.053906917572021,
+    "compile_time": 0.15195488929748535,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:13:8: Expecting expression to be constant, but variable isn't const: 'req'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:13:11: Generate If condition must evaluate to constant",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:14:32: Duplicate declaration of block: 'genblk1'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:15:32: Duplicate declaration of block: 'genblk1'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:16:23: Duplicate declaration of block: 'genblk1'"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.382481813430786,
+    "compile_time": 0.18529105186462402,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep3.v:7:43: syntax error, unexpected ',', expecting ')'",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 14.826144695281982,
+    "compile_time": 0.1554429531097412,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:10:64: syntax error, unexpected ','",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:14:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 9.591315984725952,
+    "compile_time": 0.14960193634033203,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:9:58: syntax error, unexpected ';', expecting IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:11:22: syntax error, unexpected '+', expecting '('",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.222735166549683,
+    "compile_time": 0.11260008811950684,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "Llama-3-8B-Large",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:9:59: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:18:19: syntax error, unexpected <=, expecting '('",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.940330982208252,
+    "compile_time": 0.09768795967102051,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.204836130142212,
+    "compile_time": 0.2539677619934082,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep2.v:1:10: syntax error, unexpected IDENTIFIER-for-instance",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.0060458183288574,
+    "compile_time": 0.10171103477478027,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.0971059799194336,
+    "compile_time": 0.09814095497131348,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.932173252105713,
+    "compile_time": 0.09746479988098145,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep2.v:1:7: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep2.v:1:44: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.0048048496246338,
+    "compile_time": 0.1075129508972168,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep3.v:9:22: Can't find definition of variable: 'clk'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.06283712387085,
+    "compile_time": 0.10809707641601562,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.6228747367858887,
+    "compile_time": 0.1220400333404541,
+    "simulation_time": 0.1289992332458496
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_not_gate_001/comb_not_gate_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.11854791641235352,
+    "compile_time": 0.09712004661560059,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_not_gate_001/comb_not_gate_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.09792780876159668,
+    "compile_time": 0.09628915786743164,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_xor_gate_001/comb_xor_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.7865779399871826,
+    "compile_time": 0.10119986534118652,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_xor_gate_001/comb_xor_gate_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.09674882888793945,
+    "compile_time": 0.10127687454223633,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 1,
+    "generation_time": 1.6561572551727295,
+    "compile_time": 0.10648202896118164,
+    "simulation_time": 0.11057186126708984
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.442380666732788,
+    "compile_time": 0.10272908210754395,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.09943008422851562,
+    "compile_time": 0.09316611289978027,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 18.93760085105896,
+    "compile_time": 0.17344117164611816,
+    "simulation_time": 0.09399986267089844
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.4920501708984375,
+    "compile_time": 0.10583019256591797,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.0983741283416748,
+    "compile_time": 0.09763097763061523,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.06952619552612305,
+    "compile_time": 0.0959930419921875,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 2.8014028072357178,
+    "compile_time": 0.10947775840759277,
+    "simulation_time": 0.10991573333740234
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 0.08762979507446289,
+    "compile_time": 0.10280108451843262,
+    "simulation_time": 0.10448193550109863
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 1.9425163269042969,
+    "compile_time": 0.10544991493225098,
+    "simulation_time": 0.10620331764221191
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.4801669120788574,
+    "compile_time": 0.10583305358886719,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.10902595520019531,
+    "compile_time": 0.09611988067626953,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.10275983810424805,
+    "compile_time": 0.09560585021972656,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.9553420543670654,
+    "compile_time": 0.10172295570373535,
+    "simulation_time": 0.07631492614746094
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.07191801071166992,
+    "compile_time": 0.09244275093078613,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_decoder_2to4_001/comb_decoder_2to4_001_rep3.v:1:7: syntax error, unexpected '.'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.822613000869751,
+    "compile_time": 0.09947705268859863,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 14.008456230163574,
+    "compile_time": 0.19611597061157227,
+    "simulation_time": 0.14354801177978516
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 0.08194828033447266,
+    "compile_time": 0.10331416130065918,
+    "simulation_time": 0.10264277458190918
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 0.11435914039611816,
+    "compile_time": 0.10295605659484863,
+    "simulation_time": 0.10157084465026855
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.0650908946990967,
+    "compile_time": 0.10005807876586914,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.1116302013397217,
+    "compile_time": 0.10968613624572754,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:9:9: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.171419858932495,
+    "compile_time": 0.10371971130371094,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.1626901626586914,
+    "compile_time": 0.11081290245056152,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:2:1: syntax error, unexpected '#', expecting ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:2:22: syntax error, unexpected ')', expecting ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:7:6: syntax error, unexpected ')', expecting ',' or ';'",
+      "%Error: Exiting due to 3 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.7123160362243652,
+    "compile_time": 0.10373783111572266,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.10529184341430664,
+    "compile_time": 0.0951528549194336,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:2:16: Input/output/inout does not appear in port list: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:3:16: Input/output/inout does not appear in port list: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:4:16: Input/output/inout does not appear in port list: 'en'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:5:22: Input/output/inout does not appear in port list: 'd'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:6:23: Input/output/inout does not appear in port list: 'q'"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.408906936645508,
+    "compile_time": 0.10608887672424316,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.4237182140350342,
+    "compile_time": 0.09529709815979004,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.10564208030700684,
+    "compile_time": 0.0983579158782959,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.5837209224700928,
+    "compile_time": 0.11757183074951172,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.11580014228820801,
+    "compile_time": 0.0987241268157959,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.23195219039916992,
+    "compile_time": 0.09837079048156738,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 5,
+    "test_cases_total": 5,
+    "generation_time": 6.636303186416626,
+    "compile_time": 0.12307310104370117,
+    "simulation_time": 0.12253618240356445
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 5,
+    "generation_time": 1.3931949138641357,
+    "compile_time": 0.10198616981506348,
+    "simulation_time": 0.10140299797058105
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 5,
+    "test_cases_total": 5,
+    "generation_time": 0.06490898132324219,
+    "compile_time": 0.0972280502319336,
+    "simulation_time": 0.10268473625183105
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:15:26: Illegal character in binary constant: 2",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:17:9: Illegal character in binary constant: 2",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:20:26: syntax error, unexpected '=', expecting ',' or ':' or :-then-begin or :-then-fork",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 8.165931940078735,
+    "compile_time": 0.1397418975830078,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:3:6: syntax error, unexpected input, expecting ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:4:6: syntax error, unexpected output",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:9:2: syntax error, unexpected always",
+      "%Error: Exiting due to 3 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.640074014663696,
+    "compile_time": 0.10442495346069336,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:3:6: syntax error, unexpected input, expecting ';'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 19.56123375892639,
+    "compile_time": 0.1434338092803955,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.143670082092285,
+    "compile_time": 0.10379171371459961,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.09638404846191406,
+    "compile_time": 0.09490728378295898,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.07983708381652832,
+    "compile_time": 0.10342597961425781,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:21:9: syntax error, unexpected else",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 12.477788209915161,
+    "compile_time": 0.16844415664672852,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.0802621841430664,
+    "compile_time": 0.09755086898803711,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:4:1: syntax error, unexpected ')', expecting ';'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.5697038173675537,
+    "compile_time": 0.10687828063964844,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:1: syntax error, unexpected endmodule, expecting '['",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.7496020793914795,
+    "compile_time": 0.10808897018432617,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.10200810432434082,
+    "compile_time": 0.11038398742675781,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep3.v:1:7: syntax error, unexpected '.'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.4551470279693604,
+    "compile_time": 0.09883809089660645,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.18438982963562,
+    "compile_time": 0.10151910781860352,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 0.09660792350769043,
+    "compile_time": 0.10127401351928711,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:1:6: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.7291157245635986,
+    "compile_time": 0.11075997352600098,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 6.129034757614136,
+    "compile_time": 0.13317584991455078,
+    "simulation_time": 0.12833380699157715
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 5.436555862426758,
+    "compile_time": 0.10071206092834473,
+    "simulation_time": 0.10147905349731445
+  },
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 4.539798974990845,
+    "compile_time": 0.10267281532287598,
+    "simulation_time": 0.1027688980102539
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep1.v:1:28: syntax error, unexpected ',', expecting ']'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.105622053146362,
+    "compile_time": 0.09423303604125977,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep2.v:9:22: Can't find definition of variable: 'clk'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.189634084701538,
+    "compile_time": 0.0975961685180664,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep3.v:11:11: syntax error, unexpected and, expecting ')'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.571070194244385,
+    "compile_time": 0.09682416915893555,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:1:33: syntax error, unexpected ')'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:5:4: syntax error, unexpected always",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:5:52: syntax error, unexpected end",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:11:44: syntax error, unexpected end",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.374969005584717,
+    "compile_time": 0.09736919403076172,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep2.v:2:22: syntax error, unexpected input",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep2.v:7:5: syntax error, unexpected always",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.2787699699401855,
+    "compile_time": 0.1010589599609375,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_not_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep3.v:5:19: Can't find definition of task/function: 'unpack'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep3.v:7:22: Can't find definition of variable: 'clk'",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.20580792427063,
+    "compile_time": 0.09884071350097656,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:38:15: syntax error, unexpected ':', expecting ',' or ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:43:55: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:43:63: syntax error, unexpected or",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.294335126876831,
+    "compile_time": 0.0964667797088623,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.261673927307129,
+    "compile_time": 0.0995478630065918,
+    "simulation_time": 0.08175110816955566
+  },
+  {
+    "task_id": "comb_xor_gate_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error-PROCASSWIRE: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep3.v:5:22: Procedural assignment to wire, perhaps intended var (IEEE 1800-2023 6.5): 'y'",
+      "... For error description see https://verilator.org/warn/PROCASSWIRE?v=5.038",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 1.0127770900726318,
+    "compile_time": 0.10216212272644043,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.410948991775513,
+    "compile_time": 0.0954902172088623,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.4462132453918457,
+    "compile_time": 0.10470700263977051,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_half_adder_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.839637041091919,
+    "compile_time": 0.09441423416137695,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.126172065734863,
+    "compile_time": 0.09657692909240723,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.605804204940796,
+    "compile_time": 0.10778212547302246,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_full_adder_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: Exiting due to 2 error(s), 2 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.999685287475586,
+    "compile_time": 0.09698796272277832,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 8.631424903869629,
+    "compile_time": 0.10710906982421875,
+    "simulation_time": 0.1064140796661377
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:1:8: syntax error, unexpected for",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:1:60: syntax error, unexpected with",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:23:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.9590981006622314,
+    "compile_time": 0.09902310371398926,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_adder_2bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 2.105368137359619,
+    "compile_time": 0.10407590866088867,
+    "simulation_time": 0.10557198524475098
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:24:12: syntax error, unexpected <=, expecting '('",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:28:16: syntax error, unexpected '=', expecting '('",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.179951906204224,
+    "compile_time": 0.09999370574951172,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:9:16: Duplicate declaration of signal: 'sel'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:10:16: Duplicate declaration of signal: 'd0'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:11:16: Duplicate declaration of signal: 'd1'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:12:17: Duplicate declaration of signal: 'y'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.3937132358551025,
+    "compile_time": 0.10117506980895996,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_mux_2to1_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 1.258314847946167,
+    "compile_time": 0.10349893569946289,
+    "simulation_time": 0.10986495018005371
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:13:9: syntax error, unexpected '[', expecting '('",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:15:13: syntax error, unexpected '[', expecting '('",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:17:13: syntax error, unexpected '[', expecting '('",
+      "%Error: Exiting due to 3 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.719510078430176,
+    "compile_time": 0.09568309783935547,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:17:1: `ifdef not terminated at EOF",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:3:6: syntax error, unexpected '|', expecting ';'",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.232420921325684,
+    "compile_time": 0.09690284729003906,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "comb_decoder_2to4_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.826395750045776,
+    "compile_time": 0.10029101371765137,
+    "simulation_time": 0.07221579551696777
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 8.898294925689697,
+    "compile_time": 0.11305785179138184,
+    "simulation_time": 0.11265015602111816
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 3.450092077255249,
+    "compile_time": 0.10255074501037598,
+    "simulation_time": 0.10376811027526855
+  },
+  {
+    "task_id": "seq_dff_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 4,
+    "test_cases_total": 4,
+    "generation_time": 2.359644889831543,
+    "compile_time": 0.10809087753295898,
+    "simulation_time": 0.10550689697265625
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:18:5: syntax error, unexpected ':'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:25:5: syntax error, unexpected ':'",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 8.094543933868408,
+    "compile_time": 0.11068105697631836,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:4:10: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.9946818351745605,
+    "compile_time": 0.10770702362060547,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_t_flipflop_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:10:9: syntax error, unexpected else",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 3.229423999786377,
+    "compile_time": 0.10807991027832031,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:24:10: syntax error, unexpected '[', expecting '('",
+      "%Error: Exiting due to 2 error(s), 1 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.67195200920105,
+    "compile_time": 0.09795618057250977,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:15:12: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:18:16: syntax error, unexpected IDENTIFIER-for-type, expecting assert or assume or cover or restrict",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:23:17: syntax error, unexpected <=, expecting '('",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:25:16: syntax error, unexpected IDENTIFIER-for-type, expecting assert or assume or cover or restrict"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.565749883651733,
+    "compile_time": 0.11017894744873047,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_shift_register_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:1:12: syntax error, unexpected ',', expecting ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:1:26: syntax error, unexpected and",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.777467966079712,
+    "compile_time": 0.1001288890838623,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:1:13: syntax error, unexpected for, expecting ';'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.535836219787598,
+    "compile_time": 0.1049041748046875,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.80097508430481,
+    "compile_time": 0.10378599166870117,
+    "simulation_time": 0.0926978588104248
+  },
+  {
+    "task_id": "seq_pipo_register_8bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:9:5: Define or directive not defined: '`output'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:9:13: syntax error, unexpected '['",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:17:19: syntax error, unexpected $end",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.5216169357299805,
+    "compile_time": 0.10567498207092285,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.332895040512085,
+    "compile_time": 0.09761619567871094,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.776995897293091,
+    "compile_time": 0.09662914276123047,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_johnson_counter_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.85600209236145,
+    "compile_time": 0.12208008766174316,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 5,
+    "test_cases_total": 5,
+    "generation_time": 8.692617893218994,
+    "compile_time": 0.12700414657592773,
+    "simulation_time": 0.13175511360168457
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": true,
+    "compile_errors": [],
+    "simulation_passed": true,
+    "test_cases_passed": 5,
+    "test_cases_total": 5,
+    "generation_time": 4.744639158248901,
+    "compile_time": 0.1033480167388916,
+    "simulation_time": 0.10511302947998047
+  },
+  {
+    "task_id": "seq_counter_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:1:13: syntax error, unexpected for, expecting ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:35: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:59: Define or directive not defined: '`module'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:96: syntax error, unexpected output",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:118: syntax error, unexpected ')', expecting ',' or ';'"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.036716938018799,
+    "compile_time": 0.1066596508026123,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:1:141: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:5:1: syntax error, unexpected ')', expecting ';'",
+      "%Error: Exiting due to 3 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.437732934951782,
+    "compile_time": 0.0948338508605957,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:6:17: syntax error, unexpected ',', expecting ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:21:11: syntax error, unexpected '=', expecting ')'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:30:1: syntax error, unexpected IDENTIFIER, expecting ',' or ';'",
+      "%Error: Exiting due to 3 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.7184858322143555,
+    "compile_time": 0.11605310440063477,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_sequence_detector_101_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:3:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.923101902008057,
+    "compile_time": 0.0949702262878418,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:16:19: Duplicate declaration of signal: 'ns_light'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:17:18: Duplicate declaration of signal: 'ew_light'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:5:5: Can't find typedef/interface: 'inputclk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:6:5: Can't find typedef/interface: 'inputreset'",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.771914958953857,
+    "compile_time": 0.1061100959777832,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:120: Define or directive not defined: '`clk'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:130: Define or directive not defined: '`rs'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:154: Define or directive not defined: '`ns_light'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:174: Define or directive not defined: '`ew_light'"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.063182830810547,
+    "compile_time": 0.11379885673522949,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_traffic_light_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:8:30: syntax error, unexpected $end, expecting '['",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.790343284606934,
+    "compile_time": 0.10604429244995117,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:3:5: syntax error, unexpected import, expecting ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:9:13: Define or directive not defined: '`wdcnum'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:9:26: syntax error, unexpected '<', expecting ',' or ';'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:10:13: Define or directive not defined: '`wdcnum'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:10:26: syntax error, unexpected '<', expecting ',' or ';'"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 8.077425956726074,
+    "compile_time": 0.10880088806152344,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:1:29: syntax error, unexpected \"'\", expecting '['",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:1:48: Define or directive not defined: '`endmodule'",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 4.598985195159912,
+    "compile_time": 0.09860491752624512,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "fsm_turnstile_controller_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:1:1: syntax error, unexpected '$'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 6.520335912704468,
+    "compile_time": 0.11151671409606934,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:12: Define or directive not defined: '`3'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:14: syntax error, unexpected ':', expecting IDENTIFIER-for-type",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.149796962738037,
+    "compile_time": 0.1015770435333252,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:18:1: `ifdef not terminated at EOF",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:1:6: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:11:27: syntax error, unexpected $end",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.3444643020629883,
+    "compile_time": 0.09939813613891602,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_priority_encoder_4to2_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: Exiting due to 1 warning(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 5.058429002761841,
+    "compile_time": 0.12790203094482422,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 1,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:11:15: syntax error, unexpected input",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:16:23: syntax error, unexpected <=, expecting '('",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:21:35: syntax error, unexpected IDENTIFIER, expecting ',' or ';'",
+      "%Error: Cannot continue",
+      "... This fatal error may be caused by the earlier error(s); resolve those first."
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 7.592090129852295,
+    "compile_time": 0.11549520492553711,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 2,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:8:1: syntax error, unexpected endmodule, expecting '['",
+      "%Error: Exiting due to 2 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 2.3118278980255127,
+    "compile_time": 0.10149502754211426,
+    "simulation_time": 0.0
+  },
+  {
+    "task_id": "mixed_simple_alu_4bit_001",
+    "model_name": "TinyLlama-1.1B-Small",
+    "repetition": 3,
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:1:40: syntax error, unexpected ','",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:3:21: syntax error, unexpected ')'",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:8:25: syntax error, unexpected IDENTIFIER",
+      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:13:25: syntax error, unexpected IDENTIFIER",
+      "%Error: Exiting due to 4 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "generation_time": 8.287061929702759,
+    "compile_time": 0.10557293891906738,
+    "simulation_time": 0.0
+  }
+]

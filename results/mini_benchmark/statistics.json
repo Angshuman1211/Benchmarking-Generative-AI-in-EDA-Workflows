@@ -1,0 +1,92 @@
+{
+  "Llama-3-8B-Large_comb_and_gate_001": {
+    "syntax_valid_rate": 1.0,
+    "sim_pass_rate": 1.0,
+    "avg_gen_time": 9.592063029607138,
+    "repetitions": 3
+  },
+  "Llama-3-8B-Large_comb_or_gate_001": {
+    "syntax_valid_rate": 1.0,
+    "sim_pass_rate": 1.0,
+    "avg_gen_time": 1.7916875680287678,
+    "repetitions": 3
+  },
+  "Llama-3-8B-Large_comb_not_gate_001": {
+    "syntax_valid_rate": 1.0,
+    "sim_pass_rate": 1.0,
+    "avg_gen_time": 1.6053309440612793,
+    "repetitions": 3
+  },
+  "Llama-3-8B-Large_comb_xor_gate_001": {
+    "syntax_valid_rate": 1.0,
+    "sim_pass_rate": 0.6666666666666666,
+    "avg_gen_time": 2.098576784133911,
+    "repetitions": 3
+  },
+  "Llama-3-8B-Large_comb_half_adder_001": {
+    "syntax_valid_rate": 1.0,
+    "sim_pass_rate": 1.0,
+    "avg_gen_time": 2.421957810719808,
+    "repetitions": 3
+  },
+  "StarCoder2-7B-Medium_comb_and_gate_001": {
+    "syntax_valid_rate": 0.3333333333333333,
+    "sim_pass_rate": 0.3333333333333333,
+    "avg_gen_time": 7.880889336268107,
+    "repetitions": 3
+  },
+  "StarCoder2-7B-Medium_comb_or_gate_001": {
+    "syntax_valid_rate": 0.3333333333333333,
+    "sim_pass_rate": 0.3333333333333333,
+    "avg_gen_time": 6.616791645685832,
+    "repetitions": 3
+  },
+  "StarCoder2-7B-Medium_comb_not_gate_001": {
+    "syntax_valid_rate": 0.6666666666666666,
+    "sim_pass_rate": 0.6666666666666666,
+    "avg_gen_time": 6.772493839263916,
+    "repetitions": 3
+  },
+  "StarCoder2-7B-Medium_comb_xor_gate_001": {
+    "syntax_valid_rate": 0.3333333333333333,
+    "sim_pass_rate": 0.3333333333333333,
+    "avg_gen_time": 2.097607692082723,
+    "repetitions": 3
+  },
+  "StarCoder2-7B-Medium_comb_half_adder_001": {
+    "syntax_valid_rate": 1.0,
+    "sim_pass_rate": 1.0,
+    "avg_gen_time": 6.386597394943237,
+    "repetitions": 3
+  },
+  "TinyLlama-1.1B-Small_comb_and_gate_001": {
+    "syntax_valid_rate": 0.3333333333333333,
+    "sim_pass_rate": 0.3333333333333333,
+    "avg_gen_time": 8.431205034255981,
+    "repetitions": 3
+  },
+  "TinyLlama-1.1B-Small_comb_or_gate_001": {
+    "syntax_valid_rate": 0.6666666666666666,
+    "sim_pass_rate": 0.3333333333333333,
+    "avg_gen_time": 4.821041822433472,
+    "repetitions": 3
+  },
+  "TinyLlama-1.1B-Small_comb_not_gate_001": {
+    "syntax_valid_rate": 0.3333333333333333,
+    "sim_pass_rate": 0.3333333333333333,
+    "avg_gen_time": 5.051491181055705,
+    "repetitions": 3
+  },
+  "TinyLlama-1.1B-Small_comb_xor_gate_001": {
+    "syntax_valid_rate": 0.6666666666666666,
+    "sim_pass_rate": 0.0,
+    "avg_gen_time": 5.494149049123128,
+    "repetitions": 3
+  },
+  "TinyLlama-1.1B-Small_comb_half_adder_001": {
+    "syntax_valid_rate": 1.0,
+    "sim_pass_rate": 1.0,
+    "avg_gen_time": 5.361532688140869,
+    "repetitions": 3
+  }
+}

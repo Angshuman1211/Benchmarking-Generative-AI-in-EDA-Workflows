@@ -1,0 +1,50 @@
+{
+  "Llama-3-8B-Large": {
+    "n_runs": 150,
+    "syntax_valid_rate": 0.7133333333333334,
+    "simulation_pass_rate": 0.6133333333333333,
+    "avg_generation_time": 8.83780859152476,
+    "avg_compile_time": 0.27131969134012857,
+    "avg_simulation_time": 0.1251475191116333,
+    "avg_iterations": 1.14,
+    "avg_entropy": 0.023059511121728535,
+    "syntax_valid_std": 0.45371940397028415,
+    "simulation_pass_std": 0.48861764558744536,
+    "generation_time_std": 28.43812659478897,
+    "iteration_std": 0.3481494703303097,
+    "avg_tests_passed": 1.5533333333333332,
+    "avg_tests_total": 1.6733333333333333
+  },
+  "StarCoder2-7B-Medium": {
+    "n_runs": 150,
+    "syntax_valid_rate": 0.5866666666666667,
+    "simulation_pass_rate": 0.32,
+    "avg_generation_time": 2.155095330874125,
+    "avg_compile_time": 0.16093968868255615,
+    "avg_simulation_time": 0.0842707633972168,
+    "avg_iterations": 1.0933333333333333,
+    "avg_entropy": 0.2093393534659972,
+    "syntax_valid_std": 0.49408130008754314,
+    "simulation_pass_std": 0.4680388901411546,
+    "generation_time_std": 3.542736837823551,
+    "iteration_std": 0.2918735284323547,
+    "avg_tests_passed": 0.92,
+    "avg_tests_total": 1.08
+  },
+  "TinyLlama-1.1B-Small": {
+    "n_runs": 150,
+    "syntax_valid_rate": 0.7866666666666666,
+    "simulation_pass_rate": 0.5266666666666666,
+    "avg_generation_time": 4.3287908506393435,
+    "avg_compile_time": 0.2021996768315633,
+    "avg_simulation_time": 0.12306684652964274,
+    "avg_iterations": 1.2266666666666666,
+    "avg_entropy": 0.09732768548921505,
+    "syntax_valid_std": 0.41103350941413225,
+    "simulation_pass_std": 0.5009610450724582,
+    "generation_time_std": 1.54251555125898,
+    "iteration_std": 0.42007775992640634,
+    "avg_tests_passed": 1.28,
+    "avg_tests_total": 1.48
+  }
+}

@@ -15,6 +15,12 @@ credentials/
 *personal*
 *TODO_personal*
 
+# Personal / unrelated documents that must never enter this repo
+LOR_Drafts*
+*Letter_of_Recommendation*
+*IEEE_IoT*
+
+
 # -----------------------------------------------------------------------------
 # MICROSOFT OFFICE / WORD DOCUMENTS
 # -----------------------------------------------------------------------------
@@ -104,20 +110,26 @@ $RECYCLE.BIN/
 # -----------------------------------------------------------------------------
 # GENERATED RESULTS (RAW EXPERIMENTAL OUTPUT)
 # -----------------------------------------------------------------------------
-# IMPORTANT — we ignore ALL raw results to avoid leaking model generations
+# IMPORTANT — raw per-run artifacts stay out, because they contain model
+# generations. The metric ledgers (runs*.jsonl) hold only per-run outcome
+# fields and no generated Verilog, so they are kept: every table in the paper
+# can then be recomputed from this repository alone.
 
-results/
-results/**/*.v
-results/**/*.vvp
-results/**/*.vcd
-results/**/*.log
-results/**/*.json
-results/**/*.txt
-
-# BUT we keep *summary-level* results (safe for publication)
+results/**
+!results/**/
+!results/**/runs*.jsonl
 !results/**/benchmark_results.json
 !results/**/analysis/*.csv
 !results/**/analysis/*.md
+
+# belt and braces — never ship raw generations even if a path slips through
+results/**/*.v
+results/**/*.vvp
+results/**/*.vcd
+results/**/*.lxt
+results/**/*.log
+results/**/*.txt
+
 
 # -----------------------------------------------------------------------------
 # EDA TOOL GENERATED FILES
@@ -228,6 +240,26 @@ archive/
 !figures/
 !figures/*.png
 !figures/*.jpg
+
+# -----------------------------------------------------------------------------
+# FINAL WORD ON RAW RESULTS
+# -----------------------------------------------------------------------------
+# These must sit after the keep-all-JSON rules above, because in gitignore the
+# last matching rule wins. Without this block, !**/*.json drags every raw
+# per-run JSON under results/ back into the repository.
+
+results/**/iteration_history.json
+results/**/*.v
+results/**/*.vcd
+results/**/*.vvp
+results/**/*.log
+results/**/*.txt
+
+# ... while the metric ledgers and published summaries stay in
+!results/**/runs*.jsonl
+!results/**/benchmark_results.json
+!results/**/analysis/*.csv
+!results/**/analysis/*.md
 
 # =============================================================================
 # END OF FILE

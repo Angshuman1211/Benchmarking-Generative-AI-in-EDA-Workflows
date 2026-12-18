@@ -1,0 +1,18 @@
+{
+  "Llama-3-8B-Large": {
+    "n_runs": 150,
+    "syntax_valid_rate": 0.7133333333333334,
+    "simulation_pass_rate": 0.6133333333333333,
+    "avg_generation_time": 4.7700101725260415,
+    "avg_compile_time": 0.17401777585347494,
+    "avg_simulation_time": 0.08351605415344238,
+    "avg_iterations": 1.14,
+    "avg_entropy": 0.021365154757798436,
+    "syntax_valid_std": 0.45371940397028415,
+    "simulation_pass_std": 0.48861764558744536,
+    "generation_time_std": 3.771415130583942,
+    "iteration_std": 0.3481494703303097,
+    "avg_tests_passed": 1.5466666666666666,
+    "avg_tests_total": 1.6733333333333333
+  }
+}

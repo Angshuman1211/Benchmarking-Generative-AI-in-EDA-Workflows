@@ -1,0 +1,56 @@
+[
+  {
+    "task_id": "comb_and_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/phase1_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001.v:1:1: syntax error, unexpected '<'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "gate_count": null,
+    "cell_count": null,
+    "estimated_area": null,
+    "generation_time": 20.674097061157227,
+    "compile_time": 0.2564549446105957,
+    "simulation_time": 0.0,
+    "tb_generated": false,
+    "fault_detection_ratio": null,
+    "iteration_count": 1,
+    "confidence_log_prob": null,
+    "confidence_entropy": null,
+    "waveform_diff_summary": null,
+    "formal_equiv_status": null,
+    "semantic_repair_applied": [],
+    "fast_skip_reason": null
+  },
+  {
+    "task_id": "comb_or_gate_001",
+    "model_name": "StarCoder2-7B-Medium",
+    "syntax_valid": false,
+    "compile_errors": [
+      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/phase1_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001.v:1:1: syntax error, unexpected '<'",
+      "%Error: Exiting due to 1 error(s)"
+    ],
+    "simulation_passed": false,
+    "test_cases_passed": 0,
+    "test_cases_total": 0,
+    "gate_count": null,
+    "cell_count": null,
+    "estimated_area": null,
+    "generation_time": 1.158674955368042,
+    "compile_time": 0.1074991226196289,
+    "simulation_time": 0.0,
+    "tb_generated": false,
+    "fault_detection_ratio": null,
+    "iteration_count": 1,
+    "confidence_log_prob": null,
+    "confidence_entropy": null,
+    "waveform_diff_summary": null,
+    "formal_equiv_status": null,
+    "semantic_repair_applied": [],
+    "fast_skip_reason": null
+  }
+]

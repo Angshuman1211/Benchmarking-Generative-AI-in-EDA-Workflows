@@ -4,18 +4,32 @@ A reproducible benchmarking framework for evaluating open-source generative AI m
 
 > **Paper**
 >
-> **[Benchmarking LLMs for Verilog Design Flows](https://arxiv.org/abs/2607.22759)**  
+> **[Benchmarking LLM-Assisted Verilog Generation and Validation Flows](https://arxiv.org/abs/2607.22759)**  
 > Angshuman Chakravertty, Rahul Koshti, Buddhi Prakash Sharma, Vinay Chamola  
 > Preprint: **[arXiv:2607.22759](https://arxiv.org/abs/2607.22759)** [cs.AR], 23 July 2026 · [DOI: 10.48550/arXiv.2607.22759](https://doi.org/10.48550/arXiv.2607.22759)  
 > Manuscript prepared for submission to *IEEE Design & Test*.
 >
 > This repository is the artifact behind that paper: the benchmarking platform, the 50-task dataset, the per-benchmark analysis reports, and the generated figures.
 
+> ### Results correction (18 December 2026)
+>
+> ⚠️ **The headline numbers published in Benchmarks 1–12 are withdrawn and must not be cited.** An audit
+> conducted for the *IEEE Design & Test* revision found that every one of the 50 prompts embedded a worked
+> solution to the task it posed, putting a mean of **85.7%** of each reference implementation into its own
+> prompt. Any result measured with those prompts measured the model's ability to copy an answer it had been
+> handed. Three further pipeline defects were found at the same time: the temperature setting was ignored,
+> the formal-equivalence flow never executed, and the synthesis parser was broken.
+>
+> The prompts were rebuilt (mean overlap now **14.0%**, median **7.5%**, no prompt above 50%) and the
+> experiments re-run. **[Current results](#results)** come from that rebuilt set. The per-benchmark history
+> further down is kept as a development record only — see
+> [`results/CONTAMINATED_DO_NOT_USE.md`](results/CONTAMINATED_DO_NOT_USE.md).
+
 ## Overview
 
 This project provides a structured, reproducible benchmark for AI-assisted hardware design at the RTL (Register Transfer Level). Generated code is validated end-to-end with the real open-source toolchain — Verilator lint, Icarus Verilog simulation against self-checking testbenches, and Yosys synthesis — rather than with `pass@k` text metrics alone.
 
-**Scope**: 50 curated Verilog design and verification tasks (23 combinational, 14 sequential, 8 FSM, 5 mixed/complex), evaluated over 12 successive benchmark generations totalling 1,610 runs across 3 models.
+**Scope**: 20 reference designs posed as 50 prompts (23 combinational, 14 sequential, 8 FSM, 5 mixed), plus 8 larger designs in a separate complex set. Reported results come from a controlled 8-variant ablation (1,200 runs, 3 models) and a corrected 4-model measurement on the 45 tasks with sound testbenches (180 runs). Prompts ending `_001`, `_002`, `_003` are paraphrases of one design, not separate problems.
 
 The framework measures:
 
@@ -67,34 +81,83 @@ The following were originally planned but have **not been implemented** in any b
 - **Usability Score (US)**: Composite formula `0.4*FC + 0.3*SV + 0.2*(1−area) + 0.1*TDR` — never evaluated (depends on TDR, and on a normalized area term that the raw cell counts do not yet provide)
 - **Post-synthesis PPA** (timing, power, technology-mapped area): out of scope; the Yosys pass is a synthesizability gate, not a PPA evaluation
 
-## Results (Benchmark 12, final configuration)
+## Results
 
-Full 50-task dataset, 3 repetitions per model (150 runs per model, 450 total). Mean ± σ is taken across the 3 repetitions at temperature 0.0, so σ measures **pipeline reproducibility**, not sampling diversity.
+All figures below come from the rebuilt, uncontaminated prompt set. Two measurements are reported, and the
+gap between code that compiles and code that works is the central finding.
 
-| Model | Syntax Validity | Simulation Pass | Synthesizable | Avg Cells | Avg Gen Time |
-|-------|-----------------|-----------------|---------------|-----------|--------------|
-| TinyLlama-1.1B | **80.0% ± 3.46%** | **60.7% ± 5.03%** | **75.3%** | 5.6 | 3.72 s |
-| Llama-3-8B | 72.0% ± 2.00% | 59.3% ± 1.15% | 70.0% | 3.5 | 4.71 s |
-| StarCoder2-7B | 59.3% ± 1.15% | 35.3% ± 3.06% | 54.7% | 12.1 | 1.95 s |
+### Controlled ablation — 8 cumulative variants, 3 models x 50 prompts x 8 variants = 1,200 runs
 
-Averaged across the three models: **70.43% syntax validity**, **51.8% simulation pass**, **66.7% synthesizable** (300 of 450 runs). In this constrained, repair-assisted workflow the 1.1B model is competitive with the 8B model, which suggests workflow design matters as much as model scale for small RTL tasks. StarCoder2's synthesizable outputs carry the highest average cell count (12.1 vs. 5.6 and 3.5), i.e. structurally verbose RTL rather than compact logic.
+| Variant | Capability added | Syntax | Functional | Synthesizable |
+|---------|------------------|--------|------------|---------------|
+| A0 | Baseline (prompt only) | 0.0% | 0.0% | 0.0% |
+| A1 | + Constrained prompting | 30.0% | 20.7% | 26.0% |
+| A2 | + Post-processing | 55.3% | 20.7% | 44.7% |
+| A3 | + Timing instrumentation | 55.3% | 20.7% | 44.7% |
+| A4 | + Iteration with waveform feedback | **64.0%** | **22.0%** | **51.3%** |
+| A5 | + AST repair | 64.0% | 22.0% | 51.3% |
+| A6 | + Formal verification | 64.0% | 22.0% | 51.3% |
+| A7 | + FSM scaffolding | 56.7% | 20.0% | 41.3% |
 
-Synthesis-pass rate by design category (averaged across the 3 models):
+Constrained prompting and post-processing carry **55.3 of the 64.0 points** of syntax validity, along with all
+of the functional gain. The five stages above them add 8.7 points of syntax validity and 1.3 points of
+functional correctness between them. A3, A5 and A6 produce byte-identical output to the variant below them,
+**AST repair never executed in any of the 1,200 runs**, and A7 is worse than A4 on all three measures, which is
+reported as a negative result.
 
-| Category | Synthesizable | Rate |
-|----------|---------------|------|
-| Sequential | 108 / 126 | 85.7% |
-| Combinational | 139 / 207 | 67.1% |
-| Mixed | 22 / 45 | 48.9% |
-| FSM | 31 / 72 | 43.1% |
+### Corrected measurement — variant A4, 45 sound tasks x 4 models = 180 runs
 
-FSM and mixed designs remain the open problem: state-encoding errors and missing `default` cases create synthesis-blocking holes that testbench stimulus alone never reaches.
+Each model served through its documented interface. Five tasks whose testbenches were found defective during
+the audit are excluded.
 
-Regenerate both tables from the raw results (these read `results/`, which is not part of the public clone — see [Project Structure](#-project-structure)):
+| Model | Syntax valid | Functional |
+|-------|--------------|------------|
+| Qwen2.5-Coder-14B | 93.3% | **82.2%** |
+| Llama-3-8B | 91.1% | 71.1% |
+| StarCoder2-7B | 93.3% | 40.0% |
+| TinyLlama-1.1B | **95.6%** | 2.2% |
+| **Pooled** | **93.3%** best attempt / 73.3% delivered | **48.9%** |
+
+Syntax validity spans only 4.5 points across the four models while functional correctness spans 80.0, so the
+models separate on function and not on form — the smallest model writes the cleanest Verilog that almost never
+works. Only 38.0% of the designs that compile are functionally correct. The repair loop breaks an
+already-compiling design in **36 of the 180 runs**, which is why best attempt and delivered attempt are
+reported separately; every best-attempt syntax number is a maximum over attempts, not the delivered result.
+
+### FSM and complex designs — the hard cases
+
+- **0 of 160** sound FSM attempts were functionally correct across all four models, which puts a 95% upper
+  bound of **1.85%** on the FSM success rate of any model in this study, with or without structural scaffolding.
+- **0 of 128** runs on the 8 larger designs in the complex set were functionally correct (36 syntax valid,
+  6 synthesizable). Eight designs establish that the flow does not work at this scale; they do not establish
+  where the boundary lies.
+
+### Run-to-run dispersion
+
+Greedy decoding at temperature 0.0 is deterministic, so a repeated pass returns the same bytes and no standard
+deviation can be derived from repetitions at that setting. Dispersion is measured instead with a three-seed
+sweep at temperature 0.7: syntax validity **60.7% (sd 4.16)**, functional correctness **20.4% (sd 1.54)**, with
+69 of 150 task-model pairs flipping their syntax outcome between seeds and 11 flipping functional outcome.
+
+### Prompt contamination audit
+
+Every constructed prompt was measured against its own reference implementation with 4-gram token containment.
+The detector is in [`Quantitative/contamination_detector.py`](Quantitative/contamination_detector.py) and runs
+from the dataset alone.
+
+| | Mean | Median | Prompts > 90% | Prompts > 50% | Worst |
+|---|---|---|---|---|---|
+| Before fix (withdrawn) | 85.7% | 87.0% | 20 of 50 | 50 of 50 | 100.0% |
+| After rebuild (current) | 14.0% | 7.5% | 0 | 0 | 40.8% |
+
+### Reproducing these tables
+
+The per-run metric ledgers are published in this repository as `results/**/runs*.jsonl`. Raw generated Verilog,
+waveforms and tool logs are not, to keep model generations out of the public record.
+
 ```bash
 cd Quantitative
-python compute_table3_stddev.py          # per-model mean ± σ
-python aggregate_synthesis_results.py    # synthesis tables + LaTeX snippet
+python contamination_detector.py         # reproduces both contamination rows
 ```
 
 ## Quick Start
@@ -176,7 +239,7 @@ python aggregate_synthesis_results.py  # per-model + per-category synthesis tabl
 
 ## Docker Setup
 
-> **Note on reproducibility**: All 12 benchmarks (1,610 runs) were conducted locally on macOS (Apple Silicon) using Icarus Verilog 12.0, Verilator 5.038, and Yosys 0.58 installed via Homebrew. The Docker setup is provided to allow others to run the pipeline on any platform without manual tool installation. It has been validated by successfully running the mini benchmark (5 tasks × 3 models × 3 repetitions) end-to-end inside the container.
+> **Note on reproducibility**: all runs were conducted locally on macOS (Apple Silicon) using Icarus Verilog 12.0, Verilator 5.038, and Yosys 0.58 installed via Homebrew. The Docker setup is provided to allow others to run the pipeline on any platform without manual tool installation. It has been validated by successfully running the mini benchmark (5 prompts × 3 models) end-to-end inside the container.
 >
 > <img width="1728" height="1117" alt="Screenshot 2026-03-31 at 11 52 06 AM" src="https://github.com/user-attachments/assets/707d7cbc-2e82-450f-92d1-be0bc2528e9c" />
 
@@ -235,7 +298,14 @@ python -c "from model_interface import OllamaInterface; OllamaInterface('llama3'
 
 ## Project Structure
 
-> **Note:** `results/` and `Research_Paper/` are listed below for completeness but are **excluded from version control** (see `.gitignore`) — a fresh clone will not contain them. Headline numbers for every benchmark are preserved in the tracked `Quantitative/Research_Data/*.md` reports and `figures/`. Ask via an issue if you need the raw `individual_runs.json` files.
+> **Note on what ships.** A fresh clone contains the **per-run metric ledgers** (`results/**/runs*.jsonl`),
+> the published summaries (`benchmark_results.json`, `analysis/*.csv`, `analysis/*.md`) and the provenance
+> notes that mark which result sets are invalid. Every table under [Results](#results) can be recomputed from
+> those alone.
+>
+> A clone does **not** contain the raw per-run artifacts — generated `.v` files, waveforms, tool logs and
+> per-iteration traces — which stay out so that model generations are not published. `Research_Paper/` is
+> local only. Open an issue if you need raw artifacts for a specific run.
 
 ```
 Benchmarking-Generative-AI-in-EDA-Workflows/
@@ -287,7 +357,7 @@ Benchmarking-Generative-AI-in-EDA-Workflows/
 │   ├── CITATION.md
 │   ├── My Paper/                                     # Manuscript source, figures, figure scripts
 │   └── *.pdf                                         # Related-work PDFs
-├── results/                                          # Generated benchmark outputs (local only, gitignored)
+├── results/                                          # Metric ledgers tracked; raw artifacts gitignored
 │   ├── Benchmark_1&2_Results/
 │   ├── Benchmark_3&4_Results/
 │   ├── Benchmark_5_Results/
@@ -313,6 +383,12 @@ Benchmarking-Generative-AI-in-EDA-Workflows/
 ```
 
 ## Benchmark Test History
+
+> **The numbers in this section are withdrawn and must not be cited.** Benchmarks 1–12 were all run with the
+> contaminated prompt set described in the **Results correction** notice at the top of
+> this file. The section is kept because the sequence of pipeline changes is the development
+> record the ablation is built on, and because a reader auditing the repository should be able to see what was
+> withdrawn and why. For current figures see [Results](#results).
 
 This section documents all 12 benchmark tests, which files were used, and their key features.
 
@@ -529,7 +605,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 - Strict mode (no entropy skips), waveform analysis, formal verification for FSM/complex tasks
 - Higher iteration caps (up to 6) with lower improvement threshold for refinement
 - Confidence tracking, semantic repair, and AST repair kept enabled
-- **Final reported configuration**: 70.43% syntax validity / 51.8% simulation pass averaged across the 3 models
+- ~~**Final reported configuration**: 70.43% syntax validity / 51.8% simulation pass averaged across the 3 models~~ — **withdrawn**, measured with contaminated prompts; see [Results](#results)
 
 **Results**: `results/Benchmark_12_Results/`  
 **Analysis**: `Quantitative/Research_Data/12th_Benchmark_Results.md`
@@ -718,7 +794,7 @@ model = HuggingFaceInterface("org/model-name")
 *Decision*: Scope is intentionally capped at 50 curated tasks to prioritize deeper analysis, semantic-aware refinement, and documentation polish over further breadth.
 
 ### Phase 4: Full Benchmark & Publication — Complete
-- [x] Run complete experiments on final 50-task dataset (Benchmarks 10, 11, 12 — 1,610 total runs)
+- [x] Run complete experiments on final 50-task dataset (Benchmarks 10, 11, 12) — **superseded**: these runs used contaminated prompts and were re-run as the 1,200-run controlled ablation and the 180-run corrected measurement
 - [x] Generate publication-ready results
 - [x] Add Yosys synthesizability gate and per-model σ to the reported results
 - [x] Write research paper — preprint posted as [arXiv:2607.22759](https://arxiv.org/abs/2607.22759) (23 July 2026); prepared for submission to *IEEE Design & Test*
@@ -732,7 +808,10 @@ model = HuggingFaceInterface("org/model-name")
 
 ## Citation
 
-If you use this benchmark, dataset, or pipeline, please cite the paper:
+If you use this benchmark, dataset, or pipeline, please cite the paper. The citation below matches
+**arXiv v1**, which is the version currently live. The revised manuscript under review at *IEEE Design & Test*
+carries the title *Benchmarking LLM-Assisted Verilog Generation and Validation Flows*, and this block will be
+updated when arXiv v2 is posted.
 
 > A. Chakravertty, R. Koshti, B. P. Sharma, and V. Chamola, "Benchmarking LLMs for Verilog Design Flows," arXiv:2607.22759 [cs.AR], Jul. 2026. [Online]. Available: https://arxiv.org/abs/2607.22759
 

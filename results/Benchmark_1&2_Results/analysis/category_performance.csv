@@ -1,0 +1,7 @@
+,,syntax_valid,syntax_valid,syntax_valid,simulation_passed,simulation_passed
+,,count,sum,mean,sum,mean
+model_name,category,,,,,
+Llama-3-8B,comb,3,0,0.0,0,0.0
+Llama-3-8B,seq,2,0,0.0,0,0.0
+TinyLlama-1.1B,comb,3,0,0.0,0,0.0
+TinyLlama-1.1B,seq,2,0,0.0,0,0.0

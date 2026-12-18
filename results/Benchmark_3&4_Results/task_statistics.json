@@ -1,0 +1,117 @@
+{
+  "Llama-3-8B-Large_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 3.2178848584493003,
+    "avg_compile_time": 0.1430203914642334,
+    "avg_simulation_time": 0.11948164304097493,
+    "generation_time_std": 3.5528034374028667,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "Llama-3-8B-Large_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 3.7754903634389243,
+    "avg_compile_time": 0.11678989728291829,
+    "avg_simulation_time": 0.10006753603617351,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 0.29474912528348984,
+    "avg_tests_passed": 3,
+    "avg_tests_total": 4
+  },
+  "Llama-3-8B-Large_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 2.265338897705078,
+    "avg_compile_time": 0.11536304155985515,
+    "avg_simulation_time": 0.09570058186848958,
+    "generation_time_std": 1.0472073380586597,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "Llama-3-8B-Large_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 2.898479779561361,
+    "avg_compile_time": 0.10788186391194661,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 1.1423152704470683
+  },
+  "Llama-3-8B-Large_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0,
+    "simulation_pass_rate": 0,
+    "avg_generation_time": 3.870700200398763,
+    "avg_compile_time": 0.10643672943115234,
+    "avg_simulation_time": 0.0,
+    "generation_time_std": 0.879234483611448
+  },
+  "TinyLlama-1.1B-Small_comb_and_gate_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 7.115550597508748,
+    "avg_compile_time": 0.13534720738728842,
+    "avg_simulation_time": 0.07226864496866862,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 1.6738969611972458,
+    "avg_tests_passed": 2.6666666666666665,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "TinyLlama-1.1B-Small_comb_adder_2bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.6666666666666666,
+    "avg_generation_time": 3.8133471806844077,
+    "avg_compile_time": 0.11924203236897786,
+    "avg_simulation_time": 0.07419300079345703,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 2.338727788310792,
+    "avg_tests_passed": 2.6666666666666665,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "TinyLlama-1.1B-Small_comb_mux_2to1_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 1,
+    "simulation_pass_rate": 1,
+    "avg_generation_time": 5.303367455800374,
+    "avg_compile_time": 0.11974573135375977,
+    "avg_simulation_time": 0.09566434224446614,
+    "generation_time_std": 2.765264861169602,
+    "avg_tests_passed": 4,
+    "avg_tests_total": 4
+  },
+  "TinyLlama-1.1B-Small_seq_dff_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.6666666666666666,
+    "simulation_pass_rate": 0.3333333333333333,
+    "avg_generation_time": 5.2437606652577715,
+    "avg_compile_time": 0.11896832784016927,
+    "avg_simulation_time": 0.07128103574117024,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 3.0860759301122256,
+    "avg_tests_passed": 1.3333333333333333,
+    "avg_tests_total": 2.6666666666666665
+  },
+  "TinyLlama-1.1B-Small_seq_counter_4bit_001": {
+    "n_runs": 3,
+    "syntax_valid_rate": 0.3333333333333333,
+    "simulation_pass_rate": 0.3333333333333333,
+    "avg_generation_time": 5.670959711074829,
+    "avg_compile_time": 0.11285765965779622,
+    "avg_simulation_time": 0.038820346196492515,
+    "syntax_valid_std": 0.5773502691896257,
+    "simulation_pass_std": 0.5773502691896257,
+    "generation_time_std": 3.1500551013290803,
+    "avg_tests_passed": 1.6666666666666667,
+    "avg_tests_total": 1.6666666666666667
+  }
+}
