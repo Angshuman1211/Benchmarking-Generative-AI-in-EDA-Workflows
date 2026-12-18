@@ -35,8 +35,8 @@ reference design.
 
 ## Fixed
 Both defects fixed 2026-12-11. Pre-fix sources preserved as
-`Quantitative/run_phase2.py.bak_preaudit_20261211` and
-`Quantitative/run_phase5.py.bak_preaudit_20261211`; the old post-processor is kept
+`Quantitative/legacy/run_phase2_precorrection.py` and
+`Quantitative/legacy/run_phase5_precorrection.py`; the old post-processor is kept
 in-tree, uncalled, as `post_process_verilog_LEGACY_DO_NOT_USE` so the old numbers
 remain reproducible for comparison.
 

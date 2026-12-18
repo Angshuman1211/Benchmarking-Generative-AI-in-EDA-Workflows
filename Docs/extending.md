@@ -507,7 +507,7 @@ def test_integration():
 - Check existing code for examples
 - Review documentation in `docs/`
 - Open an issue for questions
-- See [CONTRIBUTING.md](../CONTRIBUTING.md) for contribution guidelines
+- See the [README](../README.md) for setup, results and reproduction steps
 
 ---
 

@@ -18,7 +18,7 @@ Two things this repairs or adds, post hoc, without re-running anything:
 import json, re, subprocess, sys
 from pathlib import Path
 
-ROOT = Path("/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Complex_Results")
+ROOT = Path(__file__).resolve().parents[1] / "results" / "Complex_Results"
 
 # Files the harness itself writes into the same directories.
 NOT_THE_DESIGN = ("testbench", "_tb", "ref_tb")

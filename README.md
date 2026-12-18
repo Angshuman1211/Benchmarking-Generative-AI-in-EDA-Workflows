@@ -157,8 +157,65 @@ waveforms and tool logs are not, to keep model generations out of the public rec
 
 ```bash
 cd Quantitative
+python verify_paper_claims.py            # checks every published number against the ledgers
 python contamination_detector.py         # reproduces both contamination rows
+python relint_attempts.py --report       # best vs delivered syntax, and empty shells
+python compute_seed_dispersion.py        # the three-seed dispersion at T=0.7
 ```
+
+`verify_paper_claims.py` is the one to run first. It asserts all 118 numbers the manuscript
+publishes — both tables, the outcome taxonomy, the FSM null result and its bound, the dispersion
+sweep, the formal-equivalence counts, the complex set, and the best-attempt versus delivered
+split — against the tracked ledgers, and exits non-zero if any of them has drifted.
+
+`relint_attempts.py --report` reads `results/relint_attempts.json`, a derived ledger that records,
+for every stored attempt, whether it lints, whether it was evaluated, and whether it is an empty
+module shell. It is published so the best-attempt versus delivered-design split and the empty-shell
+count stay checkable without releasing the model generations themselves. Rebuild it from the raw
+tree with `python relint_attempts.py` (requires Verilator and the raw results, which are not in
+this repository).
+
+### How a run is configured
+
+There is no hidden state. Every run is fully specified by the queue script that launched it, and
+the queue scripts are tracked here as `Quantitative/*.sh`. The runner reads its configuration from
+the environment, and `Quantitative/instruction.json` lists the same table.
+
+| Variable | Meaning | Default |
+|---|---|---|
+| `GEN_TEMPERATURE` | sampling temperature | `0.0` (greedy) |
+| `GEN_SEED_OFFSET` | seed offset for sampled runs | `0` |
+| `GEN_MAX_TOKENS` | generation token limit | `512` |
+| `GEN_TIMEOUT` | per-generation timeout, seconds | runner default |
+| `BEST_OF_N` | candidates sampled per prompt | `1` (no selection) |
+| `BASE_MODEL_RAW` | serve a base model through its raw completion interface | unset |
+| `EXTRA_MODELS` | append models to the roster | unset |
+| `ABL_MAX_ITERS` | repair iterations allowed | `5` |
+| `ABL_ADAPTIVE_STOPPING` | `0` forces the full iteration budget | `1` |
+| `FEEDBACK_CHAR_CAP` | cap on compiler feedback returned to the model | runner default |
+
+At temperature 0.0 decoding is greedy and deterministic, so one pass per prompt is the correct
+unit of measurement and a repeated pass returns the same bytes. The run-to-run dispersion this
+hides is measured separately by the three-seed sweep at temperature 0.7.
+
+```bash
+# the published ablation: 3 models x 50 prompts x 8 variants = 1,200 runs
+python3 run_ablation.py --out results/Ablation_Results_v2_fixed
+
+# one cell of the three-seed dispersion sweep
+GEN_TEMPERATURE=0.7 BEST_OF_N=1 GEN_SEED_OFFSET=1000 \
+  python3 run_ablation.py --out results/Ablation_T07_seed1000 --variants A4
+```
+
+### Regenerating the paper figures
+
+```bash
+python3 figures/generate_pipeline_diagram.py      # Fig. 1, the architecture diagram
+python3 figures/generate_failure_taxonomy.py      # Fig. 2, the failure taxonomy
+```
+
+Figure 2 is derived from `results/Ablation_Results_v2_fixed/runs.jsonl` at generation time, so it
+cannot drift away from the ledger.
 
 ## Quick Start
 
@@ -235,7 +292,7 @@ python run_yosys_synthesis.py          # → results/Benchmark_12_Synthesis/synt
 python aggregate_synthesis_results.py  # per-model + per-category synthesis tables
 ```
 
-> **Note:** `run_yosys_synthesis.py`, `aggregate_synthesis_results.py` and `compute_table3_stddev.py` hardcode an absolute `ROOT` path (`/Users/.../Desktop/Actual Projects/EDA`). Edit `ROOT` at the top of each script before running them on another machine.
+> **Note:** every script derives its paths from its own location, so the repository can be cloned anywhere. The shell scripts resolve `ROOT` from `BASH_SOURCE` and the Python scripts from `__file__`.
 
 ## Docker Setup
 
@@ -326,7 +383,10 @@ Benchmarking-Generative-AI-in-EDA-Workflows/
 │   ├── generate_taxonomy_fig.py  # Failure-taxonomy figure for the paper
 │   ├── run_yosys_synthesis.py    # Post-hoc Yosys synthesis pass (Benchmark 12)
 │   ├── aggregate_synthesis_results.py  # Synthesis tables + LaTeX snippet
-│   ├── compute_table3_stddev.py  # Per-model mean ± σ across repetitions
+│   ├── verify_paper_claims.py    # Asserts every published number against the ledgers
+│   ├── compute_seed_dispersion.py # Three-seed dispersion at T=0.7 (Section V)
+│   ├── compute_table3_stddev.py  # WITHDRAWN - σ at T=0.0 is not sampling variance
+│   ├── relint_attempts.py        # Best vs delivered syntax, and empty module shells
 │   ├── confidence_tracker.py     # Entropy-based confidence modeling
 │   ├── feedback_generator.py     # Error feedback for refinement loops
 │   ├── iterative_evaluator.py    # Iterative evaluation driver
@@ -401,7 +461,10 @@ This section documents all 12 benchmark tests, which files were used, and their 
 ### Analysis Tools (Post-Processing)
 - **`statistical_analysis.py`** - Standalone statistical analysis tool
 - **`visualizations.py`** - Standalone visualization generation tool
-- **`compute_table3_stddev.py`** - Per-model mean ± σ across repetitions
+- **`verify_paper_claims.py`** - Asserts every number the paper publishes against the ledgers
+- **`compute_seed_dispersion.py`** - Three-seed dispersion at T=0.7, reproduces the Section V paragraph
+- **`relint_attempts.py`** - Re-lints every stored attempt; best vs delivered syntax, and empty module shells
+- **`compute_table3_stddev.py`** - **WITHDRAWN.** σ across repetitions at T=0.0, which is not sampling variance
 - **`run_yosys_synthesis.py`** / **`aggregate_synthesis_results.py`** - Synthesizability pass and its summary tables
 
 ---
@@ -651,7 +714,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 | `phase5_repair.py` | 12 | Phase 5 micro-repair engine |
 | `run_yosys_synthesis.py` | 12 (post-hoc) | Yosys generic synthesis over final-iteration outputs |
 | `aggregate_synthesis_results.py` | 12 (post-hoc) | Per-model / per-category synthesis tables + LaTeX snippet |
-| `compute_table3_stddev.py` | 12 (post-hoc) | Per-model mean ± σ across the 3 repetitions |
+| `compute_table3_stddev.py` | 12 (post-hoc) | **Withdrawn.** σ across the 3 repetitions at T=0.0 |
 | `dataset_visualizations.py` | — | Dataset composition and difficulty figures |
 | `generate_taxonomy_fig.py` | — | Failure-taxonomy figure for the manuscript |
 

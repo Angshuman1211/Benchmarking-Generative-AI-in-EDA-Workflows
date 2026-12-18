@@ -3,8 +3,10 @@
 # Waits for the regeneration queue to finish, then runs the three experiments
 # that came out of the diagnosis. Every change is env-gated, so the defaults
 # used by the regeneration jobs are untouched. Continues past failures.
-Q="/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative"
-R="/Users/angshumansmac/Desktop/Actual Projects/EDA/results"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+Q="$ROOT/Quantitative"
+R="$ROOT/results"
+export ROOT Q R
 S="$R/exp_status.log"
 cd "$Q" || exit 1
 say(){ echo "[$(date '+%F %T')] $*" | tee -a "$S"; }

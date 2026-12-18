@@ -1,13 +1,23 @@
-"""
-Compute mean ±σ for Table III (per-model Benchmark 12 results).
-σ is across the 3 repetitions (rep1, rep2, rep3) per model — measures
-reproducibility of the pipeline at fixed temperature 0.0.
+"""WITHDRAWN. Kept only so the retracted numbers stay inspectable.
+
+Computes mean +/- sigma for the Benchmark 12 tables, where sigma is taken
+across three repetitions at a fixed temperature of 0.0. That statistic has been
+withdrawn. Greedy decoding at temperature 0.0 is deterministic, so a repeated
+pass returns the same bytes and the spread cannot be sampling variance. A
+non-zero sigma here is an artefact of the pipeline defects that the December
+2026 audit found, not a measurement of run-to-run variation.
+
+The replacement is compute_seed_dispersion.py, which measures dispersion
+directly by repeating variant A4 at temperature 0.7 under three seeds. Note
+also that "Table III" means the Benchmark 12 table, not Table III of the
+current manuscript, which reports the corrected four-model measurement.
 """
 import json
 import numpy as np
 from collections import defaultdict
+from pathlib import Path
 
-RESULTS = "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/individual_runs.json"
+RESULTS = Path(__file__).resolve().parents[1] / "results" / "Benchmark_12_Results" / "individual_runs.json"
 
 with open(RESULTS) as f:
     runs = json.load(f)
@@ -17,6 +27,8 @@ LABELS = {"TinyLlama-1.1B-Small": "TinyLlama-1.1B",
           "Llama-3-8B-Large":     "Llama-3-8B",
           "StarCoder2-7B-Medium": "StarCoder2-7B"}
 
+print("WITHDRAWN: sigma at temperature 0.0 is not sampling variance.")
+print("Use compute_seed_dispersion.py instead.\n")
 print(f"{'Model':<16} {'Syntax (mean ± σ)':<22} {'Sim Pass (mean ± σ)':<24} {'Avg Gen Time (s)':<16}")
 print("-" * 80)
 

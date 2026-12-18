@@ -122,8 +122,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_comb_xor_gate_001/comb_xor_gate_001_rep1.v:6:18: Illegal bit or array select; type does not have a bit range, or bad dimension: data type is 'logic'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_comb_xor_gate_001/comb_xor_gate_001_rep1.v:6:28: Illegal bit or array select; type does not have a bit range, or bad dimension: data type is 'logic'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_comb_xor_gate_001/comb_xor_gate_001_rep1.v:6:18: Illegal bit or array select; type does not have a bit range, or bad dimension: data type is 'logic'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_comb_xor_gate_001/comb_xor_gate_001_rep1.v:6:28: Illegal bit or array select; type does not have a bit range, or bad dimension: data type is 'logic'",
       "%Error: Exiting due to 2 error(s), 1 warning(s)"
     ],
     "simulation_passed": false,
@@ -411,7 +411,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:9:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:9:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -427,7 +427,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:9:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:9:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -443,7 +443,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:9:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:9:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -459,7 +459,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:11:10: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:11:10: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -475,8 +475,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:12:6: syntax error, unexpected else",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:14:14: syntax error, unexpected int, expecting IDENTIFIER or IDENTIFIER-for-pathpulse or genvar or randomize",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:12:6: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:14:14: syntax error, unexpected int, expecting IDENTIFIER or IDENTIFIER-for-pathpulse or genvar or randomize",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -492,8 +492,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:12:6: syntax error, unexpected else",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:14:14: syntax error, unexpected int, expecting IDENTIFIER or IDENTIFIER-for-pathpulse or genvar or randomize",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:12:6: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:14:14: syntax error, unexpected int, expecting IDENTIFIER or IDENTIFIER-for-pathpulse or genvar or randomize",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -509,7 +509,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:10:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:10:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -525,7 +525,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep2.v:12:6: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep2.v:12:6: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -541,7 +541,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:13:6: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:13:6: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -557,10 +557,10 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -576,10 +576,10 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -595,10 +595,10 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -653,7 +653,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:9:5: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:9:5: syntax error, unexpected else",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -670,7 +670,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:12:5: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:12:5: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -686,7 +686,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:9:34: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:9:34: syntax error, unexpected end, expecting IDENTIFIER-for-type",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -703,7 +703,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:16:6: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:16:6: syntax error, unexpected else",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -720,9 +720,9 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:14:5: syntax error, unexpected else",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:26:22: syntax error, unexpected <=, expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:27:31: syntax error, unexpected ';', expecting ',' or ':' or :-then-begin or :-then-fork",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:14:5: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:26:22: syntax error, unexpected <=, expecting '('",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:27:31: syntax error, unexpected ';', expecting ',' or ':' or :-then-begin or :-then-fork",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -739,9 +739,9 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:11:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:15:13: syntax error, unexpected ':'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:27:22: syntax error, unexpected <=, expecting '('",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:11:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:15:13: syntax error, unexpected ':'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:27:22: syntax error, unexpected <=, expecting '('",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -758,7 +758,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:12:15: syntax error, unexpected <=, expecting '('",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:12:15: syntax error, unexpected <=, expecting '('",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -774,7 +774,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:13:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:13:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -790,7 +790,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:16:6: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:16:6: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -806,8 +806,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:7:41: syntax error, unexpected ^~",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:11:5: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:7:41: syntax error, unexpected ^~",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:11:5: syntax error, unexpected else",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -823,11 +823,11 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:13:8: Expecting expression to be constant, but variable isn't const: 'req'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:13:11: Generate If condition must evaluate to constant",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:14:32: Duplicate declaration of block: 'genblk1'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:15:32: Duplicate declaration of block: 'genblk1'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:16:23: Duplicate declaration of block: 'genblk1'"
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:13:8: Expecting expression to be constant, but variable isn't const: 'req'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:13:11: Generate If condition must evaluate to constant",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:14:32: Duplicate declaration of block: 'genblk1'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:15:32: Duplicate declaration of block: 'genblk1'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:16:23: Duplicate declaration of block: 'genblk1'"
     ],
     "simulation_passed": false,
     "test_cases_passed": 0,
@@ -842,7 +842,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep3.v:7:43: syntax error, unexpected ',', expecting ')'",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep3.v:7:43: syntax error, unexpected ',', expecting ')'",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -859,8 +859,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:10:64: syntax error, unexpected ','",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:14:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:10:64: syntax error, unexpected ','",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:14:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -877,8 +877,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:9:58: syntax error, unexpected ';', expecting IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:11:22: syntax error, unexpected '+', expecting '('",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:9:58: syntax error, unexpected ';', expecting IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:11:22: syntax error, unexpected '+', expecting '('",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -894,8 +894,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:9:59: syntax error, unexpected case, expecting IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:18:19: syntax error, unexpected <=, expecting '('",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:9:59: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:18:19: syntax error, unexpected <=, expecting '('",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -911,7 +911,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -927,7 +927,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep2.v:1:10: syntax error, unexpected IDENTIFIER-for-instance",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep2.v:1:10: syntax error, unexpected IDENTIFIER-for-instance",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -943,7 +943,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_and_gate_001/comb_and_gate_001_rep3.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -959,7 +959,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -975,8 +975,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep2.v:1:7: syntax error, unexpected IDENTIFIER-for-type",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep2.v:1:44: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep2.v:1:7: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error-UNSUPPORTED: results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep2.v:1:44: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -993,7 +993,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep3.v:9:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_or_gate_001/comb_or_gate_001_rep3.v:9:22: Can't find definition of variable: 'clk'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1022,7 +1022,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_not_gate_001/comb_not_gate_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_not_gate_001/comb_not_gate_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1038,7 +1038,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_not_gate_001/comb_not_gate_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_not_gate_001/comb_not_gate_001_rep3.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1054,7 +1054,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_xor_gate_001/comb_xor_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_xor_gate_001/comb_xor_gate_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1070,7 +1070,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_xor_gate_001/comb_xor_gate_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_xor_gate_001/comb_xor_gate_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1099,8 +1099,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -1116,8 +1116,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_half_adder_001/comb_half_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -1146,8 +1146,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -1163,8 +1163,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -1180,8 +1180,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_full_adder_001/comb_full_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -1236,7 +1236,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1252,7 +1252,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1268,7 +1268,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_mux_2to1_001/comb_mux_2to1_001_rep3.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1297,7 +1297,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1313,7 +1313,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_comb_decoder_2to4_001/comb_decoder_2to4_001_rep3.v:1:7: syntax error, unexpected '.'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_comb_decoder_2to4_001/comb_decoder_2to4_001_rep3.v:1:7: syntax error, unexpected '.'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1368,7 +1368,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1384,7 +1384,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1400,7 +1400,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:9:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:9:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1416,7 +1416,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1432,9 +1432,9 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:2:1: syntax error, unexpected '#', expecting ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:2:22: syntax error, unexpected ')', expecting ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:7:6: syntax error, unexpected ')', expecting ',' or ';'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:2:1: syntax error, unexpected '#', expecting ';'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:2:22: syntax error, unexpected ')', expecting ';'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:7:6: syntax error, unexpected ')', expecting ',' or ';'",
       "%Error: Exiting due to 3 error(s)"
     ],
     "simulation_passed": false,
@@ -1450,7 +1450,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1466,11 +1466,11 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:2:16: Input/output/inout does not appear in port list: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:3:16: Input/output/inout does not appear in port list: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:4:16: Input/output/inout does not appear in port list: 'en'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:5:22: Input/output/inout does not appear in port list: 'd'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:6:23: Input/output/inout does not appear in port list: 'q'"
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:2:16: Input/output/inout does not appear in port list: 'clk'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:3:16: Input/output/inout does not appear in port list: 'rst'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:4:16: Input/output/inout does not appear in port list: 'en'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:5:22: Input/output/inout does not appear in port list: 'd'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:6:23: Input/output/inout does not appear in port list: 'q'"
     ],
     "simulation_passed": false,
     "test_cases_passed": 0,
@@ -1485,7 +1485,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1501,7 +1501,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1517,10 +1517,10 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -1536,10 +1536,10 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -1555,10 +1555,10 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -1613,9 +1613,9 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:15:26: Illegal character in binary constant: 2",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:17:9: Illegal character in binary constant: 2",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:20:26: syntax error, unexpected '=', expecting ',' or ':' or :-then-begin or :-then-fork",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:15:26: Illegal character in binary constant: 2",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:17:9: Illegal character in binary constant: 2",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:20:26: syntax error, unexpected '=', expecting ',' or ':' or :-then-begin or :-then-fork",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -1632,9 +1632,9 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:3:6: syntax error, unexpected input, expecting ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:4:6: syntax error, unexpected output",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:9:2: syntax error, unexpected always",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:3:6: syntax error, unexpected input, expecting ';'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:4:6: syntax error, unexpected output",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:9:2: syntax error, unexpected always",
       "%Error: Exiting due to 3 error(s)"
     ],
     "simulation_passed": false,
@@ -1650,7 +1650,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:3:6: syntax error, unexpected input, expecting ';'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:3:6: syntax error, unexpected input, expecting ';'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1666,7 +1666,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1682,7 +1682,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1698,7 +1698,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1714,7 +1714,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:21:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:21:9: syntax error, unexpected else",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -1731,7 +1731,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1747,7 +1747,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:4:1: syntax error, unexpected ')', expecting ';'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:4:1: syntax error, unexpected ')', expecting ';'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1763,7 +1763,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:1: syntax error, unexpected endmodule, expecting '['",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:1: syntax error, unexpected endmodule, expecting '['",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1779,7 +1779,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1795,7 +1795,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep3.v:1:7: syntax error, unexpected '.'",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep3.v:1:7: syntax error, unexpected '.'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1811,7 +1811,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1827,7 +1827,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:2:1: syntax error, unexpected endmodule",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:2:1: syntax error, unexpected endmodule",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1843,7 +1843,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:1:6: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:1:6: syntax error, unexpected IDENTIFIER-for-type",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1898,7 +1898,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep1.v:1:28: syntax error, unexpected ',', expecting ']'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep1.v:1:28: syntax error, unexpected ',', expecting ']'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1914,7 +1914,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep2.v:9:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep2.v:9:22: Can't find definition of variable: 'clk'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1930,7 +1930,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep3.v:11:11: syntax error, unexpected and, expecting ')'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_or_gate_001/comb_or_gate_001_rep3.v:11:11: syntax error, unexpected and, expecting ')'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -1946,10 +1946,10 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:1:33: syntax error, unexpected ')'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:5:4: syntax error, unexpected always",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:5:52: syntax error, unexpected end",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:11:44: syntax error, unexpected end",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:1:33: syntax error, unexpected ')'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:5:4: syntax error, unexpected always",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:5:52: syntax error, unexpected end",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep1.v:11:44: syntax error, unexpected end",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -1965,8 +1965,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep2.v:2:22: syntax error, unexpected input",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep2.v:7:5: syntax error, unexpected always",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep2.v:2:22: syntax error, unexpected input",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep2.v:7:5: syntax error, unexpected always",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -1982,8 +1982,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep3.v:5:19: Can't find definition of task/function: 'unpack'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep3.v:7:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep3.v:5:19: Can't find definition of task/function: 'unpack'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_not_gate_001/comb_not_gate_001_rep3.v:7:22: Can't find definition of variable: 'clk'",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -1999,10 +1999,10 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:38:15: syntax error, unexpected ':', expecting ',' or ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:43:55: syntax error, unexpected IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:43:63: syntax error, unexpected or",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:38:15: syntax error, unexpected ':', expecting ',' or ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:43:55: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep1.v:43:63: syntax error, unexpected or",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -2031,7 +2031,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error-PROCASSWIRE: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep3.v:5:22: Procedural assignment to wire, perhaps intended var (IEEE 1800-2023 6.5): 'y'",
+      "%Error-PROCASSWIRE: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_xor_gate_001/comb_xor_gate_001_rep3.v:5:22: Procedural assignment to wire, perhaps intended var (IEEE 1800-2023 6.5): 'y'",
       "... For error description see https://verilator.org/warn/PROCASSWIRE?v=5.038",
       "%Error: Exiting due to 1 error(s)"
     ],
@@ -2048,8 +2048,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -2080,8 +2080,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_half_adder_001/comb_half_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -2097,8 +2097,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep1.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep1.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -2114,8 +2114,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep2.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep2.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -2131,8 +2131,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep3.v:5:21: Can't find definition of variable: 'a'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_full_adder_001/comb_full_adder_001_rep3.v:5:25: Can't find definition of variable: 'b'",
       "%Error: Exiting due to 2 error(s), 2 warning(s)"
     ],
     "simulation_passed": false,
@@ -2161,9 +2161,9 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:1:8: syntax error, unexpected for",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:1:60: syntax error, unexpected with",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:23:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:1:8: syntax error, unexpected for",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:1:60: syntax error, unexpected with",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_adder_2bit_001/comb_adder_2bit_001_rep2.v:23:33: syntax error, unexpected end, expecting IDENTIFIER-for-type",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -2193,8 +2193,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:24:12: syntax error, unexpected <=, expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:28:16: syntax error, unexpected '=', expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:24:12: syntax error, unexpected <=, expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep1.v:28:16: syntax error, unexpected '=', expecting '('",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -2210,10 +2210,10 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:9:16: Duplicate declaration of signal: 'sel'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:10:16: Duplicate declaration of signal: 'd0'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:11:16: Duplicate declaration of signal: 'd1'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:12:17: Duplicate declaration of signal: 'y'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:9:16: Duplicate declaration of signal: 'sel'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:10:16: Duplicate declaration of signal: 'd0'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:11:16: Duplicate declaration of signal: 'd1'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_mux_2to1_001/comb_mux_2to1_001_rep2.v:12:17: Duplicate declaration of signal: 'y'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -2242,9 +2242,9 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:13:9: syntax error, unexpected '[', expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:15:13: syntax error, unexpected '[', expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:17:13: syntax error, unexpected '[', expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:13:9: syntax error, unexpected '[', expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:15:13: syntax error, unexpected '[', expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep1.v:17:13: syntax error, unexpected '[', expecting '('",
       "%Error: Exiting due to 3 error(s)"
     ],
     "simulation_passed": false,
@@ -2260,8 +2260,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:17:1: `ifdef not terminated at EOF",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:3:6: syntax error, unexpected '|', expecting ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:17:1: `ifdef not terminated at EOF",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_comb_decoder_2to4_001/comb_decoder_2to4_001_rep2.v:3:6: syntax error, unexpected '|', expecting ';'",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -2329,8 +2329,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:18:5: syntax error, unexpected ':'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:25:5: syntax error, unexpected ':'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:18:5: syntax error, unexpected ':'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep1.v:25:5: syntax error, unexpected ':'",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -2346,7 +2346,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:4:10: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep2.v:4:10: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2362,7 +2362,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:10:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_t_flipflop_001/seq_t_flipflop_001_rep3.v:10:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2378,8 +2378,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:24:10: syntax error, unexpected '[', expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep1.v:24:10: syntax error, unexpected '[', expecting '('",
       "%Error: Exiting due to 2 error(s), 1 warning(s)"
     ],
     "simulation_passed": false,
@@ -2395,11 +2395,11 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:15:12: syntax error, unexpected IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:18:16: syntax error, unexpected IDENTIFIER-for-type, expecting assert or assume or cover or restrict",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:23:17: syntax error, unexpected <=, expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:25:16: syntax error, unexpected IDENTIFIER-for-type, expecting assert or assume or cover or restrict"
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:15:12: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:18:16: syntax error, unexpected IDENTIFIER-for-type, expecting assert or assume or cover or restrict",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:23:17: syntax error, unexpected <=, expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep2.v:25:16: syntax error, unexpected IDENTIFIER-for-type, expecting assert or assume or cover or restrict"
     ],
     "simulation_passed": false,
     "test_cases_passed": 0,
@@ -2414,8 +2414,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:1:12: syntax error, unexpected ',', expecting ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:1:26: syntax error, unexpected and",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:1:12: syntax error, unexpected ',', expecting ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/seq_shift_register_4bit_001_rep3.v:1:26: syntax error, unexpected and",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -2431,7 +2431,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:1:13: syntax error, unexpected for, expecting ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep1.v:1:13: syntax error, unexpected for, expecting ';'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2460,9 +2460,9 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:9:5: Define or directive not defined: '`output'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:9:13: syntax error, unexpected '['",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:17:19: syntax error, unexpected $end",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:9:5: Define or directive not defined: '`output'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:9:13: syntax error, unexpected '['",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_pipo_register_8bit_001/seq_pipo_register_8bit_001_rep3.v:17:19: syntax error, unexpected $end",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -2479,10 +2479,10 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep1.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -2498,10 +2498,10 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep2.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -2517,10 +2517,10 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:4:22: Can't find definition of variable: 'clk'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:5:13: Can't find definition of variable: 'rst'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:6:13: Can't find definition of variable: 'count'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_johnson_counter_4bit_001/seq_johnson_counter_4bit_001_rep3.v:7:18: Can't find definition of variable: 'en'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -2562,11 +2562,11 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:1:13: syntax error, unexpected for, expecting ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:35: syntax error, unexpected IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:59: Define or directive not defined: '`module'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:96: syntax error, unexpected output",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:118: syntax error, unexpected ')', expecting ',' or ';'"
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:1:13: syntax error, unexpected for, expecting ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:35: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:59: Define or directive not defined: '`module'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:96: syntax error, unexpected output",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_seq_counter_4bit_001/seq_counter_4bit_001_rep3.v:5:118: syntax error, unexpected ')', expecting ',' or ';'"
     ],
     "simulation_passed": false,
     "test_cases_passed": 0,
@@ -2581,9 +2581,9 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:1:141: syntax error, unexpected IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:5:1: syntax error, unexpected ')', expecting ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:1:141: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep1.v:5:1: syntax error, unexpected ')', expecting ';'",
       "%Error: Exiting due to 3 error(s)"
     ],
     "simulation_passed": false,
@@ -2599,9 +2599,9 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:6:17: syntax error, unexpected ',', expecting ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:21:11: syntax error, unexpected '=', expecting ')'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:30:1: syntax error, unexpected IDENTIFIER, expecting ',' or ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:6:17: syntax error, unexpected ',', expecting ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:21:11: syntax error, unexpected '=', expecting ')'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep2.v:30:1: syntax error, unexpected IDENTIFIER, expecting ',' or ';'",
       "%Error: Exiting due to 3 error(s)"
     ],
     "simulation_passed": false,
@@ -2617,7 +2617,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:3:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_sequence_detector_101_001/fsm_sequence_detector_101_001_rep3.v:3:1: syntax error, unexpected INTEGER NUMBER",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2633,10 +2633,10 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:16:19: Duplicate declaration of signal: 'ns_light'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:17:18: Duplicate declaration of signal: 'ew_light'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:5:5: Can't find typedef/interface: 'inputclk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:6:5: Can't find typedef/interface: 'inputreset'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:16:19: Duplicate declaration of signal: 'ns_light'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:17:18: Duplicate declaration of signal: 'ew_light'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:5:5: Can't find typedef/interface: 'inputclk'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep1.v:6:5: Can't find typedef/interface: 'inputreset'",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,
@@ -2652,11 +2652,11 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:120: Define or directive not defined: '`clk'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:130: Define or directive not defined: '`rs'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:154: Define or directive not defined: '`ns_light'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:174: Define or directive not defined: '`ew_light'"
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:120: Define or directive not defined: '`clk'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:130: Define or directive not defined: '`rs'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:154: Define or directive not defined: '`ns_light'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep2.v:1:174: Define or directive not defined: '`ew_light'"
     ],
     "simulation_passed": false,
     "test_cases_passed": 0,
@@ -2671,7 +2671,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:8:30: syntax error, unexpected $end, expecting '['",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_traffic_light_001/fsm_traffic_light_001_rep3.v:8:30: syntax error, unexpected $end, expecting '['",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2687,11 +2687,11 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:3:5: syntax error, unexpected import, expecting ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:9:13: Define or directive not defined: '`wdcnum'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:9:26: syntax error, unexpected '<', expecting ',' or ';'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:10:13: Define or directive not defined: '`wdcnum'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:10:26: syntax error, unexpected '<', expecting ',' or ';'"
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:3:5: syntax error, unexpected import, expecting ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:9:13: Define or directive not defined: '`wdcnum'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:9:26: syntax error, unexpected '<', expecting ',' or ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:10:13: Define or directive not defined: '`wdcnum'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep1.v:10:26: syntax error, unexpected '<', expecting ',' or ';'"
     ],
     "simulation_passed": false,
     "test_cases_passed": 0,
@@ -2706,8 +2706,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:1:29: syntax error, unexpected \"'\", expecting '['",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:1:48: Define or directive not defined: '`endmodule'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:1:29: syntax error, unexpected \"'\", expecting '['",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep2.v:1:48: Define or directive not defined: '`endmodule'",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -2723,7 +2723,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:1:1: syntax error, unexpected '$'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_fsm_turnstile_controller_001/fsm_turnstile_controller_001_rep3.v:1:1: syntax error, unexpected '$'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2739,8 +2739,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:12: Define or directive not defined: '`3'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:14: syntax error, unexpected ':', expecting IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:12: Define or directive not defined: '`3'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep1.v:2:14: syntax error, unexpected ':', expecting IDENTIFIER-for-type",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -2756,9 +2756,9 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:18:1: `ifdef not terminated at EOF",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:1:6: syntax error, unexpected IDENTIFIER-for-type",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:11:27: syntax error, unexpected $end",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:18:1: `ifdef not terminated at EOF",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:1:6: syntax error, unexpected IDENTIFIER-for-type",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/mixed_priority_encoder_4to2_001_rep2.v:11:27: syntax error, unexpected $end",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -2790,9 +2790,9 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:11:15: syntax error, unexpected input",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:16:23: syntax error, unexpected <=, expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:21:35: syntax error, unexpected IDENTIFIER, expecting ',' or ';'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:11:15: syntax error, unexpected input",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:16:23: syntax error, unexpected <=, expecting '('",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep1.v:21:35: syntax error, unexpected IDENTIFIER, expecting ',' or ';'",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -2809,8 +2809,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:8:1: syntax error, unexpected endmodule, expecting '['",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep2.v:8:1: syntax error, unexpected endmodule, expecting '['",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -2826,10 +2826,10 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:1:40: syntax error, unexpected ','",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:3:21: syntax error, unexpected ')'",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:8:25: syntax error, unexpected IDENTIFIER",
-      "%Error: /Users/angshumansmac/Desktop/Paper/results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:13:25: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:1:40: syntax error, unexpected ','",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:3:21: syntax error, unexpected ')'",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:8:25: syntax error, unexpected IDENTIFIER",
+      "%Error: results/phase2_benchmark/TinyLlama_1.1B_Small_mixed_simple_alu_4bit_001/mixed_simple_alu_4bit_001_rep3.v:13:25: syntax error, unexpected IDENTIFIER",
       "%Error: Exiting due to 4 error(s)"
     ],
     "simulation_passed": false,

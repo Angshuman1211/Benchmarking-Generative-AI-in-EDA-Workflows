@@ -6,8 +6,10 @@
 # Run as two jobs because serving mode is per-process: StarCoder2 is a base
 # model and must go through raw completion (bug #10), every other model through
 # its chat template.
-Q="/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative"
-R="/Users/angshumansmac/Desktop/Actual Projects/EDA/results"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+Q="$ROOT/Quantitative"
+R="$ROOT/results"
+export ROOT Q R
 S="$R/complex_status.log"
 T="dataset/tasks_complex.json"
 V="A0,A2,A4,A7"
@@ -38,7 +40,7 @@ env GEN_MAX_TOKENS=4096 GEN_TIMEOUT=900 BASE_MODEL_RAW=force \
 
 python3 -I /dev/stdin <<'PY' 2>&1 | tee -a "$S"
 import json, os, collections
-p = "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Complex_Results/runs.jsonl"
+p = os.environ["R"]+"/Complex_Results/runs.jsonl"
 if os.path.exists(p):
     rows = [json.loads(l) for l in open(p) if l.strip()]
     print(f"  >>> COMPLEX BENCHMARK: {len(rows)} runs")

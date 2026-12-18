@@ -1,5 +1,10 @@
 # Benchmark Test History
 
+> **Withdrawn.** The per-benchmark figures on this page were produced with the contaminated
+> prompt set described in the results correction at the top of the
+> [README](../README.md). They are superseded by the controlled ablation and the corrected
+> measurement, and must not be cited. This page is retained as a development record.
+
 This document documents all 11 benchmark tests (Benchmarks 1–10 and Benchmark 12; Benchmark 11 was a data-collection run not formally documented here), which files were used, and their key features.
 
 ## Core Files (Used in All Benchmarks)
@@ -249,5 +254,5 @@ This document documents all 11 benchmark tests (Benchmarks 1–10 and Benchmark 
 | 10 | 50 | 3 | 3 | 450 | Expanded dataset validation |
 | 12 | 50 | 3 | 3 | 450 | Phase 5 enhanced FSM/mixed prompts + micro-repair |
 
-**Total**: 1,610 benchmark runs across all experiments (Benchmarks 1–10 + 12)
+**Total**: 1,610 runs across Benchmarks 1–12, all withdrawn. The results the paper reports come from the 1,200-run controlled ablation and the 180-run corrected measurement.
 

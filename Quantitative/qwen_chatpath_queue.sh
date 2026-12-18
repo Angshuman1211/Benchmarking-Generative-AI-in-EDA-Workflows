@@ -9,8 +9,10 @@
 # tinyllama went through the chat path, making the qwen column non-comparable.
 # Guard fixed in master_queue.sh; this re-runs qwen the way it should have been.
 # The raw-serve results are KEPT: raw vs chat for one model is itself a result.
-Q="/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative"
-R="/Users/angshumansmac/Desktop/Actual Projects/EDA/results"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+Q="$ROOT/Quantitative"
+R="$ROOT/results"
+export ROOT Q R
 S="$R/master_status.log"
 QW="Qwen2.5-Coder-14B"; QTAG="qwen2.5-coder:14b"
 cd "$Q" || exit 1
@@ -28,8 +30,8 @@ env EXTRA_MODELS="$QW=$QTAG" \
 
 python3 -I /dev/stdin <<'PY' 2>&1 | tee -a "$S"
 import json,os
-base="/Users/angshumansmac/Desktop/Actual Projects/EDA/results"
-D=json.load(open("/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative/dataset/tasks.json"))
+base=os.environ["R"]
+D=json.load(open(os.environ["Q"]+"/dataset/tasks.json"))
 TK=D["tasks"] if isinstance(D,dict) else D
 cat={t["task_id"]:t["category"] for t in TK}
 for lbl,p in (("raw ",f"{base}/Ablation_Qwen14B/runs.jsonl"),

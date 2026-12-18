@@ -2,8 +2,10 @@
 # Scale-cliff experiment (2026-12-12): does a 14B code-specialised model produce
 # working stateful RTL where the 1-8B set produced none (0/312, 95% UB 0.96%)?
 # Waits for the improvement-experiment queue, then runs all 50 tasks.
-Q="/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative"
-R="/Users/angshumansmac/Desktop/Actual Projects/EDA/results"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+Q="$ROOT/Quantitative"
+R="$ROOT/results"
+export ROOT Q R
 S="$R/qwen_status.log"
 M="Qwen2.5-Coder-14B"
 TAG="qwen2.5-coder:14b"
@@ -44,11 +46,11 @@ python3 -I run_ablation.py --out "$R/Ablation_Qwen14B" \
 
 python3 -I - <<'PY' 2>&1 | tee -a "$S"
 import json,os,collections
-p=os.path.expanduser("/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Ablation_Qwen14B/runs.jsonl")
+p=os.path.expanduser(os.environ["R"]+"/Ablation_Qwen14B/runs.jsonl")
 if os.path.exists(p):
     rows=[json.loads(l) for l in open(p) if l.strip()]
     import re
-    D=json.load(open("/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative/dataset/tasks.json"))
+    D=json.load(open(os.environ["Q"]+"/dataset/tasks.json"))
     TK=D["tasks"] if isinstance(D,dict) else D
     cat={t["task_id"]:t["category"] for t in TK}
     for v in ("A2","A4"):

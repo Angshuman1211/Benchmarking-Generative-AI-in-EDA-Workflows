@@ -40,9 +40,9 @@ def containment(reference, prompt, n=4):
     return 100.0 * len(ref & ngrams(tokens(prompt), n)) / len(ref)
 
 def load_prompt_builder(path, alias):
-    # An explicit SourceFileLoader is required because the pre-fix builder is
-    # kept as run_phase2.py.bak_preaudit_20261211; spec_from_file_location
-    # returns None for any suffix Python does not recognise as source.
+    # An explicit SourceFileLoader is used so the builder can be loaded from any
+    # path under an arbitrary module alias, which lets the pre-correction and the
+    # current builder coexist in one process.
     sys.path.insert(0, HERE)
     loader = importlib.machinery.SourceFileLoader(alias, path)
     spec = importlib.util.spec_from_loader(alias, loader)
@@ -74,8 +74,13 @@ def report(label, builder, tasks):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--old", help="path to the pre-fix run_phase2.py, to show the contrast")
+    ap.add_argument("--old", default=os.path.join(HERE, "legacy", "run_phase2_precorrection.py"),
+                    help="pre-correction prompt builder, used for the BEFORE contrast "
+                         "(default: legacy/run_phase2_precorrection.py)")
     args = ap.parse_args()
+    if args.old and not os.path.exists(args.old):
+        print("note: %s not found, reporting AFTER only" % args.old, file=sys.stderr)
+        args.old = None
     tasks = json.load(open(os.path.join(DATASET, "tasks.json")))
     if args.old:
         report("BEFORE  (name-keyed few-shot example)",

@@ -1007,7 +1007,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_001/rep1/attempt_1/fsm_traffic_light_001.v:60:1: syntax error, unexpected endmodule",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_001/rep1/attempt_1/fsm_traffic_light_001.v:60:1: syntax error, unexpected endmodule",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -1033,7 +1033,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_001/rep2/attempt_1/fsm_traffic_light_001.v:60:1: syntax error, unexpected endmodule",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_001/rep2/attempt_1/fsm_traffic_light_001.v:60:1: syntax error, unexpected endmodule",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -1059,7 +1059,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_001/rep3/attempt_1/fsm_traffic_light_001.v:60:1: syntax error, unexpected endmodule",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_001/rep3/attempt_1/fsm_traffic_light_001.v:60:1: syntax error, unexpected endmodule",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -1157,7 +1157,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/rep1/attempt_2/mixed_priority_encoder_4to2_001.v:18:9: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/rep1/attempt_2/mixed_priority_encoder_4to2_001.v:18:9: syntax error, unexpected end, expecting IDENTIFIER-for-type",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -1183,7 +1183,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/rep2/attempt_2/mixed_priority_encoder_4to2_001.v:18:9: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/rep2/attempt_2/mixed_priority_encoder_4to2_001.v:18:9: syntax error, unexpected end, expecting IDENTIFIER-for-type",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -1209,7 +1209,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/rep3/attempt_2/mixed_priority_encoder_4to2_001.v:18:9: syntax error, unexpected end, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_001/rep3/attempt_2/mixed_priority_encoder_4to2_001.v:18:9: syntax error, unexpected end, expecting IDENTIFIER-for-type",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -2111,7 +2111,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_comb_decoder_2to4_003/rep1/attempt_1/comb_decoder_2to4_003.v:4:25: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_comb_decoder_2to4_003/rep1/attempt_1/comb_decoder_2to4_003.v:4:25: syntax error, unexpected case, expecting IDENTIFIER-for-type",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2136,7 +2136,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_comb_decoder_2to4_003/rep2/attempt_1/comb_decoder_2to4_003.v:4:25: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_comb_decoder_2to4_003/rep2/attempt_1/comb_decoder_2to4_003.v:4:25: syntax error, unexpected case, expecting IDENTIFIER-for-type",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2161,7 +2161,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_comb_decoder_2to4_003/rep3/attempt_1/comb_decoder_2to4_003.v:4:25: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_comb_decoder_2to4_003/rep3/attempt_1/comb_decoder_2to4_003.v:4:25: syntax error, unexpected case, expecting IDENTIFIER-for-type",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -2834,7 +2834,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_002/rep1/attempt_1/fsm_traffic_light_002.v:65:1: syntax error, unexpected endmodule, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_002/rep1/attempt_1/fsm_traffic_light_002.v:65:1: syntax error, unexpected endmodule, expecting ';'",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -2860,7 +2860,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_002/rep2/attempt_1/fsm_traffic_light_002.v:65:1: syntax error, unexpected endmodule, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_002/rep2/attempt_1/fsm_traffic_light_002.v:65:1: syntax error, unexpected endmodule, expecting ';'",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -2886,7 +2886,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_002/rep3/attempt_1/fsm_traffic_light_002.v:65:1: syntax error, unexpected endmodule, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_fsm_traffic_light_002/rep3/attempt_1/fsm_traffic_light_002.v:65:1: syntax error, unexpected endmodule, expecting ';'",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -3128,8 +3128,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep1/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: Expecting expression to be constant, but variable isn't const: 'req'",
-      "%Error: Internal Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep1/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: ../V3Ast.h:2661: AstNode is not of expected type, but instead has type 'VARREF'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep1/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: Expecting expression to be constant, but variable isn't const: 'req'",
+      "%Error: Internal Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep1/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: ../V3Ast.h:2661: AstNode is not of expected type, but instead has type 'VARREF'",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
     "simulation_passed": false,
@@ -3152,8 +3152,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep2/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: Expecting expression to be constant, but variable isn't const: 'req'",
-      "%Error: Internal Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep2/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: ../V3Ast.h:2661: AstNode is not of expected type, but instead has type 'VARREF'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep2/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: Expecting expression to be constant, but variable isn't const: 'req'",
+      "%Error: Internal Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep2/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: ../V3Ast.h:2661: AstNode is not of expected type, but instead has type 'VARREF'",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
     "simulation_passed": false,
@@ -3176,8 +3176,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep3/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: Expecting expression to be constant, but variable isn't const: 'req'",
-      "%Error: Internal Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep3/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: ../V3Ast.h:2661: AstNode is not of expected type, but instead has type 'VARREF'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep3/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: Expecting expression to be constant, but variable isn't const: 'req'",
+      "%Error: Internal Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_priority_encoder_4to2_003/rep3/attempt_1/mixed_priority_encoder_4to2_003.v:8:11: ../V3Ast.h:2661: AstNode is not of expected type, but instead has type 'VARREF'",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
     "simulation_passed": false,
@@ -3200,7 +3200,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep1/attempt_1/mixed_simple_alu_4bit_002.v:4:21: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep1/attempt_1/mixed_simple_alu_4bit_002.v:4:21: syntax error, unexpected case, expecting IDENTIFIER-for-type",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3225,7 +3225,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep2/attempt_1/mixed_simple_alu_4bit_002.v:4:21: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep2/attempt_1/mixed_simple_alu_4bit_002.v:4:21: syntax error, unexpected case, expecting IDENTIFIER-for-type",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3250,7 +3250,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep3/attempt_1/mixed_simple_alu_4bit_002.v:4:21: syntax error, unexpected case, expecting IDENTIFIER-for-type",
+      "%Error: results/Benchmark_12_Results_v2_fixed/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep3/attempt_1/mixed_simple_alu_4bit_002.v:4:21: syntax error, unexpected case, expecting IDENTIFIER-for-type",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3275,7 +3275,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_001/rep1/attempt_3/comb_and_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_001/rep1/attempt_3/comb_and_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3300,7 +3300,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_001/rep2/attempt_3/comb_and_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_001/rep2/attempt_3/comb_and_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3325,7 +3325,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_001/rep3/attempt_3/comb_and_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_001/rep3/attempt_3/comb_and_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3350,7 +3350,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_001/rep1/attempt_3/comb_or_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_001/rep1/attempt_3/comb_or_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3375,7 +3375,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_001/rep2/attempt_3/comb_or_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_001/rep2/attempt_3/comb_or_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3400,7 +3400,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_001/rep3/attempt_3/comb_or_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_001/rep3/attempt_3/comb_or_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3425,7 +3425,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_001/rep1/attempt_2/comb_not_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_001/rep1/attempt_2/comb_not_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3450,7 +3450,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_001/rep2/attempt_2/comb_not_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_001/rep2/attempt_2/comb_not_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3475,7 +3475,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_001/rep3/attempt_2/comb_not_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_001/rep3/attempt_2/comb_not_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3500,7 +3500,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_001/rep1/attempt_3/comb_xor_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_001/rep1/attempt_3/comb_xor_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3525,7 +3525,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_001/rep2/attempt_3/comb_xor_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_001/rep2/attempt_3/comb_xor_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3550,7 +3550,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_001/rep3/attempt_3/comb_xor_gate_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_001/rep3/attempt_3/comb_xor_gate_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3575,7 +3575,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_001/rep1/attempt_3/comb_half_adder_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_001/rep1/attempt_3/comb_half_adder_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3600,7 +3600,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_001/rep2/attempt_3/comb_half_adder_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_001/rep2/attempt_3/comb_half_adder_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3625,7 +3625,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_001/rep3/attempt_3/comb_half_adder_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_001/rep3/attempt_3/comb_half_adder_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3650,8 +3650,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep1/attempt_1/comb_full_adder_001.v:1:18: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep1/attempt_1/comb_full_adder_001.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep1/attempt_1/comb_full_adder_001.v:1:18: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep1/attempt_1/comb_full_adder_001.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -3679,8 +3679,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep2/attempt_1/comb_full_adder_001.v:1:18: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep2/attempt_1/comb_full_adder_001.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep2/attempt_1/comb_full_adder_001.v:1:18: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep2/attempt_1/comb_full_adder_001.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -3708,8 +3708,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep3/attempt_1/comb_full_adder_001.v:1:18: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep3/attempt_1/comb_full_adder_001.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep3/attempt_1/comb_full_adder_001.v:1:18: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_001/rep3/attempt_1/comb_full_adder_001.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -3737,7 +3737,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_001/rep1/attempt_3/comb_adder_2bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_001/rep1/attempt_3/comb_adder_2bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3762,7 +3762,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_001/rep2/attempt_3/comb_adder_2bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_001/rep2/attempt_3/comb_adder_2bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3787,7 +3787,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_001/rep3/attempt_3/comb_adder_2bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_001/rep3/attempt_3/comb_adder_2bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3812,7 +3812,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_001/rep1/attempt_3/comb_mux_2to1_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_001/rep1/attempt_3/comb_mux_2to1_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3837,7 +3837,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_001/rep2/attempt_3/comb_mux_2to1_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_001/rep2/attempt_3/comb_mux_2to1_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3862,7 +3862,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_001/rep3/attempt_3/comb_mux_2to1_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_001/rep3/attempt_3/comb_mux_2to1_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3887,7 +3887,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_001/rep1/attempt_3/comb_decoder_2to4_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_001/rep1/attempt_3/comb_decoder_2to4_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3912,7 +3912,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_001/rep2/attempt_3/comb_decoder_2to4_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_001/rep2/attempt_3/comb_decoder_2to4_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3937,7 +3937,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_001/rep3/attempt_3/comb_decoder_2to4_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_001/rep3/attempt_3/comb_decoder_2to4_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3962,7 +3962,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_001/rep1/attempt_3/seq_dff_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_001/rep1/attempt_3/seq_dff_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -3987,7 +3987,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_001/rep2/attempt_3/seq_dff_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_001/rep2/attempt_3/seq_dff_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4012,7 +4012,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_001/rep3/attempt_3/seq_dff_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_001/rep3/attempt_3/seq_dff_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4037,7 +4037,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_001/rep1/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_001/rep1/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4062,7 +4062,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_001/rep2/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_001/rep2/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4087,7 +4087,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_001/rep3/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_001/rep3/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4112,7 +4112,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_001/rep1/attempt_2/seq_shift_register_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_001/rep1/attempt_2/seq_shift_register_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4137,7 +4137,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_001/rep2/attempt_2/seq_shift_register_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_001/rep2/attempt_2/seq_shift_register_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4162,7 +4162,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_001/rep3/attempt_2/seq_shift_register_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_001/rep3/attempt_2/seq_shift_register_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4187,7 +4187,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/rep1/attempt_3/seq_pipo_register_8bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/rep1/attempt_3/seq_pipo_register_8bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4212,7 +4212,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/rep2/attempt_3/seq_pipo_register_8bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/rep2/attempt_3/seq_pipo_register_8bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4237,7 +4237,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/rep3/attempt_3/seq_pipo_register_8bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_001/rep3/attempt_3/seq_pipo_register_8bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4262,7 +4262,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/rep1/attempt_2/seq_johnson_counter_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/rep1/attempt_2/seq_johnson_counter_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4287,7 +4287,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/rep2/attempt_2/seq_johnson_counter_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/rep2/attempt_2/seq_johnson_counter_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4312,7 +4312,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/rep3/attempt_2/seq_johnson_counter_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_001/rep3/attempt_2/seq_johnson_counter_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4337,7 +4337,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_001/rep1/attempt_2/seq_counter_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_001/rep1/attempt_2/seq_counter_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4362,7 +4362,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_001/rep2/attempt_2/seq_counter_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_001/rep2/attempt_2/seq_counter_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4387,7 +4387,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_001/rep3/attempt_2/seq_counter_4bit_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_001/rep3/attempt_2/seq_counter_4bit_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4412,7 +4412,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/rep1/attempt_2/fsm_sequence_detector_101_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/rep1/attempt_2/fsm_sequence_detector_101_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4437,7 +4437,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/rep2/attempt_2/fsm_sequence_detector_101_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/rep2/attempt_2/fsm_sequence_detector_101_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4462,7 +4462,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/rep3/attempt_2/fsm_sequence_detector_101_001.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_001/rep3/attempt_2/fsm_sequence_detector_101_001.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4487,8 +4487,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep1/attempt_1/fsm_traffic_light_001.v:1:21: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep1/attempt_1/fsm_traffic_light_001.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep1/attempt_1/fsm_traffic_light_001.v:1:21: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep1/attempt_1/fsm_traffic_light_001.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4516,8 +4516,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep2/attempt_1/fsm_traffic_light_001.v:1:21: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep2/attempt_1/fsm_traffic_light_001.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep2/attempt_1/fsm_traffic_light_001.v:1:21: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep2/attempt_1/fsm_traffic_light_001.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4545,8 +4545,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep3/attempt_1/fsm_traffic_light_001.v:1:21: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep3/attempt_1/fsm_traffic_light_001.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep3/attempt_1/fsm_traffic_light_001.v:1:21: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_001/rep3/attempt_1/fsm_traffic_light_001.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4574,8 +4574,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep1/attempt_1/fsm_turnstile_controller_001.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep1/attempt_1/fsm_turnstile_controller_001.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep1/attempt_1/fsm_turnstile_controller_001.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep1/attempt_1/fsm_turnstile_controller_001.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4603,8 +4603,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep2/attempt_1/fsm_turnstile_controller_001.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep2/attempt_1/fsm_turnstile_controller_001.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep2/attempt_1/fsm_turnstile_controller_001.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep2/attempt_1/fsm_turnstile_controller_001.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4632,8 +4632,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep3/attempt_1/fsm_turnstile_controller_001.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep3/attempt_1/fsm_turnstile_controller_001.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep3/attempt_1/fsm_turnstile_controller_001.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_001/rep3/attempt_1/fsm_turnstile_controller_001.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4661,8 +4661,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:1:29: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:1:38: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:1:29: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:1:38: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4690,8 +4690,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:1:29: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:1:38: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:1:29: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:1:38: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4719,8 +4719,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:1:29: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:1:38: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:1:29: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:1:38: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4748,8 +4748,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep1/attempt_1/mixed_simple_alu_4bit_001.v:1:23: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep1/attempt_1/mixed_simple_alu_4bit_001.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep1/attempt_1/mixed_simple_alu_4bit_001.v:1:23: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep1/attempt_1/mixed_simple_alu_4bit_001.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4777,8 +4777,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep2/attempt_1/mixed_simple_alu_4bit_001.v:1:23: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep2/attempt_1/mixed_simple_alu_4bit_001.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep2/attempt_1/mixed_simple_alu_4bit_001.v:1:23: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep2/attempt_1/mixed_simple_alu_4bit_001.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4806,8 +4806,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep3/attempt_1/mixed_simple_alu_4bit_001.v:1:23: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep3/attempt_1/mixed_simple_alu_4bit_001.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep3/attempt_1/mixed_simple_alu_4bit_001.v:1:23: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_001/rep3/attempt_1/mixed_simple_alu_4bit_001.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -4835,7 +4835,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_002/rep1/attempt_3/comb_and_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_002/rep1/attempt_3/comb_and_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4860,7 +4860,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_002/rep2/attempt_3/comb_and_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_002/rep2/attempt_3/comb_and_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4885,7 +4885,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_002/rep3/attempt_3/comb_and_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_002/rep3/attempt_3/comb_and_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4910,7 +4910,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_002/rep1/attempt_3/comb_or_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_002/rep1/attempt_3/comb_or_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4935,7 +4935,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_002/rep2/attempt_3/comb_or_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_002/rep2/attempt_3/comb_or_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4960,7 +4960,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_002/rep3/attempt_3/comb_or_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_002/rep3/attempt_3/comb_or_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -4985,7 +4985,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_002/rep1/attempt_3/comb_not_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_002/rep1/attempt_3/comb_not_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5010,7 +5010,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_002/rep2/attempt_3/comb_not_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_002/rep2/attempt_3/comb_not_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5035,7 +5035,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_002/rep3/attempt_3/comb_not_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_not_gate_002/rep3/attempt_3/comb_not_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5060,7 +5060,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_002/rep1/attempt_3/comb_xor_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_002/rep1/attempt_3/comb_xor_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5085,7 +5085,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_002/rep2/attempt_3/comb_xor_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_002/rep2/attempt_3/comb_xor_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5110,7 +5110,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_002/rep3/attempt_3/comb_xor_gate_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_xor_gate_002/rep3/attempt_3/comb_xor_gate_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5135,7 +5135,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_002/rep1/attempt_3/comb_half_adder_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_002/rep1/attempt_3/comb_half_adder_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5160,7 +5160,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_002/rep2/attempt_3/comb_half_adder_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_002/rep2/attempt_3/comb_half_adder_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5185,7 +5185,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_002/rep3/attempt_3/comb_half_adder_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_half_adder_002/rep3/attempt_3/comb_half_adder_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5210,8 +5210,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep1/attempt_1/comb_full_adder_002.v:1:18: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep1/attempt_1/comb_full_adder_002.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep1/attempt_1/comb_full_adder_002.v:1:18: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep1/attempt_1/comb_full_adder_002.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -5239,8 +5239,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep2/attempt_1/comb_full_adder_002.v:1:18: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep2/attempt_1/comb_full_adder_002.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep2/attempt_1/comb_full_adder_002.v:1:18: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep2/attempt_1/comb_full_adder_002.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -5268,8 +5268,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep3/attempt_1/comb_full_adder_002.v:1:18: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep3/attempt_1/comb_full_adder_002.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep3/attempt_1/comb_full_adder_002.v:1:18: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_full_adder_002/rep3/attempt_1/comb_full_adder_002.v:1:27: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -5297,7 +5297,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_002/rep1/attempt_2/comb_adder_2bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_002/rep1/attempt_2/comb_adder_2bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5322,7 +5322,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_002/rep2/attempt_2/comb_adder_2bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_002/rep2/attempt_2/comb_adder_2bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5347,7 +5347,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_002/rep3/attempt_2/comb_adder_2bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_002/rep3/attempt_2/comb_adder_2bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5372,7 +5372,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_002/rep1/attempt_3/comb_mux_2to1_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_002/rep1/attempt_3/comb_mux_2to1_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5397,7 +5397,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_002/rep2/attempt_3/comb_mux_2to1_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_002/rep2/attempt_3/comb_mux_2to1_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5422,7 +5422,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_002/rep3/attempt_3/comb_mux_2to1_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_002/rep3/attempt_3/comb_mux_2to1_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5447,7 +5447,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_002/rep1/attempt_3/comb_decoder_2to4_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_002/rep1/attempt_3/comb_decoder_2to4_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5472,7 +5472,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_002/rep2/attempt_3/comb_decoder_2to4_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_002/rep2/attempt_3/comb_decoder_2to4_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5497,7 +5497,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_002/rep3/attempt_3/comb_decoder_2to4_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_002/rep3/attempt_3/comb_decoder_2to4_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5522,7 +5522,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_003/rep1/attempt_3/comb_and_gate_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_003/rep1/attempt_3/comb_and_gate_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5547,7 +5547,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_003/rep2/attempt_3/comb_and_gate_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_003/rep2/attempt_3/comb_and_gate_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5572,7 +5572,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_003/rep3/attempt_3/comb_and_gate_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_and_gate_003/rep3/attempt_3/comb_and_gate_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5597,7 +5597,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_003/rep1/attempt_3/comb_or_gate_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_003/rep1/attempt_3/comb_or_gate_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5622,7 +5622,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_003/rep2/attempt_3/comb_or_gate_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_003/rep2/attempt_3/comb_or_gate_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5647,7 +5647,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_003/rep3/attempt_3/comb_or_gate_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_or_gate_003/rep3/attempt_3/comb_or_gate_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5672,7 +5672,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_003/rep1/attempt_3/comb_mux_2to1_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_003/rep1/attempt_3/comb_mux_2to1_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5697,7 +5697,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_003/rep2/attempt_3/comb_mux_2to1_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_003/rep2/attempt_3/comb_mux_2to1_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5722,7 +5722,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_003/rep3/attempt_3/comb_mux_2to1_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_mux_2to1_003/rep3/attempt_3/comb_mux_2to1_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5747,7 +5747,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_003/rep1/attempt_3/comb_adder_2bit_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_003/rep1/attempt_3/comb_adder_2bit_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5772,7 +5772,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_003/rep2/attempt_3/comb_adder_2bit_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_003/rep2/attempt_3/comb_adder_2bit_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5797,7 +5797,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_003/rep3/attempt_3/comb_adder_2bit_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_adder_2bit_003/rep3/attempt_3/comb_adder_2bit_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5822,7 +5822,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_003/rep1/attempt_3/comb_decoder_2to4_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_003/rep1/attempt_3/comb_decoder_2to4_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5847,7 +5847,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_003/rep2/attempt_3/comb_decoder_2to4_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_003/rep2/attempt_3/comb_decoder_2to4_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5872,7 +5872,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_003/rep3/attempt_3/comb_decoder_2to4_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_comb_decoder_2to4_003/rep3/attempt_3/comb_decoder_2to4_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5897,7 +5897,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_002/rep1/attempt_3/seq_dff_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_002/rep1/attempt_3/seq_dff_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5922,7 +5922,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_002/rep2/attempt_3/seq_dff_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_002/rep2/attempt_3/seq_dff_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5947,7 +5947,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_002/rep3/attempt_3/seq_dff_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_002/rep3/attempt_3/seq_dff_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5972,7 +5972,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_002/rep1/attempt_3/seq_t_flipflop_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_002/rep1/attempt_3/seq_t_flipflop_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -5997,7 +5997,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_002/rep2/attempt_3/seq_t_flipflop_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_002/rep2/attempt_3/seq_t_flipflop_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6022,7 +6022,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_002/rep3/attempt_3/seq_t_flipflop_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_t_flipflop_002/rep3/attempt_3/seq_t_flipflop_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6047,7 +6047,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_002/rep1/attempt_2/seq_shift_register_4bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_002/rep1/attempt_2/seq_shift_register_4bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6072,7 +6072,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_002/rep2/attempt_2/seq_shift_register_4bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_002/rep2/attempt_2/seq_shift_register_4bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6097,7 +6097,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_002/rep3/attempt_2/seq_shift_register_4bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_shift_register_4bit_002/rep3/attempt_2/seq_shift_register_4bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6122,7 +6122,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6147,7 +6147,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6172,7 +6172,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6197,8 +6197,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep1/attempt_1/seq_johnson_counter_4bit_002.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep1/attempt_1/seq_johnson_counter_4bit_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep1/attempt_1/seq_johnson_counter_4bit_002.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep1/attempt_1/seq_johnson_counter_4bit_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6226,8 +6226,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep2/attempt_1/seq_johnson_counter_4bit_002.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep2/attempt_1/seq_johnson_counter_4bit_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep2/attempt_1/seq_johnson_counter_4bit_002.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep2/attempt_1/seq_johnson_counter_4bit_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6255,8 +6255,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep3/attempt_1/seq_johnson_counter_4bit_002.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep3/attempt_1/seq_johnson_counter_4bit_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep3/attempt_1/seq_johnson_counter_4bit_002.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_johnson_counter_4bit_002/rep3/attempt_1/seq_johnson_counter_4bit_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6284,7 +6284,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_002/rep1/attempt_2/seq_counter_4bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_002/rep1/attempt_2/seq_counter_4bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6309,7 +6309,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_002/rep2/attempt_2/seq_counter_4bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_002/rep2/attempt_2/seq_counter_4bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6334,7 +6334,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_002/rep3/attempt_2/seq_counter_4bit_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_002/rep3/attempt_2/seq_counter_4bit_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6359,7 +6359,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_003/rep1/attempt_2/seq_counter_4bit_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_003/rep1/attempt_2/seq_counter_4bit_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6384,7 +6384,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_003/rep2/attempt_2/seq_counter_4bit_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_003/rep2/attempt_2/seq_counter_4bit_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6409,7 +6409,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_003/rep3/attempt_2/seq_counter_4bit_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_counter_4bit_003/rep3/attempt_2/seq_counter_4bit_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6434,7 +6434,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_003/rep1/attempt_3/seq_dff_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_003/rep1/attempt_3/seq_dff_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6459,7 +6459,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_003/rep2/attempt_3/seq_dff_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_003/rep2/attempt_3/seq_dff_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6484,7 +6484,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_003/rep3/attempt_3/seq_dff_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_seq_dff_003/rep3/attempt_3/seq_dff_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6509,7 +6509,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_002/rep1/attempt_2/fsm_sequence_detector_101_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_002/rep1/attempt_2/fsm_sequence_detector_101_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6534,7 +6534,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_002/rep2/attempt_2/fsm_sequence_detector_101_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_002/rep2/attempt_2/fsm_sequence_detector_101_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6559,7 +6559,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_002/rep3/attempt_2/fsm_sequence_detector_101_002.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_002/rep3/attempt_2/fsm_sequence_detector_101_002.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6584,7 +6584,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_003/rep1/attempt_2/fsm_sequence_detector_101_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_003/rep1/attempt_2/fsm_sequence_detector_101_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6609,7 +6609,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_003/rep2/attempt_2/fsm_sequence_detector_101_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_003/rep2/attempt_2/fsm_sequence_detector_101_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6634,7 +6634,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_003/rep3/attempt_2/fsm_sequence_detector_101_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_sequence_detector_101_003/rep3/attempt_2/fsm_sequence_detector_101_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -6659,8 +6659,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep1/attempt_1/fsm_traffic_light_002.v:1:21: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep1/attempt_1/fsm_traffic_light_002.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep1/attempt_1/fsm_traffic_light_002.v:1:21: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep1/attempt_1/fsm_traffic_light_002.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6688,8 +6688,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep2/attempt_1/fsm_traffic_light_002.v:1:21: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep2/attempt_1/fsm_traffic_light_002.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep2/attempt_1/fsm_traffic_light_002.v:1:21: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep2/attempt_1/fsm_traffic_light_002.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6717,8 +6717,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep3/attempt_1/fsm_traffic_light_002.v:1:21: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep3/attempt_1/fsm_traffic_light_002.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep3/attempt_1/fsm_traffic_light_002.v:1:21: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_traffic_light_002/rep3/attempt_1/fsm_traffic_light_002.v:1:30: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6746,8 +6746,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep1/attempt_1/fsm_turnstile_controller_002.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep1/attempt_1/fsm_turnstile_controller_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep1/attempt_1/fsm_turnstile_controller_002.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep1/attempt_1/fsm_turnstile_controller_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6775,8 +6775,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep2/attempt_1/fsm_turnstile_controller_002.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep2/attempt_1/fsm_turnstile_controller_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep2/attempt_1/fsm_turnstile_controller_002.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep2/attempt_1/fsm_turnstile_controller_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6804,8 +6804,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep3/attempt_1/fsm_turnstile_controller_002.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep3/attempt_1/fsm_turnstile_controller_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep3/attempt_1/fsm_turnstile_controller_002.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_002/rep3/attempt_1/fsm_turnstile_controller_002.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6833,8 +6833,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep1/attempt_1/fsm_turnstile_controller_003.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep1/attempt_1/fsm_turnstile_controller_003.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep1/attempt_1/fsm_turnstile_controller_003.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep1/attempt_1/fsm_turnstile_controller_003.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6862,8 +6862,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep2/attempt_1/fsm_turnstile_controller_003.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep2/attempt_1/fsm_turnstile_controller_003.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep2/attempt_1/fsm_turnstile_controller_003.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep2/attempt_1/fsm_turnstile_controller_003.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6891,8 +6891,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep3/attempt_1/fsm_turnstile_controller_003.v:1:28: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep3/attempt_1/fsm_turnstile_controller_003.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep3/attempt_1/fsm_turnstile_controller_003.v:1:28: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep3/attempt_1/fsm_turnstile_controller_003.v:1:37: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -6986,7 +6986,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_003/rep1/attempt_2/mixed_priority_encoder_4to2_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_003/rep1/attempt_2/mixed_priority_encoder_4to2_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7011,7 +7011,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_003/rep2/attempt_2/mixed_priority_encoder_4to2_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_003/rep2/attempt_2/mixed_priority_encoder_4to2_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7036,7 +7036,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_003/rep3/attempt_2/mixed_priority_encoder_4to2_003.v:1:1: syntax error, unexpected --",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_priority_encoder_4to2_003/rep3/attempt_2/mixed_priority_encoder_4to2_003.v:1:1: syntax error, unexpected --",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7061,8 +7061,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep1/attempt_2/mixed_simple_alu_4bit_002.v:1:23: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep1/attempt_2/mixed_simple_alu_4bit_002.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep1/attempt_2/mixed_simple_alu_4bit_002.v:1:23: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep1/attempt_2/mixed_simple_alu_4bit_002.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -7090,8 +7090,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep2/attempt_2/mixed_simple_alu_4bit_002.v:1:23: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep2/attempt_2/mixed_simple_alu_4bit_002.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep2/attempt_2/mixed_simple_alu_4bit_002.v:1:23: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep2/attempt_2/mixed_simple_alu_4bit_002.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -7119,8 +7119,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep3/attempt_2/mixed_simple_alu_4bit_002.v:1:23: syntax error, unexpected '.', expecting ';'",
-      "%Error-UNSUPPORTED: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep3/attempt_2/mixed_simple_alu_4bit_002.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep3/attempt_2/mixed_simple_alu_4bit_002.v:1:23: syntax error, unexpected '.', expecting ';'",
+      "%Error-UNSUPPORTED: results/Benchmark_12_Results_v2_fixed/StarCoder2_7B_Medium_mixed_simple_alu_4bit_002/rep3/attempt_2/mixed_simple_alu_4bit_002.v:1:32: Unsupported: Verilog 2001-config lib.map reserved word not implemented: 'include'",
       "... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.038",
       "%Error: Exiting due to 2 error(s)"
     ],
@@ -7148,8 +7148,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep1/attempt_2/comb_and_gate_001.v:2:59: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep1/attempt_2/comb_and_gate_001.v:2:1: syntax error, unexpected INTEGER NUMBER, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep1/attempt_2/comb_and_gate_001.v:2:59: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep1/attempt_2/comb_and_gate_001.v:2:1: syntax error, unexpected INTEGER NUMBER, expecting ';'",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -7174,8 +7174,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep2/attempt_2/comb_and_gate_001.v:2:59: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep2/attempt_2/comb_and_gate_001.v:2:1: syntax error, unexpected INTEGER NUMBER, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep2/attempt_2/comb_and_gate_001.v:2:59: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep2/attempt_2/comb_and_gate_001.v:2:1: syntax error, unexpected INTEGER NUMBER, expecting ';'",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -7200,8 +7200,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep3/attempt_2/comb_and_gate_001.v:2:59: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep3/attempt_2/comb_and_gate_001.v:2:1: syntax error, unexpected INTEGER NUMBER, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep3/attempt_2/comb_and_gate_001.v:2:59: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_and_gate_001/rep3/attempt_2/comb_and_gate_001.v:2:1: syntax error, unexpected INTEGER NUMBER, expecting ';'",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -7424,7 +7424,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_half_adder_001/rep1/attempt_1/comb_half_adder_001.v:1:19: syntax error, unexpected IDENTIFIER-for-type, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_half_adder_001/rep1/attempt_1/comb_half_adder_001.v:1:19: syntax error, unexpected IDENTIFIER-for-type, expecting ';'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7449,7 +7449,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_half_adder_001/rep2/attempt_1/comb_half_adder_001.v:1:19: syntax error, unexpected IDENTIFIER-for-type, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_half_adder_001/rep2/attempt_1/comb_half_adder_001.v:1:19: syntax error, unexpected IDENTIFIER-for-type, expecting ';'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7474,7 +7474,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_half_adder_001/rep3/attempt_1/comb_half_adder_001.v:1:19: syntax error, unexpected IDENTIFIER-for-type, expecting ';'",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_half_adder_001/rep3/attempt_1/comb_half_adder_001.v:1:19: syntax error, unexpected IDENTIFIER-for-type, expecting ';'",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7829,7 +7829,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_t_flipflop_001/rep1/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_t_flipflop_001/rep1/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected IDENTIFIER",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7854,7 +7854,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_t_flipflop_001/rep2/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_t_flipflop_001/rep2/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected IDENTIFIER",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7879,7 +7879,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_t_flipflop_001/rep3/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected IDENTIFIER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_t_flipflop_001/rep3/attempt_2/seq_t_flipflop_001.v:1:1: syntax error, unexpected IDENTIFIER",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -7904,7 +7904,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/rep1/attempt_1/seq_shift_register_4bit_001.v:25:16: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/rep1/attempt_1/seq_shift_register_4bit_001.v:25:16: syntax error, unexpected <=, expecting '('",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -7930,7 +7930,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/rep2/attempt_1/seq_shift_register_4bit_001.v:25:16: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/rep2/attempt_1/seq_shift_register_4bit_001.v:25:16: syntax error, unexpected <=, expecting '('",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -7956,7 +7956,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/rep3/attempt_1/seq_shift_register_4bit_001.v:25:16: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_001/rep3/attempt_1/seq_shift_register_4bit_001.v:25:16: syntax error, unexpected <=, expecting '('",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -8378,8 +8378,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:31:14: syntax error, unexpected <=, expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:35:14: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:31:14: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep1/attempt_1/mixed_priority_encoder_4to2_001.v:35:14: syntax error, unexpected <=, expecting '('",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -8405,8 +8405,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:31:14: syntax error, unexpected <=, expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:35:14: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:31:14: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep2/attempt_1/mixed_priority_encoder_4to2_001.v:35:14: syntax error, unexpected <=, expecting '('",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -8432,8 +8432,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:31:14: syntax error, unexpected <=, expecting '('",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:35:14: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:31:14: syntax error, unexpected <=, expecting '('",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_mixed_priority_encoder_4to2_001/rep3/attempt_1/mixed_priority_encoder_4to2_001.v:35:14: syntax error, unexpected <=, expecting '('",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -9377,8 +9377,8 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep1/attempt_2/comb_decoder_2to4_003.v:2:7: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep1/attempt_2/comb_decoder_2to4_003.v:2:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep1/attempt_2/comb_decoder_2to4_003.v:2:7: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep1/attempt_2/comb_decoder_2to4_003.v:2:1: syntax error, unexpected INTEGER NUMBER",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -9403,8 +9403,8 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep2/attempt_2/comb_decoder_2to4_003.v:2:7: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep2/attempt_2/comb_decoder_2to4_003.v:2:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep2/attempt_2/comb_decoder_2to4_003.v:2:7: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep2/attempt_2/comb_decoder_2to4_003.v:2:1: syntax error, unexpected INTEGER NUMBER",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -9429,8 +9429,8 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep3/attempt_2/comb_decoder_2to4_003.v:2:7: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep3/attempt_2/comb_decoder_2to4_003.v:2:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep3/attempt_2/comb_decoder_2to4_003.v:2:7: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_comb_decoder_2to4_003/rep3/attempt_2/comb_decoder_2to4_003.v:2:1: syntax error, unexpected INTEGER NUMBER",
       "%Error: Exiting due to 2 error(s)"
     ],
     "simulation_passed": false,
@@ -9587,7 +9587,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_002/rep1/attempt_1/seq_shift_register_4bit_002.v:55:1: syntax error, unexpected endmodule",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_002/rep1/attempt_1/seq_shift_register_4bit_002.v:55:1: syntax error, unexpected endmodule",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -9613,7 +9613,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_002/rep2/attempt_1/seq_shift_register_4bit_002.v:55:1: syntax error, unexpected endmodule",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_002/rep2/attempt_1/seq_shift_register_4bit_002.v:55:1: syntax error, unexpected endmodule",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -9639,7 +9639,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_002/rep3/attempt_1/seq_shift_register_4bit_002.v:55:1: syntax error, unexpected endmodule",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_shift_register_4bit_002/rep3/attempt_1/seq_shift_register_4bit_002.v:55:1: syntax error, unexpected endmodule",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -9665,9 +9665,9 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:2:106: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:24:13: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:2:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:2:106: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:24:13: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep1/attempt_2/seq_pipo_register_8bit_002.v:2:1: syntax error, unexpected INTEGER NUMBER",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -9693,9 +9693,9 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:2:106: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:24:13: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:2:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:2:106: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:24:13: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep2/attempt_2/seq_pipo_register_8bit_002.v:2:1: syntax error, unexpected INTEGER NUMBER",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -9721,9 +9721,9 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:2:106: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:24:13: Unterminated string",
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:2:1: syntax error, unexpected INTEGER NUMBER",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:2:106: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:24:13: Unterminated string",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_seq_pipo_register_8bit_002/rep3/attempt_2/seq_pipo_register_8bit_002.v:2:1: syntax error, unexpected INTEGER NUMBER",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -10211,7 +10211,7 @@
     "repetition": 1,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_fsm_turnstile_controller_002/rep1/attempt_1/fsm_turnstile_controller_002.v:57:1: syntax error, unexpected endmodule, expecting case or casex or casez or if",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_fsm_turnstile_controller_002/rep1/attempt_1/fsm_turnstile_controller_002.v:57:1: syntax error, unexpected endmodule, expecting case or casex or casez or if",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -10237,7 +10237,7 @@
     "repetition": 2,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_fsm_turnstile_controller_002/rep2/attempt_1/fsm_turnstile_controller_002.v:57:1: syntax error, unexpected endmodule, expecting case or casex or casez or if",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_fsm_turnstile_controller_002/rep2/attempt_1/fsm_turnstile_controller_002.v:57:1: syntax error, unexpected endmodule, expecting case or casex or casez or if",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],
@@ -10263,7 +10263,7 @@
     "repetition": 3,
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_fsm_turnstile_controller_002/rep3/attempt_1/fsm_turnstile_controller_002.v:57:1: syntax error, unexpected endmodule, expecting case or casex or casez or if",
+      "%Error: results/Benchmark_12_Results_v2_fixed/TinyLlama_1.1B_Small_fsm_turnstile_controller_002/rep3/attempt_1/fsm_turnstile_controller_002.v:57:1: syntax error, unexpected endmodule, expecting case or casex or casez or if",
       "%Error: Cannot continue",
       "... This fatal error may be caused by the earlier error(s); resolve those first."
     ],

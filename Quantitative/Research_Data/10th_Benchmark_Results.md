@@ -1,5 +1,11 @@
 # Analysis of 10th Benchmark Results - Phase 4: Semantic-Aware Iterative Refinement with Expanded Dataset (50 Tasks × 3 Repetitions)
 
+> **Withdrawn.** Every figure in this report was produced with the contaminated prompt set
+> described in the results correction at the top of the
+> [README](../../README.md), in which each prompt embedded a worked solution to its own task.
+> These numbers are superseded by the controlled ablation and the corrected measurement, and
+> they must not be cited. The report is retained as a development record.
+
 ## Results Summary
 - **Llama-3-8B-Large**: 71.3% syntax valid (σ=0.454), 61.3% simulation passed (σ=0.489) across 150 runs; average generation time 8.84 s (σ=28.44 s); average iterations 1.14 (σ=0.348); average entropy 0.023
 - **StarCoder2-7B-Medium**: 58.7% syntax valid (σ=0.494), 32.0% simulation passed (σ=0.468) across 150 runs; average generation time 2.16 s (σ=3.54 s); average iterations 1.09 (σ=0.292); average entropy 0.209

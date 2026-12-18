@@ -1,5 +1,11 @@
 # Analysis of 1st Benchmark Results
 
+> **Withdrawn.** Every figure in this report was produced with the contaminated prompt set
+> described in the results correction at the top of the
+> [README](../../README.md), in which each prompt embedded a worked solution to its own task.
+> These numbers are superseded by the controlled ablation and the corrected measurement, and
+> they must not be cited. The report is retained as a development record.
+
 ## Results Summary
 - **Llama-3-8B**: 0/5 (0%) syntax valid
 - **TinyLlama-1.1B**: 0/5 (0%) syntax valid

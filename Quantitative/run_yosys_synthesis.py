@@ -14,7 +14,7 @@ import json, os, re, subprocess, tempfile
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-ROOT     = Path("/Users/angshumansmac/Desktop/Actual Projects/EDA")
+ROOT     = Path(__file__).resolve().parents[1]
 B12_DIR  = ROOT / "results" / "Benchmark_12_Results"
 RUNS     = B12_DIR / "individual_runs.json"
 OUT_DIR  = ROOT / "results" / "Benchmark_12_Synthesis"

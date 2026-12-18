@@ -1,5 +1,11 @@
 # Analysis of 5th Benchmark Results - Phase 2 with Medium Model Introduction (Multiple Repetitions)
 
+> **Withdrawn.** Every figure in this report was produced with the contaminated prompt set
+> described in the results correction at the top of the
+> [README](../../README.md), in which each prompt embedded a worked solution to its own task.
+> These numbers are superseded by the controlled ablation and the corrected measurement, and
+> they must not be cited. The report is retained as a development record.
+
 ## Results Summary
 - **Llama-3-8B-Large**: 53.3% syntax valid (σ=0.516), 40.0% simulation passed (σ=0.507) across 15 runs
 - **StarCoder2-7B-Medium** *(new)*: 53.3% syntax valid (σ=0.516), 53.3% simulation passed (σ=0.516) across 15 runs

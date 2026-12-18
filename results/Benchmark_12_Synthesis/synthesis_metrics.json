@@ -945,7 +945,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/Llama_3_8B_Large_comb_decoder_2to4_003/rep2/attempt_2/comb_decoder_2to4_003.v:6: ERROR: syntax error, unexpected TOK_CASE"
+    "error": "results/Benchmark_12_Results/Llama_3_8B_Large_comb_decoder_2to4_003/rep2/attempt_2/comb_decoder_2to4_003.v:6: ERROR: syntax error, unexpected TOK_CASE"
   },
   {
     "task_id": "comb_adder_2bit_003",
@@ -1245,7 +1245,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/Llama_3_8B_Large_mixed_priority_encoder_4to2_002/rep3/attempt_2/mixed_priority_encoder_4to2_002.v:9: ERROR: syntax error, "
+    "error": "results/Benchmark_12_Results/Llama_3_8B_Large_mixed_priority_encoder_4to2_002/rep3/attempt_2/mixed_priority_encoder_4to2_002.v:9: ERROR: syntax error, "
   },
   {
     "task_id": "seq_dff_003",
@@ -1269,7 +1269,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_and_gate_001/rep3/attempt_2/comb_and_gate_001.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
+    "error": "results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_and_gate_001/rep3/attempt_2/comb_and_gate_001.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
   },
   {
     "task_id": "mixed_simple_alu_4bit_002",
@@ -1281,7 +1281,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep2/attempt_2/mixed_simple_alu_4bit_002.v:16: ERROR: syntax error, unexpected "
+    "error": "results/Benchmark_12_Results/Llama_3_8B_Large_mixed_simple_alu_4bit_002/rep2/attempt_2/mixed_simple_alu_4bit_002.v:16: ERROR: syntax error, unexpected "
   },
   {
     "task_id": "seq_dff_003",
@@ -1305,7 +1305,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_xor_gate_001/rep3/attempt_5/comb_xor_gate_001.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
+    "error": "results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_xor_gate_001/rep3/attempt_5/comb_xor_gate_001.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
   },
   {
     "task_id": "seq_counter_4bit_003",
@@ -1833,7 +1833,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_and_gate_003/rep1/attempt_2/comb_and_gate_003.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
+    "error": "results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_and_gate_003/rep1/attempt_2/comb_and_gate_003.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
   },
   {
     "task_id": "comb_or_gate_003",
@@ -1845,7 +1845,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_or_gate_003/rep1/attempt_2/comb_or_gate_003.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
+    "error": "results/Benchmark_12_Results/StarCoder2_7B_Medium_comb_or_gate_003/rep1/attempt_2/comb_or_gate_003.v:2: ERROR: syntax error, unexpected TOK_ENDMODULE"
   },
   {
     "task_id": "comb_adder_2bit_002",
@@ -1917,7 +1917,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/StarCoder2_7B_Medium_seq_t_flipflop_002/rep1/attempt_2/seq_t_flipflop_002.v:2: ERROR: syntax error, unexpected TOK_ENDMODU"
+    "error": "results/Benchmark_12_Results/StarCoder2_7B_Medium_seq_t_flipflop_002/rep1/attempt_2/seq_t_flipflop_002.v:2: ERROR: syntax error, unexpected TOK_ENDMODU"
   },
   {
     "task_id": "comb_adder_2bit_003",
@@ -2217,7 +2217,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep2/attempt_2/fsm_turnstile_controller_003.v:8: ERROR: syntax error, un"
+    "error": "results/Benchmark_12_Results/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep2/attempt_2/fsm_turnstile_controller_003.v:8: ERROR: syntax error, un"
   },
   {
     "task_id": "fsm_turnstile_controller_003",
@@ -2229,7 +2229,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep3/attempt_2/fsm_turnstile_controller_003.v:20: ERROR: syntax error, u"
+    "error": "results/Benchmark_12_Results/StarCoder2_7B_Medium_fsm_turnstile_controller_003/rep3/attempt_2/fsm_turnstile_controller_003.v:20: ERROR: syntax error, u"
   },
   {
     "task_id": "fsm_turnstile_controller_002",
@@ -2421,7 +2421,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_001/rep1/attempt_2/comb_xor_gate_001.v:1: ERROR: syntax error, unexpected TOK_ID, expec"
+    "error": "results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_001/rep1/attempt_2/comb_xor_gate_001.v:1: ERROR: syntax error, unexpected TOK_ID, expec"
   },
   {
     "task_id": "comb_or_gate_001",
@@ -2445,7 +2445,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_001/rep3/attempt_2/comb_xor_gate_001.v:1: ERROR: syntax error, unexpected TOK_ID, expec"
+    "error": "results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_001/rep3/attempt_2/comb_xor_gate_001.v:1: ERROR: syntax error, unexpected TOK_ID, expec"
   },
   {
     "task_id": "comb_or_gate_001",
@@ -2985,7 +2985,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_002/rep1/attempt_2/comb_xor_gate_002.v:1: ERROR: Unimplemented compiler directive or un"
+    "error": "results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_002/rep1/attempt_2/comb_xor_gate_002.v:1: ERROR: Unimplemented compiler directive or un"
   },
   {
     "task_id": "comb_xor_gate_002",
@@ -2997,7 +2997,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_002/rep2/attempt_6/comb_xor_gate_002.v:1: ERROR: syntax error, unexpected TOK_ID"
+    "error": "results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_002/rep2/attempt_6/comb_xor_gate_002.v:1: ERROR: syntax error, unexpected TOK_ID"
   },
   {
     "task_id": "comb_not_gate_002",
@@ -3021,7 +3021,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_002/rep3/attempt_2/comb_xor_gate_002.v:7: ERROR: syntax error, unexpected ',', expectin"
+    "error": "results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_xor_gate_002/rep3/attempt_2/comb_xor_gate_002.v:7: ERROR: syntax error, unexpected ',', expectin"
   },
   {
     "task_id": "comb_not_gate_002",
@@ -3177,7 +3177,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_and_gate_003/rep3/attempt_3/comb_and_gate_003.v:1: ERROR: syntax error, unexpected TOK_ID"
+    "error": "results/Benchmark_12_Results/TinyLlama_1.1B_Small_comb_and_gate_003/rep3/attempt_3/comb_and_gate_003.v:1: ERROR: syntax error, unexpected TOK_ID"
   },
   {
     "task_id": "comb_and_gate_003",
@@ -3681,7 +3681,7 @@
     "cell_count": null,
     "wire_count": null,
     "and_gate_count": null,
-    "error": "/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Benchmark_12_Results/TinyLlama_1.1B_Small_fsm_turnstile_controller_003/rep1/attempt_2/fsm_turnstile_controller_003.v:20: ERROR: syntax error, u"
+    "error": "results/Benchmark_12_Results/TinyLlama_1.1B_Small_fsm_turnstile_controller_003/rep1/attempt_2/fsm_turnstile_controller_003.v:20: ERROR: syntax error, u"
   },
   {
     "task_id": "fsm_turnstile_controller_002",

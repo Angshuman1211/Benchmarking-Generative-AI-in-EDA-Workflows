@@ -1,5 +1,11 @@
 # Analysis of 3rd Benchmark Results - Phase 2 with Corrected Model Comparison
 
+> **Withdrawn.** Every figure in this report was produced with the contaminated prompt set
+> described in the results correction at the top of the
+> [README](../../README.md), in which each prompt embedded a worked solution to its own task.
+> These numbers are superseded by the controlled ablation and the corrected measurement, and
+> they must not be cited. The report is retained as a development record.
+
 ## Results Summary
 - **Llama-3-8B-Large**: 4/5 (80%) syntax valid, 3/5 (60%) simulation passed
 - **TinyLlama-1.1B-Small**: 2/5 (40%) syntax valid, 0/5 (0%) simulation passed

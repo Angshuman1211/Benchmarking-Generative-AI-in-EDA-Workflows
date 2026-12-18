@@ -2,8 +2,10 @@
 # Master experiment queue (2026-12-12), ordered by information value, not by the
 # order the experiments were devised. Waits for the regeneration queue, then runs
 # every job in sequence, continuing past failures.
-Q="/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative"
-R="/Users/angshumansmac/Desktop/Actual Projects/EDA/results"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+Q="$ROOT/Quantitative"
+R="$ROOT/results"
+export ROOT Q R
 S="$R/master_status.log"
 QW="Qwen2.5-Coder-14B"; QTAG="qwen2.5-coder:14b"
 cd "$Q" || exit 1
@@ -51,10 +53,10 @@ run "qwen A2+A4 (100 runs)" env EXTRA_MODELS="$QW=$QTAG" $QRAW \
   python3 -I run_ablation.py --out "$R/Ablation_Qwen14B" --models "$QW" --variants A2,A4
 python3 -I /dev/stdin <<'PY' 2>&1 | tee -a "$S"
 import json,os
-p="/Users/angshumansmac/Desktop/Actual Projects/EDA/results/Ablation_Qwen14B/runs.jsonl"
+p=os.environ["R"]+"/Ablation_Qwen14B/runs.jsonl"
 if os.path.exists(p):
     rows=[json.loads(l) for l in open(p) if l.strip()]
-    D=json.load(open("/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative/dataset/tasks.json"))
+    D=json.load(open(os.environ["Q"]+"/dataset/tasks.json"))
     TK=D["tasks"] if isinstance(D,dict) else D
     cat={t["task_id"]:t["category"] for t in TK}
     for v in ("A2","A4"):

@@ -20,6 +20,9 @@ LOR_Drafts*
 *Letter_of_Recommendation*
 *IEEE_IoT*
 
+# working scratch copies (timestamped backups of scripts)
+*.bak_*
+
 
 # -----------------------------------------------------------------------------
 # MICROSOFT OFFICE / WORD DOCUMENTS

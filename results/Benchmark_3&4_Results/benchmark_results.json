@@ -55,7 +55,7 @@
     "model_name": "Llama-3-8B-Large",
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper_Own/results/phase2_benchmark/Llama_3_8B_Large_seq_dff_001/seq_dff_001_rep1.v:9:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_dff_001/seq_dff_001_rep1.v:9:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,
@@ -75,7 +75,7 @@
     "model_name": "Llama-3-8B-Large",
     "syntax_valid": false,
     "compile_errors": [
-      "%Error: /Users/angshumansmac/Desktop/Paper_Own/results/phase2_benchmark/Llama_3_8B_Large_seq_counter_4bit_001/seq_counter_4bit_001_rep1.v:9:9: syntax error, unexpected else",
+      "%Error: results/phase2_benchmark/Llama_3_8B_Large_seq_counter_4bit_001/seq_counter_4bit_001_rep1.v:9:9: syntax error, unexpected else",
       "%Error: Exiting due to 1 error(s)"
     ],
     "simulation_passed": false,

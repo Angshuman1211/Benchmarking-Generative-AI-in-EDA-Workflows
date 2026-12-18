@@ -1,5 +1,11 @@
 # Analysis of 12th Benchmark Results - Phase 5 Strict Multi-Model Evaluation (50 Tasks × 3 Models × 3 Repetitions)
 
+> **Withdrawn.** Every figure in this report was produced with the contaminated prompt set
+> described in the results correction at the top of the
+> [README](../../README.md), in which each prompt embedded a worked solution to its own task.
+> These numbers are superseded by the controlled ablation and the corrected measurement, and
+> they must not be cited. The report is retained as a development record.
+
 ## Results Summary
 - **Dataset**: 50 tasks (23 combinational, 14 sequential, 8 FSM, 5 mixed); 3 repetitions per task per model (450 runs total).
 - **Models**: Llama-3-8B-Large, StarCoder2-7B-Medium, TinyLlama-1.1B-Small.

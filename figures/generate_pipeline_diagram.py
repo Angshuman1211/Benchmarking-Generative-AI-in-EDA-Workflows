@@ -162,8 +162,9 @@ ax.text(5.0, 0.63,
         ha="center", va="center", fontsize=7.5, color="#424242", fontstyle="italic")
 
 # ── save ──────────────────────────────────────────────────────────────────────
-out_dir  = "/Users/angshumansmac/Desktop/Actual Projects/EDA/Research_Paper/My Paper/New_figures"
-out_orig = "/Users/angshumansmac/Desktop/Actual Projects/EDA/figures/pipeline_flow_diagram.png"
+ROOT     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+out_dir  = os.path.join(ROOT, "Research_Paper", "My Paper", "New_figures")
+out_orig = os.path.join(ROOT, "figures", "pipeline_flow_diagram.png")
 os.makedirs(out_dir, exist_ok=True)
 
 plt.savefig(out_orig, dpi=200, bbox_inches="tight", facecolor=C_BG)

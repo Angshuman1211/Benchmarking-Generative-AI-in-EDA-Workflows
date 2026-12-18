@@ -1,275 +1,400 @@
 {
-    "project_title": "Benchmarking Generative AI in EDA Workflows",
-    "research_scope": {
-      "objective": "Evaluate the capability and reliability of open-source generative models to automatically generate synthesizable Verilog HDL for standard digital circuit design tasks.",
-      "subtasks": [
-        "Circuit (HDL) generation from textual specification",
-        "Quantitative benchmarking against reference implementations"
-      ],
-      "boundaries": {
-        "level": "RTL (Register Transfer Level)",
-        "languages": ["Verilog"],
-        "excluded_domains": ["Layout synthesis", "Analog circuits", "Timing closure"],
-        "target_audience": ["EDA research community", "AI4EDA domain experts"]
-      }
-    },
-    "models": [
-      {
-        "tier": "large",
-        "name": "Llama 3 8B Instruct",
-        "source": "meta-llama/Meta-Llama-3-8B-Instruct",
-        "access_method": ["Ollama", "Hugging Face Transformers"],
-        "role": "High-quality general-purpose baseline"
-      },
-      {
-        "tier": "medium",
-        "name": "StarCoder2 7B",
-        "source": "bigcode/starcoder2-7b",
-        "access_method": ["Hugging Face Transformers"],
-        "role": "Code-specialized mid-tier model"
-      },
-      {
-        "tier": "small",
-        "name": "TinyLlama 1.1B",
-        "source": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k",
-        "access_method": ["Ollama", "LM Studio"],
-        "role": "Lightweight baseline for resource-constrained setups"
-      }
+  "project_title": "Benchmarking Generative AI in EDA Workflows",
+  "research_scope": {
+    "objective": "Evaluate the capability and reliability of open-source generative models to automatically generate synthesizable Verilog HDL for standard digital circuit design tasks.",
+    "subtasks": [
+      "Circuit (HDL) generation from textual specification",
+      "Quantitative benchmarking against reference implementations"
     ],
-    "dataset": {
-      "description": "Task library of standardized digital circuit specifications and corresponding verified HDL + testbenches.",
-      "sources": ["OpenCores", "HDLBits", "Custom generated specs"],
-      "final_size": 50,
-      "composition": {
-        "combinational": ["adders", "comparators", "multiplexers", "encoders", "decoders"],
-        "sequential": ["counters", "shift_registers", "flip_flops"],
-        "fsm": ["sequence_detectors", "traffic_light_controller", "turnstile_controller"],
-        "mixed": ["small_ALU", "priority_encoder"]
-      },
-      "data_format": {
-        "fields": [
-          "task_id",
-          "category",
-          "specification_text",
-          "reference_hdl_path",
-          "reference_tb_path",
-          "difficulty"
-        ],
-        "example": {
-          "task_id": "adder_4bit_001",
-          "category": "combinational",
-          "specification_text": "Design a 4-bit ripple carry adder in Verilog. Inputs: a[3:0], b[3:0]; Outputs: sum[3:0], carry_out.",
-          "reference_hdl_path": "ref/adder_4bit.v",
-          "reference_tb_path": "ref/adder_4bit_tb.v",
-          "difficulty": "easy"
-        }
-      }
+    "boundaries": {
+      "level": "RTL (Register Transfer Level)",
+      "languages": [
+        "Verilog"
+      ],
+      "excluded_domains": [
+        "Layout synthesis",
+        "Analog circuits",
+        "Timing closure"
+      ],
+      "target_audience": [
+        "EDA research community",
+        "AI4EDA domain experts"
+      ]
+    }
+  },
+  "models": [
+    {
+      "tier": "large",
+      "name": "Llama 3 8B Instruct",
+      "source": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "access_method": [
+        "Ollama",
+        "Hugging Face Transformers"
+      ],
+      "role": "High-quality general-purpose baseline"
     },
-    "prompt_templates": [
+    {
+      "tier": "medium",
+      "name": "StarCoder2 7B",
+      "source": "bigcode/starcoder2-7b",
+      "access_method": [
+        "Hugging Face Transformers"
+      ],
+      "role": "Code-specialized mid-tier model"
+    },
+    {
+      "tier": "small",
+      "name": "TinyLlama 1.1B",
+      "source": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k",
+      "access_method": [
+        "Ollama",
+        "LM Studio"
+      ],
+      "role": "Lightweight baseline for resource-constrained setups"
+    },
+    {
+      "tier": "large",
+      "name": "Qwen2.5-Coder-14B",
+      "source": "qwen2.5-coder:14b",
+      "access_method": [
+        "Ollama"
+      ],
+      "role": "Largest and most recent model, added so that a null result on FSMs cannot be attributed to model size"
+    }
+  ],
+  "dataset": {
+    "description": "Task library of standardized digital circuit specifications and corresponding verified HDL + testbenches.",
+    "sources": [
+      "OpenCores",
+      "HDLBits",
+      "Custom generated specs"
+    ],
+    "final_size": 50,
+    "composition": {
+      "combinational": [
+        "adders",
+        "comparators",
+        "multiplexers",
+        "encoders",
+        "decoders"
+      ],
+      "sequential": [
+        "counters",
+        "shift_registers",
+        "flip_flops"
+      ],
+      "fsm": [
+        "sequence_detectors",
+        "traffic_light_controller",
+        "turnstile_controller"
+      ],
+      "mixed": [
+        "small_ALU",
+        "priority_encoder"
+      ]
+    },
+    "data_format": {
+      "fields": [
+        "task_id",
+        "category",
+        "specification_text",
+        "reference_hdl_path",
+        "reference_tb_path",
+        "difficulty"
+      ],
+      "example": {
+        "task_id": "adder_4bit_001",
+        "category": "combinational",
+        "specification_text": "Design a 4-bit ripple carry adder in Verilog. Inputs: a[3:0], b[3:0]; Outputs: sum[3:0], carry_out.",
+        "reference_hdl_path": "ref/adder_4bit.v",
+        "reference_tb_path": "ref/adder_4bit_tb.v",
+        "difficulty": "easy"
+      }
+    }
+  },
+  "prompt_templates": [
+    {
+      "template_id": "A",
+      "description": "Minimal natural-language specification (used in Phase 1)",
+      "example_prompt": "Design a 4-bit ripple carry adder in Verilog.",
+      "status": "implemented"
+    },
+    {
+      "template_id": "B",
+      "description": "Specification + I/O interface definition (used in Phase 2+)",
+      "example_prompt": "Write synthesizable Verilog for a 4-bit synchronous up-counter with enable and reset. Module interface: input clk, reset, en; output reg [3:0] count.",
+      "status": "implemented",
+      "note": "Each phase runner uses a single fixed prompt style. Cross-template sensitivity comparison (A vs B vs C) has not been implemented."
+    },
+    {
+      "template_id": "C",
+      "description": "Specification + sample I/O examples (not yet used in any benchmark run)",
+      "example_prompt": "Design a 4-bit binary to gray code converter. Input-output examples: 0000\u21920000, 0001\u21920001, 0010\u21920011, 0011\u21920010. Write synthesizable Verilog.",
+      "status": "not_implemented",
+      "note": "Template C is defined here for reference. No benchmark run has used or compared this template."
+    }
+  ],
+  "benchmark_pipeline": {
+    "stages": [
       {
-        "template_id": "A",
-        "description": "Minimal natural-language specification (used in Phase 1)",
-        "example_prompt": "Design a 4-bit ripple carry adder in Verilog.",
+        "name": "Model Inference",
+        "actions": [
+          "Feed each specification prompt to all three models.",
+          "Collect HDL outputs with metadata (model name, seed, runtime)."
+        ],
+        "parameters": {
+          "temperature": 0.0,
+          "repetitions_per_prompt": 1,
+          "note": "Greedy decoding at temperature 0.0 is deterministic, so a repeated pass returns the same bytes and one pass is the correct unit of measurement. Run-to-run dispersion is measured separately by the three-seed sweep at temperature 0.7 in run_configuration.environment_variables."
+        }
+      },
+      {
+        "name": "Syntax Validation",
+        "tools": [
+          "Verilator",
+          "Icarus Verilog"
+        ],
+        "commands": [
+          "verilator --lint-only <file.v>",
+          "iverilog -t null -o /dev/null <file.v>"
+        ],
+        "output_metrics": [
+          "syntax_valid",
+          "compile_errors"
+        ],
         "status": "implemented"
       },
       {
-        "template_id": "B",
-        "description": "Specification + I/O interface definition (used in Phase 2+)",
-        "example_prompt": "Write synthesizable Verilog for a 4-bit synchronous up-counter with enable and reset. Module interface: input clk, reset, en; output reg [3:0] count.",
-        "status": "implemented",
-        "note": "Each phase runner uses a single fixed prompt style. Cross-template sensitivity comparison (A vs B vs C) has not been implemented."
+        "name": "Functional Simulation",
+        "tools": [
+          "Icarus Verilog"
+        ],
+        "procedure": [
+          "Pair generated DUT with reference testbench.",
+          "Compile with iverilog and run with vvp.",
+          "Parse PASS/FAIL output from testbench stdout."
+        ],
+        "output_metrics": [
+          "simulation_passed",
+          "test_cases_passed",
+          "test_cases_total"
+        ],
+        "status": "implemented"
       },
       {
-        "template_id": "C",
-        "description": "Specification + sample I/O examples (not yet used in any benchmark run)",
-        "example_prompt": "Design a 4-bit binary to gray code converter. Input-output examples: 0000→0000, 0001→0001, 0010→0011, 0011→0010. Write synthesizable Verilog.",
-        "status": "not_implemented",
-        "note": "Template C is defined here for reference. No benchmark run has used or compared this template."
+        "name": "Results Aggregation",
+        "output_format": "JSON",
+        "fields": [
+          "task_id",
+          "model",
+          "syntax_valid",
+          "simulation_passed",
+          "test_cases_passed",
+          "test_cases_total",
+          "generation_time",
+          "compile_time",
+          "simulation_time",
+          "iteration_count",
+          "confidence_entropy",
+          "waveform_diff_summary",
+          "formal_equiv_status",
+          "semantic_repair_applied"
+        ],
+        "status": "implemented"
+      },
+      {
+        "name": "Synthesis Analysis",
+        "tools": [
+          "Yosys"
+        ],
+        "commands": [
+          "yosys -p 'read_verilog <file.v>; synth -top <module>; stat'"
+        ],
+        "output_metrics": [
+          "synthesizable",
+          "gate_count",
+          "cell_count"
+        ],
+        "status": "implemented",
+        "note": "Added in the December 2026 correction. estimated_area is still not computed."
       }
     ],
-    "benchmark_pipeline": {
-      "stages": [
-        {
-          "name": "Model Inference",
-          "actions": [
-            "Feed each specification prompt to all three models.",
-            "Collect HDL outputs with metadata (model name, seed, runtime)."
-          ],
-          "parameters": {
-            "temperature": 0.0,
-            "repetitions_per_prompt": 3
-          }
-        },
-        {
-          "name": "Syntax Validation",
-          "tools": ["Verilator", "Icarus Verilog"],
-          "commands": [
-            "verilator --lint-only <file.v>",
-            "iverilog -t null -o /dev/null <file.v>"
-          ],
-          "output_metrics": ["syntax_valid", "compile_errors"],
-          "status": "implemented"
-        },
-        {
-          "name": "Functional Simulation",
-          "tools": ["Icarus Verilog"],
-          "procedure": [
-            "Pair generated DUT with reference testbench.",
-            "Compile with iverilog and run with vvp.",
-            "Parse PASS/FAIL output from testbench stdout."
-          ],
-          "output_metrics": ["simulation_passed", "test_cases_passed", "test_cases_total"],
-          "status": "implemented"
-        },
-        {
-          "name": "Results Aggregation",
-          "output_format": "JSON",
-          "fields": [
-            "task_id", "model", "syntax_valid", "simulation_passed",
-            "test_cases_passed", "test_cases_total",
-            "generation_time", "compile_time", "simulation_time",
-            "iteration_count", "confidence_entropy",
-            "waveform_diff_summary", "formal_equiv_status", "semantic_repair_applied"
-          ],
-          "status": "implemented"
-        }
-      ],
-      "pipeline_stages_not_implemented": {
-        "note": "The following pipeline stages are defined here as design goals but have NOT been built in any benchmark run.",
-        "synthesis_analysis": {
-          "description": "Yosys-based logic synthesis to extract cell count, logic depth, and area proxy.",
-          "tools": ["Yosys"],
-          "reason_not_implemented": "The SynthesisTool class exists in Eval_Pipeline.py but is never called by any phase runner (run_phase1 through run_phase5). All phase runners construct EvaluationMetrics manually with gate_count=None, cell_count=None, estimated_area=None."
-        },
-        "testbench_effectiveness": {
-          "description": "Fault injection pipeline to measure testbench detection rate.",
-          "reason_not_implemented": "No fault injector has been built. fault_detection_ratio is always None in all benchmark results."
-        }
+    "pipeline_stages_not_implemented": {
+      "note": "The following pipeline stages are defined here as design goals but have NOT been built in any benchmark run. Yosys synthesis was in this list until the December 2026 correction and is now implemented, see the Synthesis Analysis stage above.",
+      "testbench_effectiveness": {
+        "description": "Fault injection pipeline to measure testbench detection rate.",
+        "reason_not_implemented": "No fault injector has been built. fault_detection_ratio is always None in all benchmark results."
       }
-    },
-    "metrics": {
-      "implemented": [
-        {
-          "name": "Syntax Validity",
-          "symbol": "SV",
-          "definition": "Percentage of Verilog files that compile without syntax errors.",
-          "implementation": "Verilator --lint-only; iverilog -t null"
-        },
-        {
-          "name": "Functional Correctness",
-          "symbol": "FC",
-          "definition": "Percentage of designs that pass all test cases in the reference testbench simulation.",
-          "implementation": "iverilog + vvp, parsing PASS/FAIL output"
-        },
-        {
-          "name": "Generation Time",
-          "symbol": "GT",
-          "definition": "Time (seconds) for model inference per task.",
-          "implementation": "Python time.time() around model.generate_hdl() call"
-        },
-        {
-          "name": "Compile Time",
-          "definition": "Time (seconds) for Verilator/iverilog compilation.",
-          "implementation": "Python time.time() around compiler.compile() call"
-        },
-        {
-          "name": "Simulation Time",
-          "definition": "Time (seconds) for iverilog/vvp simulation run.",
-          "implementation": "Python time.time() around simulator.simulate() call"
-        },
-        {
-          "name": "Iteration Count",
-          "definition": "Number of generation-evaluation cycles before the best result was accepted. Phase 4+ only.",
-          "implementation": "Tracked in EvaluationMetrics.iteration_count by IterativeEvaluator"
-        },
-        {
-          "name": "Confidence Entropy",
-          "definition": "Entropy over token log-probabilities from the model; lower entropy = higher confidence. Phase 4+ only.",
-          "implementation": "ConfidenceTracker.calculate_entropy(), stored in EvaluationMetrics.confidence_entropy"
-        },
-        {
-          "name": "Waveform Diff Summary",
-          "definition": "Summary of signal mismatches between generated and reference waveform. Phase 4+ when enabled.",
-          "implementation": "WaveformAnalyzer, stored in EvaluationMetrics.waveform_diff_summary"
-        },
-        {
-          "name": "Formal Equivalence Status",
-          "definition": "Result of formal equivalence check between generated DUT and reference. Phase 4+ when enabled.",
-          "implementation": "FormalVerifier, stored in EvaluationMetrics.formal_equiv_status"
-        },
-        {
-          "name": "Semantic Repair Applied",
-          "definition": "List of semantic repair operations applied during iterative refinement. Phase 4+ only.",
-          "implementation": "SemanticRepair, stored in EvaluationMetrics.semantic_repair_applied"
-        }
-      ],
-      "not_implemented": {
-        "note": "The following metrics were originally specified as goals but have NOT been computed in any benchmark run.",
-        "synthesis_quality": {
-          "symbol": "SQ",
-          "definition": "Average cell count and logic depth of synthesized design.",
-          "reason": "Requires Yosys synthesis; SynthesisTool class exists in code but is never invoked by any phase runner. gate_count, cell_count, and estimated_area are always None in all results."
-        },
-        "testbench_detection_rate": {
-          "symbol": "TDR",
-          "definition": "Fraction of injected faults detected by generated testbench.",
-          "reason": "Fault injection pipeline was never built. fault_detection_ratio is always None."
-        },
-        "prompt_sensitivity": {
-          "symbol": "PS",
-          "definition": "Variance in FC across different prompt templates (A/B/C) for the same model.",
-          "reason": "Each phase runner uses a single fixed prompt style. Cross-template comparison has not been run."
-        },
-        "hallucination_index": {
-          "symbol": "HI",
-          "definition": "Average count of undeclared signals or impossible constructs per 100 lines of HDL.",
-          "reason": "No code exists to count undeclared signals. This metric has never been computed."
-        },
-        "usability_score": {
-          "symbol": "US",
-          "definition": "Composite score = 0.4*FC + 0.3*SV + 0.2*(1 - normalized area) + 0.1*TDR",
-          "reason": "Requires SQ and TDR which are not implemented. This formula has never been evaluated."
-        }
+    }
+  },
+  "metrics": {
+    "implemented": [
+      {
+        "name": "Syntax Validity",
+        "symbol": "SV",
+        "definition": "Percentage of Verilog files that compile without syntax errors.",
+        "implementation": "Verilator --lint-only; iverilog -t null"
+      },
+      {
+        "name": "Functional Correctness",
+        "symbol": "FC",
+        "definition": "Percentage of designs that pass all test cases in the reference testbench simulation.",
+        "implementation": "iverilog + vvp, parsing PASS/FAIL output"
+      },
+      {
+        "name": "Generation Time",
+        "symbol": "GT",
+        "definition": "Time (seconds) for model inference per task.",
+        "implementation": "Python time.time() around model.generate_hdl() call"
+      },
+      {
+        "name": "Compile Time",
+        "definition": "Time (seconds) for Verilator/iverilog compilation.",
+        "implementation": "Python time.time() around compiler.compile() call"
+      },
+      {
+        "name": "Simulation Time",
+        "definition": "Time (seconds) for iverilog/vvp simulation run.",
+        "implementation": "Python time.time() around simulator.simulate() call"
+      },
+      {
+        "name": "Iteration Count",
+        "definition": "Number of generation-evaluation cycles before the best result was accepted. Phase 4+ only.",
+        "implementation": "Tracked in EvaluationMetrics.iteration_count by IterativeEvaluator"
+      },
+      {
+        "name": "Confidence Entropy",
+        "definition": "Entropy over token log-probabilities from the model; lower entropy = higher confidence. Phase 4+ only.",
+        "implementation": "ConfidenceTracker.calculate_entropy(), stored in EvaluationMetrics.confidence_entropy"
+      },
+      {
+        "name": "Waveform Diff Summary",
+        "definition": "Summary of signal mismatches between generated and reference waveform. Phase 4+ when enabled.",
+        "implementation": "WaveformAnalyzer, stored in EvaluationMetrics.waveform_diff_summary"
+      },
+      {
+        "name": "Formal Equivalence Status",
+        "definition": "Result of formal equivalence check between generated DUT and reference. Phase 4+ when enabled.",
+        "implementation": "FormalVerifier, stored in EvaluationMetrics.formal_equiv_status"
+      },
+      {
+        "name": "Semantic Repair Applied",
+        "definition": "List of semantic repair operations applied during iterative refinement. Phase 4+ only.",
+        "implementation": "SemanticRepair, stored in EvaluationMetrics.semantic_repair_applied"
       }
-    },
-    "evaluation": {
-      "quantitative_analysis": [
-        "Aggregate per-model averages and standard deviations for SV and FC.",
-        "Run paired statistical tests (Wilcoxon/t-test) for FC and SV between models.",
-        "Compute confidence intervals (95%) for functional correctness."
-      ],
-      "qualitative_analysis": [
-        "Inspect representative failed outputs for syntax, interface, or logic errors.",
-        "Classify failures: syntax, interface mismatch, behavioral bug, non-synthesizable construct.",
-        "Present examples and categorize root causes."
-      ],
-      "visualizations": [
-        "Bar chart: Functional pass rate per model per task category.",
-        "Heatmap: Category-level performance matrix.",
-        "Failure distribution pie chart.",
-        "Iteration/entropy analysis charts (Phase 4+)."
-      ]
-    },
-    "tools_and_environment": {
-      "languages": ["Python 3.10+", "Verilog"],
-      "frameworks": ["Transformers", "Ollama", "Icarus Verilog", "Verilator"],
-      "tools_available_but_not_invoked": ["Yosys"],
-      "automation": "Python orchestration scripts (run_phase1.py through run_phase5.py) automate model querying, compilation, simulation, and metric logging.",
-      "environment": {
-        "containerization": "Docker image with EDA + Python dependencies",
-        "hardware": {
-          "minimum_gpu": "6GB VRAM for 7B models",
-          "cpu_option": "TinyLlama runs on CPU"
-        }
+    ],
+    "not_implemented": {
+      "note": "The following metrics were originally specified as goals but have NOT been computed in any benchmark run.",
+      "synthesis_quality": {
+        "symbol": "SQ",
+        "definition": "Average cell count and logic depth of synthesized design.",
+        "reason": "Requires Yosys synthesis; SynthesisTool class exists in code but is never invoked by any phase runner. gate_count, cell_count, and estimated_area are always None in all results."
+      },
+      "testbench_detection_rate": {
+        "symbol": "TDR",
+        "definition": "Fraction of injected faults detected by generated testbench.",
+        "reason": "Fault injection pipeline was never built. fault_detection_ratio is always None."
+      },
+      "prompt_sensitivity": {
+        "symbol": "PS",
+        "definition": "Variance in FC across different prompt templates (A/B/C) for the same model.",
+        "reason": "Each phase runner uses a single fixed prompt style. Cross-template comparison has not been run."
+      },
+      "hallucination_index": {
+        "symbol": "HI",
+        "definition": "Average count of undeclared signals or impossible constructs per 100 lines of HDL.",
+        "reason": "No code exists to count undeclared signals. This metric has never been computed."
+      },
+      "usability_score": {
+        "symbol": "US",
+        "definition": "Composite score = 0.4*FC + 0.3*SV + 0.2*(1 - normalized area) + 0.1*TDR",
+        "reason": "Requires SQ and TDR which are not implemented. This formula has never been evaluated."
       }
+    }
+  },
+  "evaluation": {
+    "quantitative_analysis": [
+      "Aggregate per-model averages and standard deviations for SV and FC.",
+      "Run paired statistical tests (Wilcoxon/t-test) for FC and SV between models.",
+      "Compute confidence intervals (95%) for functional correctness."
+    ],
+    "qualitative_analysis": [
+      "Inspect representative failed outputs for syntax, interface, or logic errors.",
+      "Classify failures: syntax, interface mismatch, behavioral bug, non-synthesizable construct.",
+      "Present examples and categorize root causes."
+    ],
+    "visualizations": [
+      "Bar chart: Functional pass rate per model per task category.",
+      "Heatmap: Category-level performance matrix.",
+      "Failure distribution pie chart.",
+      "Iteration/entropy analysis charts (Phase 4+)."
+    ]
+  },
+  "tools_and_environment": {
+    "languages": [
+      "Python 3.10+",
+      "Verilog"
+    ],
+    "frameworks": [
+      "Transformers",
+      "Ollama",
+      "Icarus Verilog",
+      "Verilator"
+    ],
+    "tools_available_but_not_invoked": [
+      "Yosys"
+    ],
+    "automation": "Python orchestration scripts (run_phase1.py through run_phase5.py) automate model querying, compilation, simulation, and metric logging.",
+    "environment": {
+      "containerization": "Docker image with EDA + Python dependencies",
+      "hardware": {
+        "minimum_gpu": "6GB VRAM for 7B models",
+        "cpu_option": "TinyLlama runs on CPU"
+      }
+    }
+  },
+  "expected_outcomes": {
+    "deliverables": [
+      "A reproducible open-source benchmark suite for HDL generation.",
+      "Quantitative comparison of syntax validity and functional correctness across small, medium, and large open models.",
+      "Error taxonomy highlighting failure types and their frequencies.",
+      "Insights into model scaling, post-processing strategies, and iterative refinement."
+    ],
+    "contribution": "Establishes a structured, reproducible benchmark for generative HDL generation, providing measurable baselines for future EDA-AI research."
+  },
+  "run_configuration": {
+    "note": "Every run is fully specified by the queue script that launched it. The runner reads these environment variables; the queue scripts in Quantitative/*.sh set them and are tracked in this repository.",
+    "environment_variables": {
+      "GEN_TEMPERATURE": "sampling temperature, default 0.0",
+      "GEN_SEED_OFFSET": "seed offset for the sampled runs, default 0",
+      "GEN_MAX_TOKENS": "generation token limit, default 512",
+      "GEN_TIMEOUT": "per-generation timeout in seconds",
+      "BEST_OF_N": "candidates sampled per prompt, 1 disables best-of-n selection",
+      "BASE_MODEL_RAW": "serve a base model through its raw completion interface",
+      "EXTRA_MODELS": "append models to the roster",
+      "ABL_MAX_ITERS": "repair iterations allowed",
+      "ABL_ADAPTIVE_STOPPING": "0 forces the full iteration budget",
+      "FEEDBACK_CHAR_CAP": "character cap on compiler feedback fed back to the model"
     },
-    "expected_outcomes": {
-      "deliverables": [
-        "A reproducible open-source benchmark suite for HDL generation.",
-        "Quantitative comparison of syntax validity and functional correctness across small, medium, and large open models.",
-        "Error taxonomy highlighting failure types and their frequencies.",
-        "Insights into model scaling, post-processing strategies, and iterative refinement."
-      ],
-      "contribution": "Establishes a structured, reproducible benchmark for generative HDL generation, providing measurable baselines for future EDA-AI research."
+    "ablation_variants": {
+      "A0": "baseline, prompt only",
+      "A1": "+ constrained prompting",
+      "A2": "+ structured post-processing",
+      "A3": "+ timing instrumentation",
+      "A4": "+ iterative repair with waveform feedback",
+      "A5": "+ AST repair",
+      "A6": "+ formal equivalence checking",
+      "A7": "+ FSM scaffolding"
+    },
+    "entry_point": "python3 Quantitative/run_ablation.py --variants <list> --models <list> --out <dir>",
+    "per_run_ledger": "results/<out>/runs.jsonl, one JSON record per run",
+    "defaults_pinned_in_code": {
+      "file": "Quantitative/run_ablation.py",
+      "TEMPERATURE": 0.0,
+      "SEED": 0,
+      "MAX_ITERS": 5,
+      "ITERATIVE_FROM": "A4",
+      "note": "The environment variables above override these defaults."
     }
   }
+}

@@ -12,7 +12,7 @@ import numpy as np
 from collections import defaultdict
 from pathlib import Path
 
-ROOT     = Path("/Users/angshumansmac/Desktop/Actual Projects/EDA")
+ROOT     = Path(__file__).resolve().parents[1]
 SYNTH    = ROOT / "results" / "Benchmark_12_Synthesis" / "synthesis_metrics.json"
 RUNS     = ROOT / "results" / "Benchmark_12_Results" / "individual_runs.json"
 TASKS    = ROOT / "Quantitative" / "dataset" / "tasks.json"

@@ -2,8 +2,10 @@
 # Post-audit regeneration queue (2026-12-11).
 # Waits for the running clean ablation to finish, then regenerates every benchmark
 # that is faithfully reproducible with the fixed pipeline. Continues past failures.
-Q="/Users/angshumansmac/Desktop/Actual Projects/EDA/Quantitative"
-R="/Users/angshumansmac/Desktop/Actual Projects/EDA/results"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+Q="$ROOT/Quantitative"
+R="$ROOT/results"
+export ROOT Q R
 S="$R/regen_status.log"
 cd "$Q" || exit 1
 say(){ echo "[$(date '+%F %T')] $*" | tee -a "$S"; }
