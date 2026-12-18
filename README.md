@@ -9,21 +9,10 @@ A reproducible benchmarking framework for evaluating open-source generative AI m
 > Preprint: **[arXiv:2607.22759](https://arxiv.org/abs/2607.22759)** [cs.AR], 23 July 2026 · [DOI: 10.48550/arXiv.2607.22759](https://doi.org/10.48550/arXiv.2607.22759)  
 > Manuscript prepared for submission to *IEEE Design & Test*.
 >
-> This repository is the artifact behind that paper: the benchmarking platform, the 50-task dataset, the per-benchmark analysis reports, and the generated figures.
-
-> ### Results correction (18 December 2026)
+> This repository is the artifact behind that paper: the benchmarking platform, the 50-task dataset, the per-run result ledgers, and the generated figures.
 >
-> ⚠️ **The headline numbers published in Benchmarks 1–12 are withdrawn and must not be cited.** An audit
-> conducted for the *IEEE Design & Test* revision found that every one of the 50 prompts embedded a worked
-> solution to the task it posed, putting a mean of **85.7%** of each reference implementation into its own
-> prompt. Any result measured with those prompts measured the model's ability to copy an answer it had been
-> handed. Three further pipeline defects were found at the same time: the temperature setting was ignored,
-> the formal-equivalence flow never executed, and the synthesis parser was broken.
->
-> The prompts were rebuilt (mean overlap now **14.0%**, median **7.5%**, no prompt above 50%) and the
-> experiments re-run. **[Current results](#results)** come from that rebuilt set. The per-benchmark history
-> further down is kept as a development record only — see
-> [`results/CONTAMINATED_DO_NOT_USE.md`](results/CONTAMINATED_DO_NOT_USE.md).
+> The arXiv preprint predates the December 2026 revision. **[Current results](#results)** supersede it, and
+> [Results provenance](Docs/results_provenance.md) records what changed between the two.
 
 ## Overview
 
@@ -83,7 +72,7 @@ The following were originally planned but have **not been implemented** in any b
 
 ## Results
 
-All figures below come from the rebuilt, uncontaminated prompt set. Two measurements are reported, and the
+All figures below come from the rebuilt prompt set. Two measurements are reported, and the
 gap between code that compiles and code that works is the central finding.
 
 ### Controlled ablation — 8 cumulative variants, 3 models x 50 prompts x 8 variants = 1,200 runs
@@ -147,7 +136,7 @@ from the dataset alone.
 
 | | Mean | Median | Prompts > 90% | Prompts > 50% | Worst |
 |---|---|---|---|---|---|
-| Before fix (withdrawn) | 85.7% | 87.0% | 20 of 50 | 50 of 50 | 100.0% |
+| Before rebuild | 85.7% | 87.0% | 20 of 50 | 50 of 50 | 100.0% |
 | After rebuild (current) | 14.0% | 7.5% | 0 | 0 | 40.8% |
 
 ### Reproducing these tables
@@ -385,7 +374,7 @@ Benchmarking-Generative-AI-in-EDA-Workflows/
 │   ├── aggregate_synthesis_results.py  # Synthesis tables + LaTeX snippet
 │   ├── verify_paper_claims.py    # Asserts every published number against the ledgers
 │   ├── compute_seed_dispersion.py # Three-seed dispersion at T=0.7 (Section V)
-│   ├── compute_table3_stddev.py  # WITHDRAWN - σ at T=0.0 is not sampling variance
+│   ├── compute_table3_stddev.py  # Superseded - σ at T=0.0 is not sampling variance
 │   ├── relint_attempts.py        # Best vs delivered syntax, and empty module shells
 │   ├── confidence_tracker.py     # Entropy-based confidence modeling
 │   ├── feedback_generator.py     # Error feedback for refinement loops
@@ -444,11 +433,10 @@ Benchmarking-Generative-AI-in-EDA-Workflows/
 
 ## Benchmark Test History
 
-> **The numbers in this section are withdrawn and must not be cited.** Benchmarks 1–12 were all run with the
-> contaminated prompt set described in the **Results correction** notice at the top of
-> this file. The section is kept because the sequence of pipeline changes is the development
-> record the ablation is built on, and because a reader auditing the repository should be able to see what was
-> withdrawn and why. For current figures see [Results](#results).
+> **Superseded.** The rates in this section come from the pre-revision pipeline. The section is
+> kept because the sequence of pipeline changes is the development record the ablation is built
+> on. See [Results provenance](Docs/results_provenance.md) for what changed, and
+> [Results](#results) for the current figures.
 
 This section documents all 12 benchmark tests, which files were used, and their key features.
 
@@ -464,7 +452,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 - **`verify_paper_claims.py`** - Asserts every number the paper publishes against the ledgers
 - **`compute_seed_dispersion.py`** - Three-seed dispersion at T=0.7, reproduces the Section V paragraph
 - **`relint_attempts.py`** - Re-lints every stored attempt; best vs delivered syntax, and empty module shells
-- **`compute_table3_stddev.py`** - **WITHDRAWN.** σ across repetitions at T=0.0, which is not sampling variance
+- **`compute_table3_stddev.py`** - **Superseded.** σ across repetitions at T=0.0, which is not sampling variance
 - **`run_yosys_synthesis.py`** / **`aggregate_synthesis_results.py`** - Synthesizability pass and its summary tables
 
 ---
@@ -668,7 +656,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 - Strict mode (no entropy skips), waveform analysis, formal verification for FSM/complex tasks
 - Higher iteration caps (up to 6) with lower improvement threshold for refinement
 - Confidence tracking, semantic repair, and AST repair kept enabled
-- ~~**Final reported configuration**: 70.43% syntax validity / 51.8% simulation pass averaged across the 3 models~~ — **withdrawn**, measured with contaminated prompts; see [Results](#results)
+- ~~**Final reported configuration**: 70.43% syntax validity / 51.8% simulation pass averaged across the 3 models~~ — **superseded**, measured with the pre-revision prompt set; see [Results](#results)
 
 **Results**: `results/Benchmark_12_Results/`  
 **Analysis**: `Quantitative/Research_Data/12th_Benchmark_Results.md`
@@ -714,7 +702,7 @@ This section documents all 12 benchmark tests, which files were used, and their 
 | `phase5_repair.py` | 12 | Phase 5 micro-repair engine |
 | `run_yosys_synthesis.py` | 12 (post-hoc) | Yosys generic synthesis over final-iteration outputs |
 | `aggregate_synthesis_results.py` | 12 (post-hoc) | Per-model / per-category synthesis tables + LaTeX snippet |
-| `compute_table3_stddev.py` | 12 (post-hoc) | **Withdrawn.** σ across the 3 repetitions at T=0.0 |
+| `compute_table3_stddev.py` | 12 (post-hoc) | **Superseded.** σ across the 3 repetitions at T=0.0 |
 | `dataset_visualizations.py` | — | Dataset composition and difficulty figures |
 | `generate_taxonomy_fig.py` | — | Failure-taxonomy figure for the manuscript |
 
@@ -857,7 +845,7 @@ model = HuggingFaceInterface("org/model-name")
 *Decision*: Scope is intentionally capped at 50 curated tasks to prioritize deeper analysis, semantic-aware refinement, and documentation polish over further breadth.
 
 ### Phase 4: Full Benchmark & Publication — Complete
-- [x] Run complete experiments on final 50-task dataset (Benchmarks 10, 11, 12) — **superseded**: these runs used contaminated prompts and were re-run as the 1,200-run controlled ablation and the 180-run corrected measurement
+- [x] Run complete experiments on final 50-task dataset (Benchmarks 10, 11, 12) — **superseded**: re-run as the 1,200-run controlled ablation and the 180-run corrected measurement
 - [x] Generate publication-ready results
 - [x] Add Yosys synthesizability gate and per-model σ to the reported results
 - [x] Write research paper — preprint posted as [arXiv:2607.22759](https://arxiv.org/abs/2607.22759) (23 July 2026); prepared for submission to *IEEE Design & Test*

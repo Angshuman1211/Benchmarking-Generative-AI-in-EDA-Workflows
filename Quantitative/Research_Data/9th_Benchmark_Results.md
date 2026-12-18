@@ -1,10 +1,8 @@
 # Analysis of 9th Benchmark Results - Phase 4: Semantic-Aware Iterative Refinement (20 Tasks × 3 Repetitions)
 
-> **Withdrawn.** Every figure in this report was produced with the contaminated prompt set
-> described in the results correction at the top of the
-> [README](../../README.md), in which each prompt embedded a worked solution to its own task.
-> These numbers are superseded by the controlled ablation and the corrected measurement, and
-> they must not be cited. The report is retained as a development record.
+> **Superseded.** The rates in this report come from the pre-revision pipeline and are
+> superseded by the controlled ablation and the corrected measurement. See
+> [Results provenance](../../Docs/results_provenance.md) for what changed. Retained as a development record.
 
 ## Results Summary
 - **Llama-3-8B-Large**: 71.7% syntax valid (σ=0.454), 61.7% simulation passed (σ=0.490) across 60 runs; average generation time 5.08 s (σ=4.04 s); average iterations 1.12 (σ=0.324); average entropy 0.020

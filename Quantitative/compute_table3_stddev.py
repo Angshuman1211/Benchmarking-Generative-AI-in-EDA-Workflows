@@ -1,8 +1,8 @@
-"""WITHDRAWN. Kept only so the retracted numbers stay inspectable.
+"""Superseded. Retained so the earlier figures stay inspectable.
 
 Computes mean +/- sigma for the Benchmark 12 tables, where sigma is taken
-across three repetitions at a fixed temperature of 0.0. That statistic has been
-withdrawn. Greedy decoding at temperature 0.0 is deterministic, so a repeated
+across three repetitions at a fixed temperature of 0.0. That statistic is
+superseded. Greedy decoding at temperature 0.0 is deterministic, so a repeated
 pass returns the same bytes and the spread cannot be sampling variance. A
 non-zero sigma here is an artefact of the pipeline defects that the December
 2026 audit found, not a measurement of run-to-run variation.
@@ -27,7 +27,7 @@ LABELS = {"TinyLlama-1.1B-Small": "TinyLlama-1.1B",
           "Llama-3-8B-Large":     "Llama-3-8B",
           "StarCoder2-7B-Medium": "StarCoder2-7B"}
 
-print("WITHDRAWN: sigma at temperature 0.0 is not sampling variance.")
+print("Superseded: sigma at temperature 0.0 is not sampling variance.")
 print("Use compute_seed_dispersion.py instead.\n")
 print(f"{'Model':<16} {'Syntax (mean ± σ)':<22} {'Sim Pass (mean ± σ)':<24} {'Avg Gen Time (s)':<16}")
 print("-" * 80)

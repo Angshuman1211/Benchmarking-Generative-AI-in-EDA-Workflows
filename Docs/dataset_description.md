@@ -16,7 +16,7 @@ The dataset consists of standardized digital circuit specifications with corresp
 - **FSM**: 8 tasks (16%)
 - **Mixed/Complex**: 5 tasks (10%)
 
-> **Note on scope**: The dataset is intentionally capped at 50 curated tasks. Earlier planning documents referenced a 120-task target; that expansion has been de-scoped in favour of deeper analysis, semantic-aware refinement, and publication preparation. See [ROADMAP.md](../ROADMAP.md) for current status.
+> **Note on scope**: The dataset is intentionally capped at 50 curated tasks. Earlier planning documents referenced a 120-task target; that expansion has been de-scoped in favour of deeper analysis, semantic-aware refinement, and publication preparation. See [ROADMAP.md](../README.md) for current status.
 
 ## Task Categories
 

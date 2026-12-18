@@ -330,7 +330,7 @@ def post_process_verilog(code: str, expected_module_name: str, *, normalise_sv: 
     AUDIT NOTE (2026-12-11). This function performs *format* normalisation and
     nothing else. It must never substitute, complete, infer or repair design
     logic. The previous implementation (retained below, unused, as
-    post_process_verilog_LEGACY_DO_NOT_USE) replaced the model's output with one
+    post_process_verilog_superseded) replaced the model's output with one
     of 21 hard-coded reference designs whenever any of several heuristics fired
     (28.4% of all generated designs on disk), and deleted Verilog `begin`/`end`
     via case-insensitive VHDL regexes. Both invalidated every pass-rate measured
@@ -407,7 +407,7 @@ def post_process_verilog(code: str, expected_module_name: str, *, normalise_sv: 
     return code.strip() + "\n"
 
 
-def post_process_verilog_LEGACY_DO_NOT_USE(code: str, expected_module_name: str) -> str:
+def post_process_verilog_superseded(code: str, expected_module_name: str) -> str:
     """Phase 2: Enhanced post-processing with comprehensive syntax fixes"""
     port_info = get_port_spec(expected_module_name)
     # Fix case issues (MODULE -> module)

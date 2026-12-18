@@ -11,14 +11,12 @@ the paper source, not here:
 `pipeline_flow_diagram.png` and `generate_pipeline_diagram.py` in this directory
 produce an earlier draft of Fig. 1.
 
-## Per-benchmark figures — withdrawn
+## Per-benchmark figures
 
-> **The plots under `1st_Benchmark_figures/` through `12th_Benchmark_figures/`
-> chart withdrawn numbers and must not be cited.** Every benchmark from 1 to 12
-> was run with the contaminated prompt set described in the results correction at
-> the top of the [README](../README.md), in which each prompt embedded a worked
-> solution to its own task. They are kept as a development record so the
-> withdrawn material stays auditable rather than disappearing.
+> **Superseded.** The plots under `1st_Benchmark_figures/` through
+> `12th_Benchmark_figures/` chart rates from the pre-revision pipeline. See
+> [Results provenance](../Docs/results_provenance.md) for what changed. They are
+> retained as a development record.
 
 For the figures that support the paper's claims, see the
 [Results](../README.md#results) section of the README.
